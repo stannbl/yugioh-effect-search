@@ -1,0 +1,12 @@
+Searching Yu-Gi-Oh! cards by what they do
+Copyright 2026 Stanislas Boiton Ledenko
+
+The text, the figures and the eval data in this repository are licensed under
+the Creative Commons Attribution 4.0 International License (CC BY 4.0):
+https://creativecommons.org/licenses/by/4.0/legalcode
+
+Card names and quoted card text, such as the excerpts in
+figures/fig1-query.png, are Konami's and are not covered by this license.
+Neither is the compiled effect under "One compiled effect" in README.md, which
+derives from an AGPL-3.0 script. The card scripts the data was measured on
+(Project Ignis / EDOPro, AGPL-3.0) are not included.

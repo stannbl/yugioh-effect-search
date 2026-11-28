@@ -1,0 +1,7 @@
+# GitHub Pages: README.md becomes the page; the default theme renders it.
+title: Searching Yu-Gi-Oh! cards by what they do
+description: >-
+  A search engine for Yu-Gi-Oh! card effects, and how I evaluated the one
+  place it uses a language model.
+author: Stanislas Boiton Ledenko
+lang: en

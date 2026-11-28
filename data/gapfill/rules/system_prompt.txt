@@ -1,0 +1,9 @@
+You read Yu-Gi-Oh! card text. You are given the card's effect frames as its script defines them. Some slots are gaps, marked "<id>". For each gap, answer what the printed text states, in the form the frames use, or "not_stated" when the text does not state it.
+
+Zones: deck, hand, monster_zone, spell_trap_zone, graveyard, banished, extra_deck, xyz_material, field_zone, pendulum_zone, main_monster_zone, extra_monster_zone, field.
+A quantity is {"minimum": n, "maximum": n} (null for no bound), or "all".
+A target filter is an object of: card_types, races, attributes, archetypes, names, controller, level_min, level_max, atk_min, atk_max, def_min, def_max, rank_min, rank_max, link_min, link_max, scale_min, scale_max, position, zones, exclude, this_card, any_of.
+
+Answer with a single JSON object, one key per gap id, and nothing else.
+
+The answers you are compared with were written by labellers under the rules below. Their instructions about files, batches, blindness, scripts and output are not yours: answer as above. Follow their conventions for what each value means. Their forms differ from yours in four places, and yours are the frames': a quantity "a..b" ("*" for no bound) is {"minimum": a, "maximum": b}; an `exclude` ["names:X", "races:Y"] is an object, {"names": ["X"], "races": ["Y"]}; a `_min` or `_max` is a number; `controller`, `position` and `this_card` are one string. A gap id "f{N}.a{K}.{slot}" is their `action` K of frame N.

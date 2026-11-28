@@ -1,0 +1,5172 @@
+{
+ "card_scripts_commit": "2a569dcde58930999c0df8de2fe9eba7946cd4f8",
+ "card_database_date": "2026-08-03",
+ "units": [
+  {
+   "unit": "10000000:0:activation_zone",
+   "card_id": 10000000,
+   "frame": 0,
+   "slot": "activation_zone",
+   "label": [
+    "hand"
+   ],
+   "decided_by": "agreement+adjudicated",
+   "clear": false,
+   "reader_changed": true
+  },
+  {
+   "unit": "10000000:1:activation_zone",
+   "card_id": 10000000,
+   "frame": 1,
+   "slot": "activation_zone",
+   "label": [
+    "monster_zone"
+   ],
+   "decided_by": "third+adjudicated",
+   "clear": false,
+   "reader_changed": false
+  },
+  {
+   "unit": "10000000:3:action.source_zone",
+   "card_id": 10000000,
+   "frame": 3,
+   "slot": "action.source_zone",
+   "label": [
+    "monster_zone"
+   ],
+   "decided_by": "agreement",
+   "clear": true
+  },
+  {
+   "unit": "1154611:1:action.source_zone",
+   "card_id": 1154611,
+   "frame": 1,
+   "slot": "action.source_zone",
+   "label": [
+    "graveyard"
+   ],
+   "decided_by": "agreement",
+   "clear": true
+  },
+  {
+   "unit": "12472242:0:activation_zone",
+   "card_id": 12472242,
+   "frame": 0,
+   "slot": "activation_zone",
+   "label": [
+    "monster_zone"
+   ],
+   "decided_by": "agreement+adjudicated",
+   "clear": false,
+   "reader_changed": false
+  },
+  {
+   "unit": "12652643:0:activation_zone",
+   "card_id": 12652643,
+   "frame": 0,
+   "slot": "activation_zone",
+   "label": "not_stated",
+   "decided_by": "agreement",
+   "clear": true
+  },
+  {
+   "unit": "12652643:1:activation_zone",
+   "card_id": 12652643,
+   "frame": 1,
+   "slot": "activation_zone",
+   "label": [
+    "monster_zone"
+   ],
+   "decided_by": "agreement+adjudicated",
+   "clear": false,
+   "reader_changed": false
+  },
+  {
+   "unit": "12652643:3:activation_zone",
+   "card_id": 12652643,
+   "frame": 3,
+   "slot": "activation_zone",
+   "label": [
+    "graveyard"
+   ],
+   "decided_by": "third+adjudicated",
+   "clear": false,
+   "reader_changed": false
+  },
+  {
+   "unit": "1269512:0:action.quantity",
+   "card_id": 1269512,
+   "frame": 0,
+   "slot": "action.quantity",
+   "label": "all",
+   "decided_by": "third+adjudicated",
+   "decided_by_v2": "step7:agreement",
+   "clear": true
+  },
+  {
+   "unit": "1269512:1:action.dest_zone",
+   "card_id": 1269512,
+   "frame": 1,
+   "slot": "action.dest_zone",
+   "label": "not_stated",
+   "decided_by": "agreement",
+   "clear": true
+  },
+  {
+   "unit": "1269512:1:action.quantity",
+   "card_id": 1269512,
+   "frame": 1,
+   "slot": "action.quantity",
+   "label": "all",
+   "decided_by": "third+adjudicated",
+   "decided_by_v2": "step7:agreement",
+   "clear": true
+  },
+  {
+   "unit": "1269512:2:action.dest_zone",
+   "card_id": 1269512,
+   "frame": 2,
+   "slot": "action.dest_zone",
+   "label": "not_stated",
+   "decided_by": "agreement",
+   "clear": true
+  },
+  {
+   "unit": "1269512:2:action.quantity",
+   "card_id": 1269512,
+   "frame": 2,
+   "slot": "action.quantity",
+   "label": "1..1",
+   "decided_by": "agreement+adjudicated",
+   "decided_by_v2": "step7:agreement",
+   "clear": true
+  },
+  {
+   "unit": "1269512:2:action.source_zone",
+   "card_id": 1269512,
+   "frame": 2,
+   "slot": "action.source_zone",
+   "label": [
+    "monster_zone"
+   ],
+   "decided_by": "inplace:agreement",
+   "clear": true
+  },
+  {
+   "unit": "1269512:2:action.target_filter",
+   "card_id": 1269512,
+   "frame": 2,
+   "slot": "action.target_filter",
+   "label": {
+    "this_card": [
+     "is"
+    ]
+   },
+   "decided_by": "agreement+adjudicated",
+   "decided_by_v2": "step7:agreement",
+   "clear": true
+  },
+  {
+   "unit": "1269512:2:activation_zone",
+   "card_id": 1269512,
+   "frame": 2,
+   "slot": "activation_zone",
+   "label": [
+    "monster_zone"
+   ],
+   "decided_by": "agreement",
+   "clear": true
+  },
+  {
+   "unit": "13857930:0:activation_zone",
+   "card_id": 13857930,
+   "frame": 0,
+   "slot": "activation_zone",
+   "label": "not_stated",
+   "decided_by": "agreement+adjudicated",
+   "clear": false,
+   "reader_changed": false
+  },
+  {
+   "unit": "13857930:2:action.quantity",
+   "card_id": 13857930,
+   "frame": 2,
+   "slot": "action.quantity",
+   "label": "1..1",
+   "decided_by": "agreement",
+   "decided_by_v2": "step7:agreement",
+   "clear": true
+  },
+  {
+   "unit": "13857930:2:action.target_filter",
+   "card_id": 13857930,
+   "frame": 2,
+   "slot": "action.target_filter",
+   "label": {
+    "this_card": [
+     "is"
+    ]
+   },
+   "decided_by": "agreement",
+   "decided_by_v2": "step7:agreement",
+   "clear": true
+  },
+  {
+   "unit": "13857930:2:activation_zone",
+   "card_id": 13857930,
+   "frame": 2,
+   "slot": "activation_zone",
+   "label": "not_stated",
+   "decided_by": "agreement+adjudicated",
+   "clear": false,
+   "reader_changed": false
+  },
+  {
+   "unit": "14772491:1:action.quantity",
+   "card_id": 14772491,
+   "frame": 1,
+   "slot": "action.quantity",
+   "label": [
+    "1..1"
+   ],
+   "decided_by": "agreement",
+   "clear": true
+  },
+  {
+   "unit": "14772491:1:action.source_zone",
+   "card_id": 14772491,
+   "frame": 1,
+   "slot": "action.source_zone",
+   "label": [
+    "monster_zone"
+   ],
+   "decided_by": "agreement",
+   "clear": true
+  },
+  {
+   "unit": "14772491:1:action.target_filter",
+   "card_id": 14772491,
+   "frame": 1,
+   "slot": "action.target_filter",
+   "label": {
+    "card_types": [
+     "TYPE_MONSTER"
+    ],
+    "archetypes": [
+     "SET_NEO_SPACIAN"
+    ]
+   },
+   "decided_by": "agreement+adjudicated",
+   "clear": false,
+   "reader_changed": false
+  },
+  {
+   "unit": "14772491:1:activation_zone",
+   "card_id": 14772491,
+   "frame": 1,
+   "slot": "activation_zone",
+   "label": [
+    "spell_trap_zone"
+   ],
+   "decided_by": "agreement",
+   "clear": true
+  },
+  {
+   "unit": "14965712:0:action.source_zone",
+   "card_id": 14965712,
+   "frame": 0,
+   "slot": "action.source_zone",
+   "label": [
+    "hand"
+   ],
+   "decided_by": "agreement",
+   "clear": true
+  },
+  {
+   "unit": "14965712:1:action.source_zone",
+   "card_id": 14965712,
+   "frame": 1,
+   "slot": "action.source_zone",
+   "label": [
+    "hand"
+   ],
+   "decided_by": "agreement+adjudicated",
+   "clear": false,
+   "reader_changed": false
+  },
+  {
+   "unit": "1525329:0:activation_zone",
+   "card_id": 1525329,
+   "frame": 0,
+   "slot": "activation_zone",
+   "label": [
+    "monster_zone"
+   ],
+   "decided_by": "agreement+adjudicated",
+   "clear": false,
+   "reader_changed": false
+  },
+  {
+   "unit": "15327215:0:action.source_zone",
+   "card_id": 15327215,
+   "frame": 0,
+   "slot": "action.source_zone",
+   "label": [
+    "hand"
+   ],
+   "decided_by": "agreement+adjudicated",
+   "clear": false,
+   "reader_changed": false
+  },
+  {
+   "unit": "15327215:1:action.source_zone",
+   "card_id": 15327215,
+   "frame": 1,
+   "slot": "action.source_zone",
+   "label": [
+    "hand"
+   ],
+   "decided_by": "agreement",
+   "clear": true
+  },
+  {
+   "unit": "15502037:0:activation_zone",
+   "card_id": 15502037,
+   "frame": 0,
+   "slot": "activation_zone",
+   "label": [
+    "monster_zone"
+   ],
+   "decided_by": "agreement+adjudicated",
+   "clear": false,
+   "reader_changed": false
+  },
+  {
+   "unit": "15502037:1:activation_zone",
+   "card_id": 15502037,
+   "frame": 1,
+   "slot": "activation_zone",
+   "label": [
+    "monster_zone"
+   ],
+   "decided_by": "agreement",
+   "clear": true
+  },
+  {
+   "unit": "15771991:0:action.source_zone",
+   "card_id": 15771991,
+   "frame": 0,
+   "slot": "action.source_zone",
+   "label": [
+    "hand"
+   ],
+   "decided_by": "agreement",
+   "clear": true
+  },
+  {
+   "unit": "15771991:1:action.dest_zone",
+   "card_id": 15771991,
+   "frame": 1,
+   "slot": "action.dest_zone",
+   "label": "not_stated",
+   "decided_by": "agreement",
+   "clear": true
+  },
+  {
+   "unit": "15771991:1:action.quantity",
+   "card_id": 15771991,
+   "frame": 1,
+   "slot": "action.quantity",
+   "label": [
+    "1..1"
+   ],
+   "decided_by": "agreement+adjudicated",
+   "clear": false,
+   "reader_changed": true
+  },
+  {
+   "unit": "15771991:1:action.source_zone",
+   "card_id": 15771991,
+   "frame": 1,
+   "slot": "action.source_zone",
+   "label": [
+    "monster_zone"
+   ],
+   "decided_by": "agreement+adjudicated",
+   "clear": false,
+   "reader_changed": true
+  },
+  {
+   "unit": "15771991:1:action.target_filter",
+   "card_id": 15771991,
+   "frame": 1,
+   "slot": "action.target_filter",
+   "label": {
+    "this_card": [
+     "is"
+    ]
+   },
+   "decided_by": "agreement+adjudicated",
+   "decided_by_v2": "step7:agreement",
+   "clear": true
+  },
+  {
+   "unit": "15771991:1:activation_zone",
+   "card_id": 15771991,
+   "frame": 1,
+   "slot": "activation_zone",
+   "label": [
+    "monster_zone"
+   ],
+   "decided_by": "agreement",
+   "clear": true
+  },
+  {
+   "unit": "15771991:2:activation_zone",
+   "card_id": 15771991,
+   "frame": 2,
+   "slot": "activation_zone",
+   "label": [
+    "graveyard"
+   ],
+   "decided_by": "agreement",
+   "clear": true
+  },
+  {
+   "unit": "16006416:2:action.dest_zone",
+   "card_id": 16006416,
+   "frame": 2,
+   "slot": "action.dest_zone",
+   "label": "not_stated",
+   "decided_by": "agreement",
+   "clear": true
+  },
+  {
+   "unit": "16006416:2:action.quantity",
+   "card_id": 16006416,
+   "frame": 2,
+   "slot": "action.quantity",
+   "label": "not_stated",
+   "decided_by": "agreement",
+   "clear": true
+  },
+  {
+   "unit": "16006416:2:action.source_zone",
+   "card_id": 16006416,
+   "frame": 2,
+   "slot": "action.source_zone",
+   "label": [
+    "spell_trap_zone"
+   ],
+   "decided_by": "inplace:agreement",
+   "clear": true
+  },
+  {
+   "unit": "16006416:2:action.target_filter",
+   "card_id": 16006416,
+   "frame": 2,
+   "slot": "action.target_filter",
+   "label": {
+    "card_types": [
+     "TYPE_SPELL",
+     "TYPE_TRAP"
+    ],
+    "controller": [
+     "both"
+    ]
+   },
+   "decided_by": "third+adjudicated",
+   "clear": false,
+   "reader_changed": false
+  },
+  {
+   "unit": "17760003:0:activation_zone",
+   "card_id": 17760003,
+   "frame": 0,
+   "slot": "activation_zone",
+   "label": "not_stated",
+   "decided_by": "agreement+adjudicated",
+   "clear": false,
+   "reader_changed": false
+  },
+  {
+   "unit": "17760003:1:activation_zone",
+   "card_id": 17760003,
+   "frame": 1,
+   "slot": "activation_zone",
+   "label": [
+    "monster_zone"
+   ],
+   "decided_by": "agreement+adjudicated",
+   "clear": false,
+   "reader_changed": false
+  },
+  {
+   "unit": "18236002:0:activation_zone",
+   "card_id": 18236002,
+   "frame": 0,
+   "slot": "activation_zone",
+   "label": [
+    "graveyard"
+   ],
+   "decided_by": "agreement+adjudicated",
+   "clear": false,
+   "reader_changed": false
+  },
+  {
+   "unit": "18378992:0:action.quantity",
+   "card_id": 18378992,
+   "frame": 0,
+   "slot": "action.quantity",
+   "label": [
+    "2..2"
+   ],
+   "decided_by": "agreement",
+   "clear": true
+  },
+  {
+   "unit": "20351153:0:activation_zone",
+   "card_id": 20351153,
+   "frame": 0,
+   "slot": "activation_zone",
+   "label": [
+    "monster_zone"
+   ],
+   "decided_by": "agreement+adjudicated",
+   "clear": false,
+   "reader_changed": false
+  },
+  {
+   "unit": "2061963:1:action.target_filter",
+   "card_id": 2061963,
+   "frame": 1,
+   "slot": "action.target_filter",
+   "label": {
+    "controller": [
+     "opponent"
+    ]
+   },
+   "decided_by": "agreement+adjudicated",
+   "clear": false,
+   "reader_changed": false
+  },
+  {
+   "unit": "2137678:0:action.quantity",
+   "card_id": 2137678,
+   "frame": 0,
+   "slot": "action.quantity",
+   "label": "1..1",
+   "decided_by": "agreement+adjudicated",
+   "decided_by_v2": "step7:third",
+   "clear": false
+  },
+  {
+   "unit": "2137678:0:action.target_filter",
+   "card_id": 2137678,
+   "frame": 0,
+   "slot": "action.target_filter",
+   "label": {
+    "this_card": [
+     "is"
+    ]
+   },
+   "decided_by": "agreement+adjudicated",
+   "decided_by_v2": "step7:third",
+   "clear": false
+  },
+  {
+   "unit": "2137678:1:action.dest_zone",
+   "card_id": 2137678,
+   "frame": 1,
+   "slot": "action.dest_zone",
+   "label": "not_stated",
+   "decided_by": "agreement",
+   "clear": true
+  },
+  {
+   "unit": "2137678:1:activation_zone",
+   "card_id": 2137678,
+   "frame": 1,
+   "slot": "activation_zone",
+   "label": [
+    "monster_zone"
+   ],
+   "decided_by": "agreement",
+   "clear": true
+  },
+  {
+   "unit": "22082432:1:action.target_filter",
+   "card_id": 22082432,
+   "frame": 1,
+   "slot": "action.target_filter",
+   "label": {
+    "card_types": [
+     "TYPE_MONSTER"
+    ],
+    "controller": [
+     "both"
+    ],
+    "exclude": [
+     "names:The Winged Dragon of Ra"
+    ]
+   },
+   "decided_by": "agreement+adjudicated",
+   "clear": false,
+   "reader_changed": false
+  },
+  {
+   "unit": "22082432:1:activation_zone",
+   "card_id": 22082432,
+   "frame": 1,
+   "slot": "activation_zone",
+   "label": [
+    "graveyard"
+   ],
+   "decided_by": "agreement+adjudicated",
+   "clear": false,
+   "reader_changed": false
+  },
+  {
+   "unit": "22723778:0:action.source_zone",
+   "card_id": 22723778,
+   "frame": 0,
+   "slot": "action.source_zone",
+   "label": [
+    "monster_zone",
+    "spell_trap_zone"
+   ],
+   "decided_by": "agreement+adjudicated",
+   "clear": false,
+   "reader_changed": false
+  },
+  {
+   "unit": "22723778:0:action.target_filter",
+   "card_id": 22723778,
+   "frame": 0,
+   "slot": "action.target_filter",
+   "label": {
+    "controller": [
+     "opponent"
+    ]
+   },
+   "decided_by": "agreement+adjudicated",
+   "clear": false,
+   "reader_changed": false
+  },
+  {
+   "unit": "22723778:0:activation_zone",
+   "card_id": 22723778,
+   "frame": 0,
+   "slot": "activation_zone",
+   "label": [
+    "monster_zone"
+   ],
+   "decided_by": "agreement+adjudicated",
+   "clear": false,
+   "reader_changed": false
+  },
+  {
+   "unit": "22723778:1:activation_zone",
+   "card_id": 22723778,
+   "frame": 1,
+   "slot": "activation_zone",
+   "label": [
+    "monster_zone"
+   ],
+   "decided_by": "agreement",
+   "clear": true
+  },
+  {
+   "unit": "23168060:0:action.dest_zone",
+   "card_id": 23168060,
+   "frame": 0,
+   "slot": "action.dest_zone",
+   "label": "not_stated",
+   "decided_by": "agreement",
+   "clear": true
+  },
+  {
+   "unit": "23168060:0:action.quantity",
+   "card_id": 23168060,
+   "frame": 0,
+   "slot": "action.quantity",
+   "label": "1..1",
+   "decided_by": "agreement+adjudicated",
+   "decided_by_v2": "step7:agreement",
+   "clear": true
+  },
+  {
+   "unit": "23168060:0:action.source_zone",
+   "card_id": 23168060,
+   "frame": 0,
+   "slot": "action.source_zone",
+   "label": [
+    "monster_zone"
+   ],
+   "decided_by": "third+adjudicated",
+   "clear": false,
+   "reader_changed": true
+  },
+  {
+   "unit": "23168060:0:action.target_filter",
+   "card_id": 23168060,
+   "frame": 0,
+   "slot": "action.target_filter",
+   "label": {
+    "this_card": [
+     "is"
+    ]
+   },
+   "decided_by": "agreement+adjudicated",
+   "decided_by_v2": "step7:agreement",
+   "clear": true
+  },
+  {
+   "unit": "23562407:0:action.quantity",
+   "card_id": 23562407,
+   "frame": 0,
+   "slot": "action.quantity",
+   "label": [
+    "1..1"
+   ],
+   "decided_by": "agreement",
+   "clear": true
+  },
+  {
+   "unit": "23562407:0:action.source_zone",
+   "card_id": 23562407,
+   "frame": 0,
+   "slot": "action.source_zone",
+   "label": [
+    "monster_zone"
+   ],
+   "decided_by": "agreement+adjudicated",
+   "clear": false,
+   "reader_changed": false
+  },
+  {
+   "unit": "23562407:0:action.target_filter",
+   "card_id": 23562407,
+   "frame": 0,
+   "slot": "action.target_filter",
+   "label": {
+    "card_types": [
+     "TYPE_MONSTER"
+    ],
+    "races": [
+     "RACE_WARRIOR"
+    ],
+    "controller": [
+     "both"
+    ],
+    "position": [
+     "face_up"
+    ]
+   },
+   "decided_by": "third+adjudicated",
+   "clear": false,
+   "reader_changed": true
+  },
+  {
+   "unit": "23562407:1:action.quantity",
+   "card_id": 23562407,
+   "frame": 1,
+   "slot": "action.quantity",
+   "label": "not_stated",
+   "decided_by": "agreement",
+   "clear": true
+  },
+  {
+   "unit": "23562407:1:action.target_filter",
+   "card_id": 23562407,
+   "frame": 1,
+   "slot": "action.target_filter",
+   "label": "not_stated",
+   "decided_by": "agreement+adjudicated",
+   "clear": false,
+   "reader_changed": false
+  },
+  {
+   "unit": "23562407:1:activation_zone",
+   "card_id": 23562407,
+   "frame": 1,
+   "slot": "activation_zone",
+   "label": [
+    "spell_trap_zone"
+   ],
+   "decided_by": "agreement",
+   "clear": true
+  },
+  {
+   "unit": "23562407:2:action.dest_zone",
+   "card_id": 23562407,
+   "frame": 2,
+   "slot": "action.dest_zone",
+   "label": "not_stated",
+   "decided_by": "agreement",
+   "clear": true
+  },
+  {
+   "unit": "23562407:3:activation_zone",
+   "card_id": 23562407,
+   "frame": 3,
+   "slot": "activation_zone",
+   "label": [
+    "graveyard"
+   ],
+   "decided_by": "agreement",
+   "clear": true
+  },
+  {
+   "unit": "24919805:0:action.dest_zone",
+   "card_id": 24919805,
+   "frame": 0,
+   "slot": "action.dest_zone",
+   "label": "not_stated",
+   "decided_by": "agreement",
+   "clear": true
+  },
+  {
+   "unit": "26050548:0:activation_zone",
+   "card_id": 26050548,
+   "frame": 0,
+   "slot": "activation_zone",
+   "label": "not_stated",
+   "decided_by": "agreement+adjudicated",
+   "clear": false,
+   "reader_changed": false
+  },
+  {
+   "unit": "26050548:1:action.quantity",
+   "card_id": 26050548,
+   "frame": 1,
+   "slot": "action.quantity",
+   "label": "all",
+   "decided_by": "agreement",
+   "decided_by_v2": "step7:third",
+   "clear": false
+  },
+  {
+   "unit": "26050548:2:action.quantity",
+   "card_id": 26050548,
+   "frame": 2,
+   "slot": "action.quantity",
+   "label": "not_stated",
+   "decided_by": "third+adjudicated",
+   "clear": false,
+   "reader_changed": false
+  },
+  {
+   "unit": "26050548:2:action.target_filter",
+   "card_id": 26050548,
+   "frame": 2,
+   "slot": "action.target_filter",
+   "label": "not_stated",
+   "decided_by": "agreement",
+   "clear": true
+  },
+  {
+   "unit": "26050548:2:activation_zone",
+   "card_id": 26050548,
+   "frame": 2,
+   "slot": "activation_zone",
+   "label": [
+    "monster_zone"
+   ],
+   "decided_by": "agreement+adjudicated",
+   "clear": false,
+   "reader_changed": false
+  },
+  {
+   "unit": "26082229:0:activation_zone",
+   "card_id": 26082229,
+   "frame": 0,
+   "slot": "activation_zone",
+   "label": [
+    "monster_zone"
+   ],
+   "decided_by": "agreement+adjudicated",
+   "clear": false,
+   "reader_changed": false
+  },
+  {
+   "unit": "26202165:0:activation_zone",
+   "card_id": 26202165,
+   "frame": 0,
+   "slot": "activation_zone",
+   "label": [
+    "graveyard"
+   ],
+   "decided_by": "agreement+adjudicated",
+   "clear": false,
+   "reader_changed": false
+  },
+  {
+   "unit": "26984177:1:action.quantity",
+   "card_id": 26984177,
+   "frame": 1,
+   "slot": "action.quantity",
+   "label": "1..1",
+   "decided_by": "agreement",
+   "decided_by_v2": "step7:agreement",
+   "clear": true
+  },
+  {
+   "unit": "26984177:1:action.target_filter",
+   "card_id": 26984177,
+   "frame": 1,
+   "slot": "action.target_filter",
+   "label": {
+    "this_card": [
+     "is"
+    ]
+   },
+   "decided_by": "agreement+adjudicated",
+   "decided_by_v2": "step7:agreement",
+   "clear": true
+  },
+  {
+   "unit": "26984177:3:action.quantity",
+   "card_id": 26984177,
+   "frame": 3,
+   "slot": "action.quantity",
+   "label": [
+    "1..1"
+   ],
+   "decided_by": "third+adjudicated",
+   "clear": false,
+   "reader_changed": true
+  },
+  {
+   "unit": "26984177:3:action.target_filter",
+   "card_id": 26984177,
+   "frame": 3,
+   "slot": "action.target_filter",
+   "label": "not_stated",
+   "decided_by": "agreement+adjudicated",
+   "clear": false,
+   "reader_changed": false
+  },
+  {
+   "unit": "27354732:2:action.dest_zone",
+   "card_id": 27354732,
+   "frame": 2,
+   "slot": "action.dest_zone",
+   "label": "not_stated",
+   "decided_by": "agreement+adjudicated",
+   "clear": false,
+   "reader_changed": false
+  },
+  {
+   "unit": "27354732:2:action.quantity",
+   "card_id": 27354732,
+   "frame": 2,
+   "slot": "action.quantity",
+   "label": "1..1",
+   "decided_by": "agreement+adjudicated",
+   "decided_by_v2": "step7:agreement",
+   "clear": true
+  },
+  {
+   "unit": "27354732:2:action.source_zone",
+   "card_id": 27354732,
+   "frame": 2,
+   "slot": "action.source_zone",
+   "label": [
+    "monster_zone"
+   ],
+   "decided_by": "inplace:agreement",
+   "clear": true
+  },
+  {
+   "unit": "27354732:2:action.target_filter",
+   "card_id": 27354732,
+   "frame": 2,
+   "slot": "action.target_filter",
+   "label": {
+    "this_card": [
+     "is"
+    ]
+   },
+   "decided_by": "agreement",
+   "decided_by_v2": "step7:agreement",
+   "clear": true
+  },
+  {
+   "unit": "28654932:0:action.quantity",
+   "card_id": 28654932,
+   "frame": 0,
+   "slot": "action.quantity",
+   "label": [
+    "1..*"
+   ],
+   "decided_by": "agreement+adjudicated",
+   "clear": false,
+   "reader_changed": false
+  },
+  {
+   "unit": "28654932:0:action.source_zone",
+   "card_id": 28654932,
+   "frame": 0,
+   "slot": "action.source_zone",
+   "label": [
+    "monster_zone"
+   ],
+   "decided_by": "agreement",
+   "clear": true
+  },
+  {
+   "unit": "28654932:0:action.target_filter",
+   "card_id": 28654932,
+   "frame": 0,
+   "slot": "action.target_filter",
+   "label": {
+    "card_types": [
+     "TYPE_EFFECT"
+    ],
+    "level_min": [
+     "5"
+    ],
+    "controller": [
+     "both"
+    ]
+   },
+   "decided_by": "agreement+adjudicated",
+   "clear": false,
+   "reader_changed": false
+  },
+  {
+   "unit": "28868394:1:action.source_zone",
+   "card_id": 28868394,
+   "frame": 1,
+   "slot": "action.source_zone",
+   "label": [
+    "hand"
+   ],
+   "decided_by": "agreement",
+   "clear": true
+  },
+  {
+   "unit": "29177818:0:action.source_zone",
+   "card_id": 29177818,
+   "frame": 0,
+   "slot": "action.source_zone",
+   "label": [
+    "hand"
+   ],
+   "decided_by": "agreement",
+   "clear": true
+  },
+  {
+   "unit": "29177818:1:action.source_zone",
+   "card_id": 29177818,
+   "frame": 1,
+   "slot": "action.source_zone",
+   "label": [
+    "graveyard"
+   ],
+   "decided_by": "agreement",
+   "clear": true
+  },
+  {
+   "unit": "30488793:0:action.dest_zone",
+   "card_id": 30488793,
+   "frame": 0,
+   "slot": "action.dest_zone",
+   "label": "not_stated",
+   "decided_by": "agreement",
+   "clear": true
+  },
+  {
+   "unit": "30757396:0:action.dest_zone",
+   "card_id": 30757396,
+   "frame": 0,
+   "slot": "action.dest_zone",
+   "label": "not_stated",
+   "decided_by": "agreement",
+   "clear": true
+  },
+  {
+   "unit": "30757396:1:action.dest_zone",
+   "card_id": 30757396,
+   "frame": 1,
+   "slot": "action.dest_zone",
+   "label": "not_stated",
+   "decided_by": "agreement",
+   "clear": true
+  },
+  {
+   "unit": "32086564:2:action.quantity",
+   "card_id": 32086564,
+   "frame": 2,
+   "slot": "action.quantity",
+   "label": [
+    "1..1"
+   ],
+   "decided_by": "agreement",
+   "clear": true
+  },
+  {
+   "unit": "32086564:2:action.source_zone",
+   "card_id": 32086564,
+   "frame": 2,
+   "slot": "action.source_zone",
+   "label": [
+    "monster_zone"
+   ],
+   "decided_by": "agreement",
+   "clear": true
+  },
+  {
+   "unit": "32086564:2:action.target_filter",
+   "card_id": 32086564,
+   "frame": 2,
+   "slot": "action.target_filter",
+   "label": {
+    "card_types": [
+     "TYPE_MONSTER"
+    ],
+    "controller": [
+     "opponent"
+    ]
+   },
+   "decided_by": "agreement",
+   "clear": true
+  },
+  {
+   "unit": "32245230:1:action.dest_zone",
+   "card_id": 32245230,
+   "frame": 1,
+   "slot": "action.dest_zone",
+   "label": "not_stated",
+   "decided_by": "agreement+adjudicated",
+   "clear": false,
+   "reader_changed": false
+  },
+  {
+   "unit": "32245230:1:action.quantity",
+   "card_id": 32245230,
+   "frame": 1,
+   "slot": "action.quantity",
+   "label": "1..1",
+   "decided_by": "agreement+adjudicated",
+   "decided_by_v2": "step7:agreement",
+   "clear": true
+  },
+  {
+   "unit": "32245230:1:action.source_zone",
+   "card_id": 32245230,
+   "frame": 1,
+   "slot": "action.source_zone",
+   "label": [
+    "spell_trap_zone"
+   ],
+   "decided_by": "inplace:agreement",
+   "clear": true
+  },
+  {
+   "unit": "32245230:1:action.target_filter",
+   "card_id": 32245230,
+   "frame": 1,
+   "slot": "action.target_filter",
+   "label": {
+    "this_card": [
+     "is"
+    ]
+   },
+   "decided_by": "agreement+adjudicated",
+   "decided_by_v2": "step7:agreement",
+   "clear": true
+  },
+  {
+   "unit": "32354768:3:action.dest_zone",
+   "card_id": 32354768,
+   "frame": 3,
+   "slot": "action.dest_zone",
+   "label": [
+    "deck"
+   ],
+   "decided_by": "agreement",
+   "clear": true
+  },
+  {
+   "unit": "32557233:0:action.target_filter",
+   "card_id": 32557233,
+   "frame": 0,
+   "slot": "action.target_filter",
+   "label": {
+    "card_types": [
+     "TYPE_MONSTER"
+    ],
+    "archetypes": [
+     "SET_RIKKA"
+    ],
+    "races": [
+     "RACE_PLANT"
+    ],
+    "controller": [
+     "you"
+    ]
+   },
+   "decided_by": "agreement+adjudicated",
+   "clear": false,
+   "reader_changed": false
+  },
+  {
+   "unit": "33420078:0:action.source_zone",
+   "card_id": 33420078,
+   "frame": 0,
+   "slot": "action.source_zone",
+   "label": [
+    "graveyard"
+   ],
+   "decided_by": "agreement",
+   "clear": true
+  },
+  {
+   "unit": "3355732:2:action.quantity",
+   "card_id": 3355732,
+   "frame": 2,
+   "slot": "action.quantity",
+   "label": "not_stated",
+   "decided_by": "third+adjudicated",
+   "clear": false,
+   "reader_changed": true
+  },
+  {
+   "unit": "34318086:1:activation_zone",
+   "card_id": 34318086,
+   "frame": 1,
+   "slot": "activation_zone",
+   "label": [
+    "monster_zone"
+   ],
+   "decided_by": "agreement",
+   "clear": true
+  },
+  {
+   "unit": "34559295:0:action.quantity",
+   "card_id": 34559295,
+   "frame": 0,
+   "slot": "action.quantity",
+   "label": [
+    "2..2"
+   ],
+   "decided_by": "agreement",
+   "clear": true
+  },
+  {
+   "unit": "34559295:0:action.target_filter",
+   "card_id": 34559295,
+   "frame": 0,
+   "slot": "action.target_filter",
+   "label": "not_stated",
+   "decided_by": "agreement+adjudicated",
+   "clear": false,
+   "reader_changed": false
+  },
+  {
+   "unit": "35058588:0:action.dest_zone",
+   "card_id": 35058588,
+   "frame": 0,
+   "slot": "action.dest_zone",
+   "label": "not_stated",
+   "decided_by": "agreement",
+   "clear": true
+  },
+  {
+   "unit": "35058588:0:action.target_filter",
+   "card_id": 35058588,
+   "frame": 0,
+   "slot": "action.target_filter",
+   "label": {
+    "card_types": [
+     "TYPE_MONSTER"
+    ],
+    "archetypes": [
+     "SET_CUBIC"
+    ],
+    "controller": [
+     "both"
+    ],
+    "position": [
+     "face_up"
+    ]
+   },
+   "decided_by": "agreement+adjudicated",
+   "clear": false,
+   "reader_changed": false
+  },
+  {
+   "unit": "35346968:1:action.dest_zone",
+   "card_id": 35346968,
+   "frame": 1,
+   "slot": "action.dest_zone",
+   "label": "not_stated",
+   "decided_by": "agreement",
+   "clear": true
+  },
+  {
+   "unit": "35886170:0:activation_zone",
+   "card_id": 35886170,
+   "frame": 0,
+   "slot": "activation_zone",
+   "label": [
+    "monster_zone"
+   ],
+   "decided_by": "agreement+adjudicated",
+   "clear": false,
+   "reader_changed": false
+  },
+  {
+   "unit": "35886170:1:activation_zone",
+   "card_id": 35886170,
+   "frame": 1,
+   "slot": "activation_zone",
+   "label": [
+    "xyz_material"
+   ],
+   "decided_by": "agreement+adjudicated+spot",
+   "clear": false,
+   "reader_changed": false
+  },
+  {
+   "unit": "35886170:2:activation_zone",
+   "card_id": 35886170,
+   "frame": 2,
+   "slot": "activation_zone",
+   "label": [
+    "xyz_material"
+   ],
+   "decided_by": "agreement+spot",
+   "clear": true
+  },
+  {
+   "unit": "36750412:0:activation_zone",
+   "card_id": 36750412,
+   "frame": 0,
+   "slot": "activation_zone",
+   "label": [
+    "monster_zone"
+   ],
+   "decided_by": "agreement+adjudicated",
+   "clear": false,
+   "reader_changed": false
+  },
+  {
+   "unit": "37042505:1:action.dest_zone",
+   "card_id": 37042505,
+   "frame": 1,
+   "slot": "action.dest_zone",
+   "label": "not_stated",
+   "decided_by": "agreement",
+   "clear": true
+  },
+  {
+   "unit": "37042505:1:action.quantity",
+   "card_id": 37042505,
+   "frame": 1,
+   "slot": "action.quantity",
+   "label": "not_stated",
+   "decided_by": "agreement",
+   "clear": true
+  },
+  {
+   "unit": "37042505:1:action.source_zone",
+   "card_id": 37042505,
+   "frame": 1,
+   "slot": "action.source_zone",
+   "label": "not_stated",
+   "decided_by": "agreement",
+   "clear": true
+  },
+  {
+   "unit": "37042505:1:action.target_filter",
+   "card_id": 37042505,
+   "frame": 1,
+   "slot": "action.target_filter",
+   "label": "not_stated",
+   "decided_by": "agreement",
+   "clear": true
+  },
+  {
+   "unit": "37953640:0:activation_zone",
+   "card_id": 37953640,
+   "frame": 0,
+   "slot": "activation_zone",
+   "label": [
+    "monster_zone"
+   ],
+   "decided_by": "agreement+adjudicated",
+   "clear": false,
+   "reader_changed": true
+  },
+  {
+   "unit": "3806388:0:activation_zone",
+   "card_id": 3806388,
+   "frame": 0,
+   "slot": "activation_zone",
+   "label": "not_stated",
+   "decided_by": "agreement+adjudicated",
+   "clear": false,
+   "reader_changed": false
+  },
+  {
+   "unit": "3806388:1:activation_zone",
+   "card_id": 3806388,
+   "frame": 1,
+   "slot": "activation_zone",
+   "label": [
+    "monster_zone"
+   ],
+   "decided_by": "agreement+adjudicated",
+   "clear": false,
+   "reader_changed": false
+  },
+  {
+   "unit": "3806388:2:action.source_zone",
+   "card_id": 3806388,
+   "frame": 2,
+   "slot": "action.source_zone",
+   "label": [
+    "hand"
+   ],
+   "decided_by": "third+adjudicated",
+   "clear": false,
+   "reader_changed": false
+  },
+  {
+   "unit": "3806388:3:activation_zone",
+   "card_id": 3806388,
+   "frame": 3,
+   "slot": "activation_zone",
+   "label": [
+    "monster_zone"
+   ],
+   "decided_by": "agreement",
+   "clear": true
+  },
+  {
+   "unit": "38199696:0:action.dest_zone",
+   "card_id": 38199696,
+   "frame": 0,
+   "slot": "action.dest_zone",
+   "label": "not_stated",
+   "decided_by": "agreement",
+   "clear": true
+  },
+  {
+   "unit": "38625110:0:action.quantity",
+   "card_id": 38625110,
+   "frame": 0,
+   "slot": "action.quantity",
+   "label": [
+    "7..7"
+   ],
+   "decided_by": "agreement",
+   "clear": true
+  },
+  {
+   "unit": "38745241:0:activation_zone",
+   "card_id": 38745241,
+   "frame": 0,
+   "slot": "activation_zone",
+   "label": [
+    "monster_zone"
+   ],
+   "decided_by": "agreement+adjudicated",
+   "clear": false,
+   "reader_changed": false
+  },
+  {
+   "unit": "38910263:0:action.source_zone",
+   "card_id": 38910263,
+   "frame": 0,
+   "slot": "action.source_zone",
+   "label": [
+    "hand"
+   ],
+   "decided_by": "agreement",
+   "clear": true
+  },
+  {
+   "unit": "40348946:0:activation_zone",
+   "card_id": 40348946,
+   "frame": 0,
+   "slot": "activation_zone",
+   "label": [
+    "graveyard"
+   ],
+   "decided_by": "agreement+adjudicated",
+   "clear": false,
+   "reader_changed": false
+  },
+  {
+   "unit": "40933924:0:activation_zone",
+   "card_id": 40933924,
+   "frame": 0,
+   "slot": "activation_zone",
+   "label": [
+    "monster_zone"
+   ],
+   "decided_by": "agreement+adjudicated",
+   "clear": false,
+   "reader_changed": false
+  },
+  {
+   "unit": "42542842:0:action.source_zone",
+   "card_id": 42542842,
+   "frame": 0,
+   "slot": "action.source_zone",
+   "label": [
+    "graveyard"
+   ],
+   "decided_by": "agreement",
+   "clear": true
+  },
+  {
+   "unit": "42647539:0:action.dest_zone",
+   "card_id": 42647539,
+   "frame": 0,
+   "slot": "action.dest_zone",
+   "label": "not_stated",
+   "decided_by": "agreement+adjudicated",
+   "clear": false,
+   "reader_changed": false
+  },
+  {
+   "unit": "42647539:0:activation_zone",
+   "card_id": 42647539,
+   "frame": 0,
+   "slot": "activation_zone",
+   "label": [
+    "monster_zone"
+   ],
+   "decided_by": "agreement+adjudicated",
+   "clear": false,
+   "reader_changed": false
+  },
+  {
+   "unit": "42647539:1:action.dest_zone",
+   "card_id": 42647539,
+   "frame": 1,
+   "slot": "action.dest_zone",
+   "label": "not_stated",
+   "decided_by": "agreement",
+   "clear": true
+  },
+  {
+   "unit": "42647539:1:activation_zone",
+   "card_id": 42647539,
+   "frame": 1,
+   "slot": "activation_zone",
+   "label": [
+    "monster_zone"
+   ],
+   "decided_by": "agreement",
+   "clear": true
+  },
+  {
+   "unit": "42647539:2:action.dest_zone",
+   "card_id": 42647539,
+   "frame": 2,
+   "slot": "action.dest_zone",
+   "label": "not_stated",
+   "decided_by": "agreement",
+   "clear": true
+  },
+  {
+   "unit": "42647539:2:activation_zone",
+   "card_id": 42647539,
+   "frame": 2,
+   "slot": "activation_zone",
+   "label": [
+    "monster_zone"
+   ],
+   "decided_by": "agreement",
+   "clear": true
+  },
+  {
+   "unit": "43236494:1:action.quantity",
+   "card_id": 43236494,
+   "frame": 1,
+   "slot": "action.quantity",
+   "label": "not_stated",
+   "decided_by": "agreement",
+   "clear": true
+  },
+  {
+   "unit": "43236494:1:action.target_filter",
+   "card_id": 43236494,
+   "frame": 1,
+   "slot": "action.target_filter",
+   "label": "not_stated",
+   "decided_by": "agreement+adjudicated",
+   "clear": false,
+   "reader_changed": false
+  },
+  {
+   "unit": "43236494:2:action.quantity",
+   "card_id": 43236494,
+   "frame": 2,
+   "slot": "action.quantity",
+   "label": [
+    "1..1"
+   ],
+   "decided_by": "agreement",
+   "clear": true
+  },
+  {
+   "unit": "43236494:2:action.target_filter",
+   "card_id": 43236494,
+   "frame": 2,
+   "slot": "action.target_filter",
+   "label": "not_stated",
+   "decided_by": "agreement+adjudicated",
+   "clear": false,
+   "reader_changed": false
+  },
+  {
+   "unit": "44221928:0:action.quantity",
+   "card_id": 44221928,
+   "frame": 0,
+   "slot": "action.quantity",
+   "label": [
+    "1..1"
+   ],
+   "decided_by": "agreement",
+   "clear": true
+  },
+  {
+   "unit": "44221928:0:action.source_zone",
+   "card_id": 44221928,
+   "frame": 0,
+   "slot": "action.source_zone",
+   "label": [
+    "hand",
+    "monster_zone"
+   ],
+   "decided_by": "agreement",
+   "clear": true
+  },
+  {
+   "unit": "44221928:0:action.target_filter",
+   "card_id": 44221928,
+   "frame": 0,
+   "slot": "action.target_filter",
+   "label": {
+    "card_types": [
+     "TYPE_RITUAL"
+    ],
+    "attributes": [
+     "ATTRIBUTE_WIND"
+    ],
+    "controller": [
+     "you"
+    ]
+   },
+   "decided_by": "third",
+   "clear": false
+  },
+  {
+   "unit": "44482554:0:activation_zone",
+   "card_id": 44482554,
+   "frame": 0,
+   "slot": "activation_zone",
+   "label": [
+    "graveyard"
+   ],
+   "decided_by": "agreement+adjudicated",
+   "clear": false,
+   "reader_changed": false
+  },
+  {
+   "unit": "45222299:0:activation_zone",
+   "card_id": 45222299,
+   "frame": 0,
+   "slot": "activation_zone",
+   "label": [
+    "monster_zone"
+   ],
+   "decided_by": "agreement+adjudicated",
+   "clear": false,
+   "reader_changed": false
+  },
+  {
+   "unit": "45974017:2:action.dest_zone",
+   "card_id": 45974017,
+   "frame": 2,
+   "slot": "action.dest_zone",
+   "label": "not_stated",
+   "decided_by": "agreement",
+   "clear": true
+  },
+  {
+   "unit": "46083111:0:activation_zone",
+   "card_id": 46083111,
+   "frame": 0,
+   "slot": "activation_zone",
+   "label": [
+    "monster_zone"
+   ],
+   "decided_by": "agreement+adjudicated",
+   "clear": false,
+   "reader_changed": false
+  },
+  {
+   "unit": "46083111:1:activation_zone",
+   "card_id": 46083111,
+   "frame": 1,
+   "slot": "activation_zone",
+   "label": "not_stated",
+   "decided_by": "agreement+adjudicated",
+   "clear": false,
+   "reader_changed": false
+  },
+  {
+   "unit": "464362:0:activation_zone",
+   "card_id": 464362,
+   "frame": 0,
+   "slot": "activation_zone",
+   "label": [
+    "monster_zone"
+   ],
+   "decided_by": "agreement+adjudicated",
+   "clear": false,
+   "reader_changed": false
+  },
+  {
+   "unit": "464362:1:action.quantity",
+   "card_id": 464362,
+   "frame": 1,
+   "slot": "action.quantity",
+   "label": "all",
+   "decided_by": "third+adjudicated",
+   "decided_by_v2": "step7:agreement",
+   "clear": true
+  },
+  {
+   "unit": "46508640:0:action.quantity",
+   "card_id": 46508640,
+   "frame": 0,
+   "slot": "action.quantity",
+   "label": "1..1",
+   "decided_by": "agreement",
+   "decided_by_v2": "step7:agreement",
+   "clear": true
+  },
+  {
+   "unit": "46508640:0:action.target_filter",
+   "card_id": 46508640,
+   "frame": 0,
+   "slot": "action.target_filter",
+   "label": {
+    "this_card": [
+     "is"
+    ]
+   },
+   "decided_by": "agreement+adjudicated",
+   "decided_by_v2": "step7:agreement",
+   "clear": true
+  },
+  {
+   "unit": "49144107:0:action.dest_zone",
+   "card_id": 49144107,
+   "frame": 0,
+   "slot": "action.dest_zone",
+   "label": "not_stated",
+   "decided_by": "agreement+adjudicated",
+   "clear": false,
+   "reader_changed": false
+  },
+  {
+   "unit": "49144107:0:activation_zone",
+   "card_id": 49144107,
+   "frame": 0,
+   "slot": "activation_zone",
+   "label": [
+    "monster_zone"
+   ],
+   "decided_by": "agreement",
+   "clear": true
+  },
+  {
+   "unit": "50139096:0:action.quantity",
+   "card_id": 50139096,
+   "frame": 0,
+   "slot": "action.quantity",
+   "label": "1..1",
+   "decided_by": "agreement+adjudicated",
+   "decided_by_v2": "step7:agreement",
+   "clear": true
+  },
+  {
+   "unit": "50139096:0:action.target_filter",
+   "card_id": 50139096,
+   "frame": 0,
+   "slot": "action.target_filter",
+   "label": {
+    "this_card": [
+     "is"
+    ]
+   },
+   "decided_by": "agreement+adjudicated",
+   "decided_by_v2": "step7:agreement",
+   "clear": true
+  },
+  {
+   "unit": "50139096:1:activation_zone",
+   "card_id": 50139096,
+   "frame": 1,
+   "slot": "activation_zone",
+   "label": [
+    "monster_zone"
+   ],
+   "decided_by": "agreement",
+   "clear": true
+  },
+  {
+   "unit": "50139096:2:activation_zone",
+   "card_id": 50139096,
+   "frame": 2,
+   "slot": "activation_zone",
+   "label": [
+    "graveyard"
+   ],
+   "decided_by": "agreement",
+   "clear": true
+  },
+  {
+   "unit": "5041348:0:action.quantity",
+   "card_id": 5041348,
+   "frame": 0,
+   "slot": "action.quantity",
+   "label": [
+    "1..1"
+   ],
+   "decided_by": "agreement",
+   "clear": true
+  },
+  {
+   "unit": "5041348:0:action.source_zone",
+   "card_id": 5041348,
+   "frame": 0,
+   "slot": "action.source_zone",
+   "label": "not_stated",
+   "decided_by": "agreement",
+   "clear": true
+  },
+  {
+   "unit": "5041348:0:action.target_filter",
+   "card_id": 5041348,
+   "frame": 0,
+   "slot": "action.target_filter",
+   "label": {
+    "card_types": [
+     "TYPE_MONSTER"
+    ],
+    "controller": [
+     "opponent"
+    ]
+   },
+   "decided_by": "agreement",
+   "clear": true
+  },
+  {
+   "unit": "5041348:1:action.dest_zone",
+   "card_id": 5041348,
+   "frame": 1,
+   "slot": "action.dest_zone",
+   "label": "not_stated",
+   "decided_by": "agreement",
+   "clear": true
+  },
+  {
+   "unit": "5041348:1:action.quantity",
+   "card_id": 5041348,
+   "frame": 1,
+   "slot": "action.quantity",
+   "label": "1..1",
+   "decided_by": "agreement",
+   "decided_by_v2": "step7:agreement",
+   "clear": true
+  },
+  {
+   "unit": "5041348:1:action.source_zone",
+   "card_id": 5041348,
+   "frame": 1,
+   "slot": "action.source_zone",
+   "label": [
+    "monster_zone"
+   ],
+   "decided_by": "inplace:agreement",
+   "clear": true
+  },
+  {
+   "unit": "5041348:1:action.target_filter",
+   "card_id": 5041348,
+   "frame": 1,
+   "slot": "action.target_filter",
+   "label": {
+    "this_card": [
+     "is"
+    ]
+   },
+   "decided_by": "agreement",
+   "decided_by_v2": "step7:agreement",
+   "clear": true
+  },
+  {
+   "unit": "5041348:1:activation_zone",
+   "card_id": 5041348,
+   "frame": 1,
+   "slot": "activation_zone",
+   "label": [
+    "monster_zone"
+   ],
+   "decided_by": "agreement",
+   "clear": true
+  },
+  {
+   "unit": "5125629:0:activation_zone",
+   "card_id": 5125629,
+   "frame": 0,
+   "slot": "activation_zone",
+   "label": [
+    "hand"
+   ],
+   "decided_by": "agreement",
+   "clear": true
+  },
+  {
+   "unit": "51701885:0:activation_zone",
+   "card_id": 51701885,
+   "frame": 0,
+   "slot": "activation_zone",
+   "label": [
+    "banished"
+   ],
+   "decided_by": "agreement+adjudicated",
+   "clear": false,
+   "reader_changed": false
+  },
+  {
+   "unit": "51701885:1:action.quantity",
+   "card_id": 51701885,
+   "frame": 1,
+   "slot": "action.quantity",
+   "label": [
+    "1..1"
+   ],
+   "decided_by": "agreement",
+   "clear": true
+  },
+  {
+   "unit": "51701885:1:action.source_zone",
+   "card_id": 51701885,
+   "frame": 1,
+   "slot": "action.source_zone",
+   "label": [
+    "banished"
+   ],
+   "decided_by": "agreement",
+   "clear": true
+  },
+  {
+   "unit": "51701885:1:action.target_filter",
+   "card_id": 51701885,
+   "frame": 1,
+   "slot": "action.target_filter",
+   "label": {
+    "card_types": [
+     "TYPE_MONSTER"
+    ],
+    "races": [
+     "RACE_PSYCHIC"
+    ],
+    "atk_max": [
+     "1500"
+    ],
+    "controller": [
+     "you"
+    ]
+   },
+   "decided_by": "third",
+   "clear": false
+  },
+  {
+   "unit": "52495649:0:activation_zone",
+   "card_id": 52495649,
+   "frame": 0,
+   "slot": "activation_zone",
+   "label": "not_stated",
+   "decided_by": "agreement+adjudicated",
+   "clear": false,
+   "reader_changed": false
+  },
+  {
+   "unit": "52495649:1:activation_zone",
+   "card_id": 52495649,
+   "frame": 1,
+   "slot": "activation_zone",
+   "label": [
+    "monster_zone"
+   ],
+   "decided_by": "agreement",
+   "clear": true
+  },
+  {
+   "unit": "52497105:0:action.dest_zone",
+   "card_id": 52497105,
+   "frame": 0,
+   "slot": "action.dest_zone",
+   "label": "not_stated",
+   "decided_by": "agreement",
+   "clear": true
+  },
+  {
+   "unit": "53085623:0:action.dest_zone",
+   "card_id": 53085623,
+   "frame": 0,
+   "slot": "action.dest_zone",
+   "label": [
+    "monster_zone"
+   ],
+   "decided_by": "third+adjudicated",
+   "clear": false,
+   "reader_changed": true
+  },
+  {
+   "unit": "53085623:0:action.quantity",
+   "card_id": 53085623,
+   "frame": 0,
+   "slot": "action.quantity",
+   "label": "all",
+   "decided_by": "third+adjudicated",
+   "decided_by_v2": "step7:agreement",
+   "clear": true
+  },
+  {
+   "unit": "53085623:1:activation_zone",
+   "card_id": 53085623,
+   "frame": 1,
+   "slot": "activation_zone",
+   "label": [
+    "graveyard"
+   ],
+   "decided_by": "agreement+adjudicated",
+   "clear": false,
+   "reader_changed": false
+  },
+  {
+   "unit": "53154400:0:activation_zone",
+   "card_id": 53154400,
+   "frame": 0,
+   "slot": "activation_zone",
+   "label": [
+    "monster_zone"
+   ],
+   "decided_by": "agreement+adjudicated",
+   "clear": false,
+   "reader_changed": false
+  },
+  {
+   "unit": "53154400:1:activation_zone",
+   "card_id": 53154400,
+   "frame": 1,
+   "slot": "activation_zone",
+   "label": [
+    "graveyard"
+   ],
+   "decided_by": "agreement",
+   "clear": true
+  },
+  {
+   "unit": "54525057:1:activation_zone",
+   "card_id": 54525057,
+   "frame": 1,
+   "slot": "activation_zone",
+   "label": [
+    "monster_zone"
+   ],
+   "decided_by": "agreement+adjudicated",
+   "clear": false,
+   "reader_changed": false
+  },
+  {
+   "unit": "54525057:2:activation_zone",
+   "card_id": 54525057,
+   "frame": 2,
+   "slot": "activation_zone",
+   "label": [
+    "monster_zone"
+   ],
+   "decided_by": "agreement",
+   "clear": true
+  },
+  {
+   "unit": "54862960:0:action.quantity",
+   "card_id": 54862960,
+   "frame": 0,
+   "slot": "action.quantity",
+   "label": "1..1",
+   "decided_by": "agreement+adjudicated",
+   "decided_by_v2": "step7:agreement",
+   "clear": true
+  },
+  {
+   "unit": "54862960:0:action.target_filter",
+   "card_id": 54862960,
+   "frame": 0,
+   "slot": "action.target_filter",
+   "label": {
+    "this_card": [
+     "is"
+    ]
+   },
+   "decided_by": "agreement",
+   "decided_by_v2": "step7:agreement",
+   "clear": true
+  },
+  {
+   "unit": "54862960:0:activation_zone",
+   "card_id": 54862960,
+   "frame": 0,
+   "slot": "activation_zone",
+   "label": [
+    "monster_zone"
+   ],
+   "decided_by": "agreement+adjudicated",
+   "clear": false,
+   "reader_changed": false
+  },
+  {
+   "unit": "54862960:1:activation_zone",
+   "card_id": 54862960,
+   "frame": 1,
+   "slot": "activation_zone",
+   "label": [
+    "monster_zone"
+   ],
+   "decided_by": "agreement",
+   "clear": true
+  },
+  {
+   "unit": "54862960:2:action.quantity",
+   "card_id": 54862960,
+   "frame": 2,
+   "slot": "action.quantity",
+   "label": "not_stated",
+   "decided_by": "agreement",
+   "clear": true
+  },
+  {
+   "unit": "54862960:2:action.target_filter",
+   "card_id": 54862960,
+   "frame": 2,
+   "slot": "action.target_filter",
+   "label": "not_stated",
+   "decided_by": "agreement",
+   "clear": true
+  },
+  {
+   "unit": "54862960:2:activation_zone",
+   "card_id": 54862960,
+   "frame": 2,
+   "slot": "activation_zone",
+   "label": [
+    "monster_zone"
+   ],
+   "decided_by": "agreement+adjudicated",
+   "clear": false,
+   "reader_changed": false
+  },
+  {
+   "unit": "54862960:3:action.dest_zone",
+   "card_id": 54862960,
+   "frame": 3,
+   "slot": "action.dest_zone",
+   "label": [
+    "monster_zone"
+   ],
+   "decided_by": "agreement",
+   "clear": true
+  },
+  {
+   "unit": "55106249:1:action.dest_zone",
+   "card_id": 55106249,
+   "frame": 1,
+   "slot": "action.dest_zone",
+   "label": [
+    "monster_zone"
+   ],
+   "decided_by": "agreement+adjudicated",
+   "clear": false,
+   "reader_changed": true
+  },
+  {
+   "unit": "55106249:1:activation_zone",
+   "card_id": 55106249,
+   "frame": 1,
+   "slot": "activation_zone",
+   "label": [
+    "monster_zone"
+   ],
+   "decided_by": "agreement+adjudicated",
+   "clear": false,
+   "reader_changed": false
+  },
+  {
+   "unit": "55106249:2:action.dest_zone",
+   "card_id": 55106249,
+   "frame": 2,
+   "slot": "action.dest_zone",
+   "label": "not_stated",
+   "decided_by": "agreement",
+   "clear": true
+  },
+  {
+   "unit": "55106249:2:activation_zone",
+   "card_id": 55106249,
+   "frame": 2,
+   "slot": "activation_zone",
+   "label": [
+    "monster_zone"
+   ],
+   "decided_by": "agreement",
+   "clear": true
+  },
+  {
+   "unit": "55106249:3:action.quantity",
+   "card_id": 55106249,
+   "frame": 3,
+   "slot": "action.quantity",
+   "label": "1..1",
+   "decided_by": "agreement",
+   "decided_by_v2": "step7:agreement",
+   "clear": true
+  },
+  {
+   "unit": "55106249:3:action.target_filter",
+   "card_id": 55106249,
+   "frame": 3,
+   "slot": "action.target_filter",
+   "label": {
+    "this_card": [
+     "is"
+    ]
+   },
+   "decided_by": "agreement",
+   "decided_by_v2": "step7:agreement",
+   "clear": true
+  },
+  {
+   "unit": "55106249:4:activation_zone",
+   "card_id": 55106249,
+   "frame": 4,
+   "slot": "activation_zone",
+   "label": [
+    "extra_deck"
+   ],
+   "decided_by": "third+adjudicated",
+   "clear": false,
+   "reader_changed": false
+  },
+  {
+   "unit": "55276522:1:action.quantity",
+   "card_id": 55276522,
+   "frame": 1,
+   "slot": "action.quantity",
+   "label": [
+    "3..3"
+   ],
+   "decided_by": "agreement+adjudicated",
+   "clear": false,
+   "reader_changed": false
+  },
+  {
+   "unit": "55276522:1:action.target_filter",
+   "card_id": 55276522,
+   "frame": 1,
+   "slot": "action.target_filter",
+   "label": {
+    "card_types": [
+     "TYPE_MONSTER"
+    ],
+    "archetypes": [
+     "SET_RYU_GE"
+    ],
+    "controller": [
+     "you"
+    ]
+   },
+   "decided_by": "agreement+adjudicated",
+   "clear": false,
+   "reader_changed": false
+  },
+  {
+   "unit": "55415564:0:action.dest_zone",
+   "card_id": 55415564,
+   "frame": 0,
+   "slot": "action.dest_zone",
+   "label": "not_stated",
+   "decided_by": "agreement",
+   "clear": true
+  },
+  {
+   "unit": "55415564:0:action.quantity",
+   "card_id": 55415564,
+   "frame": 0,
+   "slot": "action.quantity",
+   "label": "not_stated",
+   "decided_by": "agreement",
+   "clear": true
+  },
+  {
+   "unit": "55415564:0:action.source_zone",
+   "card_id": 55415564,
+   "frame": 0,
+   "slot": "action.source_zone",
+   "label": [
+    "monster_zone"
+   ],
+   "decided_by": "agreement+adjudicated",
+   "clear": false,
+   "reader_changed": false
+  },
+  {
+   "unit": "55415564:0:action.target_filter",
+   "card_id": 55415564,
+   "frame": 0,
+   "slot": "action.target_filter",
+   "label": {
+    "card_types": [
+     "TYPE_MONSTER"
+    ],
+    "controller": [
+     "opponent"
+    ]
+   },
+   "decided_by": "agreement+adjudicated",
+   "clear": false,
+   "reader_changed": false
+  },
+  {
+   "unit": "55415564:1:activation_zone",
+   "card_id": 55415564,
+   "frame": 1,
+   "slot": "activation_zone",
+   "label": "not_stated",
+   "decided_by": "agreement+adjudicated",
+   "clear": false,
+   "reader_changed": true
+  },
+  {
+   "unit": "55415564:2:action.dest_zone",
+   "card_id": 55415564,
+   "frame": 2,
+   "slot": "action.dest_zone",
+   "label": "not_stated",
+   "decided_by": "agreement",
+   "clear": true
+  },
+  {
+   "unit": "56638325:4:activation_zone",
+   "card_id": 56638325,
+   "frame": 4,
+   "slot": "activation_zone",
+   "label": [
+    "graveyard"
+   ],
+   "decided_by": "agreement",
+   "clear": true
+  },
+  {
+   "unit": "5829717:1:action.dest_zone",
+   "card_id": 5829717,
+   "frame": 1,
+   "slot": "action.dest_zone",
+   "label": "not_stated",
+   "decided_by": "agreement",
+   "clear": true
+  },
+  {
+   "unit": "5829717:2:action.quantity",
+   "card_id": 5829717,
+   "frame": 2,
+   "slot": "action.quantity",
+   "label": [
+    "2..2"
+   ],
+   "decided_by": "third+adjudicated",
+   "clear": false,
+   "reader_changed": false
+  },
+  {
+   "unit": "5829717:2:action.source_zone",
+   "card_id": 5829717,
+   "frame": 2,
+   "slot": "action.source_zone",
+   "label": [
+    "hand",
+    "deck",
+    "extra_deck",
+    "graveyard"
+   ],
+   "decided_by": "agreement+adjudicated",
+   "clear": false,
+   "reader_changed": false
+  },
+  {
+   "unit": "5829717:2:action.target_filter",
+   "card_id": 5829717,
+   "frame": 2,
+   "slot": "action.target_filter",
+   "label": {
+    "names": [
+     "Dark Magician",
+     "Gaia the Dragon Champion"
+    ],
+    "controller": [
+     "you"
+    ]
+   },
+   "decided_by": "agreement+adjudicated",
+   "clear": false,
+   "reader_changed": false
+  },
+  {
+   "unit": "5829717:2:activation_zone",
+   "card_id": 5829717,
+   "frame": 2,
+   "slot": "activation_zone",
+   "label": [
+    "graveyard"
+   ],
+   "decided_by": "agreement+adjudicated",
+   "clear": false,
+   "reader_changed": false
+  },
+  {
+   "unit": "58820923:0:activation_zone",
+   "card_id": 58820923,
+   "frame": 0,
+   "slot": "activation_zone",
+   "label": "not_stated",
+   "decided_by": "agreement+adjudicated",
+   "clear": false,
+   "reader_changed": false
+  },
+  {
+   "unit": "58820923:1:action.quantity",
+   "card_id": 58820923,
+   "frame": 1,
+   "slot": "action.quantity",
+   "label": [
+    "3..3"
+   ],
+   "decided_by": "agreement+adjudicated",
+   "clear": false,
+   "reader_changed": false
+  },
+  {
+   "unit": "58820923:1:activation_zone",
+   "card_id": 58820923,
+   "frame": 1,
+   "slot": "activation_zone",
+   "label": [
+    "monster_zone"
+   ],
+   "decided_by": "agreement+adjudicated",
+   "clear": false,
+   "reader_changed": false
+  },
+  {
+   "unit": "58996839:0:activation_zone",
+   "card_id": 58996839,
+   "frame": 0,
+   "slot": "activation_zone",
+   "label": [
+    "monster_zone"
+   ],
+   "decided_by": "agreement+adjudicated",
+   "clear": false,
+   "reader_changed": false
+  },
+  {
+   "unit": "58996839:1:activation_zone",
+   "card_id": 58996839,
+   "frame": 1,
+   "slot": "activation_zone",
+   "label": [
+    "monster_zone"
+   ],
+   "decided_by": "agreement",
+   "clear": true
+  },
+  {
+   "unit": "58996839:2:activation_zone",
+   "card_id": 58996839,
+   "frame": 2,
+   "slot": "activation_zone",
+   "label": [
+    "monster_zone"
+   ],
+   "decided_by": "agreement",
+   "clear": true
+  },
+  {
+   "unit": "58996839:3:action.dest_zone",
+   "card_id": 58996839,
+   "frame": 3,
+   "slot": "action.dest_zone",
+   "label": "not_stated",
+   "decided_by": "agreement",
+   "clear": true
+  },
+  {
+   "unit": "58996839:3:activation_zone",
+   "card_id": 58996839,
+   "frame": 3,
+   "slot": "activation_zone",
+   "label": [
+    "graveyard"
+   ],
+   "decided_by": "agreement+adjudicated",
+   "clear": false,
+   "reader_changed": false
+  },
+  {
+   "unit": "59829423:1:action.quantity",
+   "card_id": 59829423,
+   "frame": 1,
+   "slot": "action.quantity",
+   "label": [
+    "1..1",
+    "2..2"
+   ],
+   "decided_by": "agreement+adjudicated",
+   "clear": false,
+   "reader_changed": false
+  },
+  {
+   "unit": "59829423:1:activation_zone",
+   "card_id": 59829423,
+   "frame": 1,
+   "slot": "activation_zone",
+   "label": [
+    "monster_zone"
+   ],
+   "decided_by": "agreement+adjudicated",
+   "clear": false,
+   "reader_changed": false
+  },
+  {
+   "unit": "60222213:4:action.quantity",
+   "card_id": 60222213,
+   "frame": 4,
+   "slot": "action.quantity",
+   "label": "not_stated",
+   "decided_by": "agreement",
+   "clear": true
+  },
+  {
+   "unit": "60222213:4:action.target_filter",
+   "card_id": 60222213,
+   "frame": 4,
+   "slot": "action.target_filter",
+   "label": "not_stated",
+   "decided_by": "agreement",
+   "clear": true
+  },
+  {
+   "unit": "60222213:5:action.dest_zone",
+   "card_id": 60222213,
+   "frame": 5,
+   "slot": "action.dest_zone",
+   "label": "not_stated",
+   "decided_by": "agreement",
+   "clear": true
+  },
+  {
+   "unit": "60222213:6:action.source_zone",
+   "card_id": 60222213,
+   "frame": 6,
+   "slot": "action.source_zone",
+   "label": [
+    "monster_zone"
+   ],
+   "decided_by": "agreement",
+   "clear": true
+  },
+  {
+   "unit": "60394026:0:action.source_zone",
+   "card_id": 60394026,
+   "frame": 0,
+   "slot": "action.source_zone",
+   "label": [
+    "banished",
+    "graveyard",
+    "deck"
+   ],
+   "decided_by": "agreement+adjudicated",
+   "clear": false,
+   "reader_changed": false
+  },
+  {
+   "unit": "60394026:0:action.target_filter",
+   "card_id": 60394026,
+   "frame": 0,
+   "slot": "action.target_filter",
+   "label": {
+    "controller": [
+     "you"
+    ],
+    "alternatives": [
+     "[\"archetypes:SET_RYZEAL\", \"card_types:TYPE_MONSTER\"]",
+     "[\"card_types:TYPE_XYZ\"]"
+    ]
+   },
+   "decided_by": "third+adjudicated",
+   "decided_by_v2": "step7:third",
+   "clear": false
+  },
+  {
+   "unit": "61269611:0:action.source_zone",
+   "card_id": 61269611,
+   "frame": 0,
+   "slot": "action.source_zone",
+   "label": [
+    "hand"
+   ],
+   "decided_by": "agreement",
+   "clear": true
+  },
+  {
+   "unit": "61320914:1:action.source_zone",
+   "card_id": 61320914,
+   "frame": 1,
+   "slot": "action.source_zone",
+   "label": [
+    "spell_trap_zone"
+   ],
+   "decided_by": "third+adjudicated",
+   "clear": false,
+   "reader_changed": false
+  },
+  {
+   "unit": "61320914:2:activation_zone",
+   "card_id": 61320914,
+   "frame": 2,
+   "slot": "activation_zone",
+   "label": [
+    "monster_zone"
+   ],
+   "decided_by": "agreement+adjudicated",
+   "clear": false,
+   "reader_changed": false
+  },
+  {
+   "unit": "61344030:1:action.quantity",
+   "card_id": 61344030,
+   "frame": 1,
+   "slot": "action.quantity",
+   "label": [
+    "1..1"
+   ],
+   "decided_by": "agreement",
+   "clear": true
+  },
+  {
+   "unit": "61344030:1:action.target_filter",
+   "card_id": 61344030,
+   "frame": 1,
+   "slot": "action.target_filter",
+   "label": "not_stated",
+   "decided_by": "agreement",
+   "clear": true
+  },
+  {
+   "unit": "61344030:1:activation_zone",
+   "card_id": 61344030,
+   "frame": 1,
+   "slot": "activation_zone",
+   "label": [
+    "graveyard"
+   ],
+   "decided_by": "agreement",
+   "clear": true
+  },
+  {
+   "unit": "61728808:0:activation_zone",
+   "card_id": 61728808,
+   "frame": 0,
+   "slot": "activation_zone",
+   "label": [
+    "graveyard"
+   ],
+   "decided_by": "agreement+adjudicated",
+   "clear": false,
+   "reader_changed": false
+  },
+  {
+   "unit": "61901281:0:activation_zone",
+   "card_id": 61901281,
+   "frame": 0,
+   "slot": "activation_zone",
+   "label": "not_stated",
+   "decided_by": "agreement",
+   "clear": true
+  },
+  {
+   "unit": "61901281:2:activation_zone",
+   "card_id": 61901281,
+   "frame": 2,
+   "slot": "activation_zone",
+   "label": [
+    "graveyard"
+   ],
+   "decided_by": "agreement+adjudicated",
+   "clear": false,
+   "reader_changed": false
+  },
+  {
+   "unit": "62473983:1:activation_zone",
+   "card_id": 62473983,
+   "frame": 1,
+   "slot": "activation_zone",
+   "label": [
+    "monster_zone"
+   ],
+   "decided_by": "agreement+adjudicated",
+   "clear": false,
+   "reader_changed": false
+  },
+  {
+   "unit": "63060238:0:activation_zone",
+   "card_id": 63060238,
+   "frame": 0,
+   "slot": "activation_zone",
+   "label": [
+    "monster_zone"
+   ],
+   "decided_by": "agreement+adjudicated",
+   "clear": false,
+   "reader_changed": false
+  },
+  {
+   "unit": "63060238:1:activation_zone",
+   "card_id": 63060238,
+   "frame": 1,
+   "slot": "activation_zone",
+   "label": [
+    "monster_zone"
+   ],
+   "decided_by": "agreement",
+   "clear": true
+  },
+  {
+   "unit": "6390406:0:action.target_filter",
+   "card_id": 6390406,
+   "frame": 0,
+   "slot": "action.target_filter",
+   "label": {
+    "names": [
+     "Buster Blader"
+    ],
+    "controller": [
+     "you"
+    ]
+   },
+   "decided_by": "agreement+adjudicated",
+   "clear": false,
+   "reader_changed": false
+  },
+  {
+   "unit": "64178868:0:action.target_filter",
+   "card_id": 64178868,
+   "frame": 0,
+   "slot": "action.target_filter",
+   "label": {
+    "controller": [
+     "you"
+    ],
+    "exclude": [
+     "names:Battle Survivor"
+    ]
+   },
+   "decided_by": "third",
+   "clear": false
+  },
+  {
+   "unit": "64187086:0:action.target_filter",
+   "card_id": 64187086,
+   "frame": 0,
+   "slot": "action.target_filter",
+   "label": {
+    "controller": [
+     "you"
+    ],
+    "alternatives": [
+     "[\"archetypes:SET_EARTHBOUND_IMMORTAL\", \"card_types:TYPE_MONSTER\"]",
+     "[\"card_types:TYPE_FIELD\"]"
+    ]
+   },
+   "decided_by": "agreement+adjudicated",
+   "decided_by_v2": "relabel:agreement",
+   "clear": true
+  },
+  {
+   "unit": "6480253:0:action.quantity",
+   "card_id": 6480253,
+   "frame": 0,
+   "slot": "action.quantity",
+   "label": [
+    "1..1"
+   ],
+   "decided_by": "agreement",
+   "clear": true
+  },
+  {
+   "unit": "6480253:0:activation_zone",
+   "card_id": 6480253,
+   "frame": 0,
+   "slot": "activation_zone",
+   "label": [
+    "graveyard"
+   ],
+   "decided_by": "agreement",
+   "clear": true
+  },
+  {
+   "unit": "65079854:0:action.quantity",
+   "card_id": 65079854,
+   "frame": 0,
+   "slot": "action.quantity",
+   "label": [
+    "1..1"
+   ],
+   "decided_by": "agreement",
+   "clear": true
+  },
+  {
+   "unit": "65079854:0:action.source_zone",
+   "card_id": 65079854,
+   "frame": 0,
+   "slot": "action.source_zone",
+   "label": [
+    "monster_zone"
+   ],
+   "decided_by": "agreement+adjudicated",
+   "clear": false,
+   "reader_changed": false
+  },
+  {
+   "unit": "65079854:0:action.target_filter",
+   "card_id": 65079854,
+   "frame": 0,
+   "slot": "action.target_filter",
+   "label": {
+    "controller": [
+     "both"
+    ],
+    "position": [
+     "face_up"
+    ],
+    "alternatives": [
+     "[\"card_types:TYPE_MONSTER\", \"races:RACE_PLANT\"]",
+     "[\"names:Black Rose Dragon\"]"
+    ]
+   },
+   "decided_by": "agreement+adjudicated",
+   "decided_by_v2": "step7:agreement",
+   "clear": true
+  },
+  {
+   "unit": "65079854:1:action.quantity",
+   "card_id": 65079854,
+   "frame": 1,
+   "slot": "action.quantity",
+   "label": "not_stated",
+   "decided_by": "agreement",
+   "clear": true
+  },
+  {
+   "unit": "65079854:1:action.target_filter",
+   "card_id": 65079854,
+   "frame": 1,
+   "slot": "action.target_filter",
+   "label": {
+    "card_types": [
+     "TYPE_MONSTER"
+    ],
+    "controller": [
+     "both"
+    ]
+   },
+   "decided_by": "agreement+adjudicated",
+   "clear": false,
+   "reader_changed": true
+  },
+  {
+   "unit": "65079854:1:activation_zone",
+   "card_id": 65079854,
+   "frame": 1,
+   "slot": "activation_zone",
+   "label": [
+    "spell_trap_zone"
+   ],
+   "decided_by": "agreement",
+   "clear": true
+  },
+  {
+   "unit": "65079854:2:activation_zone",
+   "card_id": 65079854,
+   "frame": 2,
+   "slot": "activation_zone",
+   "label": [
+    "spell_trap_zone"
+   ],
+   "decided_by": "agreement",
+   "clear": true
+  },
+  {
+   "unit": "65676461:0:activation_zone",
+   "card_id": 65676461,
+   "frame": 0,
+   "slot": "activation_zone",
+   "label": [
+    "monster_zone"
+   ],
+   "decided_by": "agreement+adjudicated",
+   "clear": false,
+   "reader_changed": false
+  },
+  {
+   "unit": "65830223:1:action.dest_zone",
+   "card_id": 65830223,
+   "frame": 1,
+   "slot": "action.dest_zone",
+   "label": "not_stated",
+   "decided_by": "agreement",
+   "clear": true
+  },
+  {
+   "unit": "65952776:0:action.quantity",
+   "card_id": 65952776,
+   "frame": 0,
+   "slot": "action.quantity",
+   "label": [
+    "1..1"
+   ],
+   "decided_by": "agreement",
+   "clear": true
+  },
+  {
+   "unit": "65952776:0:action.source_zone",
+   "card_id": 65952776,
+   "frame": 0,
+   "slot": "action.source_zone",
+   "label": [
+    "monster_zone"
+   ],
+   "decided_by": "agreement+adjudicated",
+   "clear": false,
+   "reader_changed": false
+  },
+  {
+   "unit": "65952776:0:action.target_filter",
+   "card_id": 65952776,
+   "frame": 0,
+   "slot": "action.target_filter",
+   "label": {
+    "card_types": [
+     "TYPE_MONSTER"
+    ],
+    "controller": [
+     "you"
+    ]
+   },
+   "decided_by": "agreement+adjudicated",
+   "clear": false,
+   "reader_changed": false
+  },
+  {
+   "unit": "65952776:1:action.quantity",
+   "card_id": 65952776,
+   "frame": 1,
+   "slot": "action.quantity",
+   "label": "not_stated",
+   "decided_by": "agreement",
+   "clear": true
+  },
+  {
+   "unit": "65952776:1:action.target_filter",
+   "card_id": 65952776,
+   "frame": 1,
+   "slot": "action.target_filter",
+   "label": "not_stated",
+   "decided_by": "agreement",
+   "clear": true
+  },
+  {
+   "unit": "65952776:1:activation_zone",
+   "card_id": 65952776,
+   "frame": 1,
+   "slot": "activation_zone",
+   "label": [
+    "spell_trap_zone"
+   ],
+   "decided_by": "agreement",
+   "clear": true
+  },
+  {
+   "unit": "65952776:2:activation_zone",
+   "card_id": 65952776,
+   "frame": 2,
+   "slot": "activation_zone",
+   "label": [
+    "graveyard"
+   ],
+   "decided_by": "agreement+adjudicated",
+   "clear": false,
+   "reader_changed": false
+  },
+  {
+   "unit": "66815913:0:activation_zone",
+   "card_id": 66815913,
+   "frame": 0,
+   "slot": "activation_zone",
+   "label": "not_stated",
+   "decided_by": "agreement",
+   "clear": true
+  },
+  {
+   "unit": "66815913:1:action.quantity",
+   "card_id": 66815913,
+   "frame": 1,
+   "slot": "action.quantity",
+   "label": [
+    "1..1"
+   ],
+   "decided_by": "agreement",
+   "clear": true
+  },
+  {
+   "unit": "66815913:1:action.target_filter",
+   "card_id": 66815913,
+   "frame": 1,
+   "slot": "action.target_filter",
+   "label": "not_stated",
+   "decided_by": "agreement+adjudicated",
+   "clear": false,
+   "reader_changed": false
+  },
+  {
+   "unit": "66815913:2:action.quantity",
+   "card_id": 66815913,
+   "frame": 2,
+   "slot": "action.quantity",
+   "label": [
+    "1..1"
+   ],
+   "decided_by": "agreement",
+   "clear": true
+  },
+  {
+   "unit": "66815913:2:action.target_filter",
+   "card_id": 66815913,
+   "frame": 2,
+   "slot": "action.target_filter",
+   "label": "not_stated",
+   "decided_by": "agreement+adjudicated",
+   "clear": false,
+   "reader_changed": false
+  },
+  {
+   "unit": "67045745:0:action.quantity",
+   "card_id": 67045745,
+   "frame": 0,
+   "slot": "action.quantity",
+   "label": "1..1",
+   "decided_by": "agreement",
+   "decided_by_v2": "step7:agreement",
+   "clear": true
+  },
+  {
+   "unit": "67045745:0:action.target_filter",
+   "card_id": 67045745,
+   "frame": 0,
+   "slot": "action.target_filter",
+   "label": {
+    "this_card": [
+     "is"
+    ]
+   },
+   "decided_by": "agreement",
+   "decided_by_v2": "step7:agreement",
+   "clear": true
+  },
+  {
+   "unit": "67045745:1:activation_zone",
+   "card_id": 67045745,
+   "frame": 1,
+   "slot": "activation_zone",
+   "label": "not_stated",
+   "decided_by": "third+adjudicated",
+   "clear": false,
+   "reader_changed": true
+  },
+  {
+   "unit": "67045745:2:action.dest_zone",
+   "card_id": 67045745,
+   "frame": 2,
+   "slot": "action.dest_zone",
+   "label": "not_stated",
+   "decided_by": "agreement",
+   "clear": true
+  },
+  {
+   "unit": "67045745:2:action.quantity",
+   "card_id": 67045745,
+   "frame": 2,
+   "slot": "action.quantity",
+   "label": "1..1",
+   "decided_by": "agreement+adjudicated",
+   "decided_by_v2": "step7:agreement",
+   "clear": true
+  },
+  {
+   "unit": "67045745:2:action.source_zone",
+   "card_id": 67045745,
+   "frame": 2,
+   "slot": "action.source_zone",
+   "label": [
+    "monster_zone"
+   ],
+   "decided_by": "inplace:agreement",
+   "clear": true
+  },
+  {
+   "unit": "67045745:2:action.target_filter",
+   "card_id": 67045745,
+   "frame": 2,
+   "slot": "action.target_filter",
+   "label": {
+    "this_card": [
+     "is"
+    ]
+   },
+   "decided_by": "agreement+adjudicated",
+   "decided_by_v2": "step7:agreement",
+   "clear": true
+  },
+  {
+   "unit": "67111213:0:activation_zone",
+   "card_id": 67111213,
+   "frame": 0,
+   "slot": "activation_zone",
+   "label": [
+    "monster_zone"
+   ],
+   "decided_by": "agreement+adjudicated",
+   "clear": false,
+   "reader_changed": false
+  },
+  {
+   "unit": "67111213:1:activation_zone",
+   "card_id": 67111213,
+   "frame": 1,
+   "slot": "activation_zone",
+   "label": [
+    "monster_zone"
+   ],
+   "decided_by": "agreement",
+   "clear": true
+  },
+  {
+   "unit": "67111213:2:activation_zone",
+   "card_id": 67111213,
+   "frame": 2,
+   "slot": "activation_zone",
+   "label": [
+    "monster_zone"
+   ],
+   "decided_by": "agreement",
+   "clear": true
+  },
+  {
+   "unit": "67547370:0:activation_zone",
+   "card_id": 67547370,
+   "frame": 0,
+   "slot": "activation_zone",
+   "label": "not_stated",
+   "decided_by": "agreement+adjudicated",
+   "clear": false,
+   "reader_changed": false
+  },
+  {
+   "unit": "67547370:2:action.dest_zone",
+   "card_id": 67547370,
+   "frame": 2,
+   "slot": "action.dest_zone",
+   "label": "not_stated",
+   "decided_by": "agreement",
+   "clear": true
+  },
+  {
+   "unit": "67547370:4:activation_zone",
+   "card_id": 67547370,
+   "frame": 4,
+   "slot": "activation_zone",
+   "label": [
+    "monster_zone"
+   ],
+   "decided_by": "agreement",
+   "clear": true
+  },
+  {
+   "unit": "6798031:3:action.dest_zone",
+   "card_id": 6798031,
+   "frame": 3,
+   "slot": "action.dest_zone",
+   "label": [
+    "graveyard"
+   ],
+   "decided_by": "third+adjudicated",
+   "clear": false,
+   "reader_changed": false
+  },
+  {
+   "unit": "6798031:3:action.quantity",
+   "card_id": 6798031,
+   "frame": 3,
+   "slot": "action.quantity",
+   "label": [
+    "1..1"
+   ],
+   "decided_by": "third+adjudicated",
+   "clear": false,
+   "reader_changed": false
+  },
+  {
+   "unit": "68371799:1:activation_zone",
+   "card_id": 68371799,
+   "frame": 1,
+   "slot": "activation_zone",
+   "label": [
+    "monster_zone"
+   ],
+   "decided_by": "agreement+adjudicated",
+   "clear": false,
+   "reader_changed": false
+  },
+  {
+   "unit": "68371799:2:activation_zone",
+   "card_id": 68371799,
+   "frame": 2,
+   "slot": "activation_zone",
+   "label": [
+    "monster_zone"
+   ],
+   "decided_by": "agreement",
+   "clear": true
+  },
+  {
+   "unit": "69243953:0:action.quantity",
+   "card_id": 69243953,
+   "frame": 0,
+   "slot": "action.quantity",
+   "label": [
+    "1..1"
+   ],
+   "decided_by": "agreement",
+   "clear": true
+  },
+  {
+   "unit": "69243953:0:action.source_zone",
+   "card_id": 69243953,
+   "frame": 0,
+   "slot": "action.source_zone",
+   "label": [
+    "monster_zone"
+   ],
+   "decided_by": "agreement",
+   "clear": true
+  },
+  {
+   "unit": "69243953:0:action.target_filter",
+   "card_id": 69243953,
+   "frame": 0,
+   "slot": "action.target_filter",
+   "label": {
+    "card_types": [
+     "TYPE_MONSTER"
+    ],
+    "controller": [
+     "both"
+    ],
+    "position": [
+     "face_up"
+    ]
+   },
+   "decided_by": "agreement+adjudicated",
+   "clear": false,
+   "reader_changed": false
+  },
+  {
+   "unit": "69243953:1:action.quantity",
+   "card_id": 69243953,
+   "frame": 1,
+   "slot": "action.quantity",
+   "label": "not_stated",
+   "decided_by": "third+adjudicated",
+   "clear": false,
+   "reader_changed": true
+  },
+  {
+   "unit": "69243953:1:action.target_filter",
+   "card_id": 69243953,
+   "frame": 1,
+   "slot": "action.target_filter",
+   "label": {
+    "card_types": [
+     "TYPE_MONSTER"
+    ],
+    "controller": [
+     "both"
+    ]
+   },
+   "decided_by": "third+adjudicated",
+   "clear": false,
+   "reader_changed": false
+  },
+  {
+   "unit": "69243953:1:activation_zone",
+   "card_id": 69243953,
+   "frame": 1,
+   "slot": "activation_zone",
+   "label": [
+    "spell_trap_zone"
+   ],
+   "decided_by": "agreement+adjudicated",
+   "clear": false,
+   "reader_changed": false
+  },
+  {
+   "unit": "69243953:2:action.source_zone",
+   "card_id": 69243953,
+   "frame": 2,
+   "slot": "action.source_zone",
+   "label": [
+    "graveyard"
+   ],
+   "decided_by": "agreement",
+   "clear": true
+  },
+  {
+   "unit": "69243953:2:activation_zone",
+   "card_id": 69243953,
+   "frame": 2,
+   "slot": "activation_zone",
+   "label": [
+    "graveyard"
+   ],
+   "decided_by": "agreement+adjudicated",
+   "clear": false,
+   "reader_changed": false
+  },
+  {
+   "unit": "69811710:0:activation_zone",
+   "card_id": 69811710,
+   "frame": 0,
+   "slot": "activation_zone",
+   "label": [
+    "monster_zone"
+   ],
+   "decided_by": "agreement+adjudicated",
+   "clear": false,
+   "reader_changed": false
+  },
+  {
+   "unit": "69811710:1:activation_zone",
+   "card_id": 69811710,
+   "frame": 1,
+   "slot": "activation_zone",
+   "label": [
+    "monster_zone"
+   ],
+   "decided_by": "agreement+adjudicated",
+   "clear": false,
+   "reader_changed": false
+  },
+  {
+   "unit": "69811710:2:action.quantity",
+   "card_id": 69811710,
+   "frame": 2,
+   "slot": "action.quantity",
+   "label": [
+    "2..2"
+   ],
+   "decided_by": "third",
+   "clear": false
+  },
+  {
+   "unit": "69811710:2:action.source_zone",
+   "card_id": 69811710,
+   "frame": 2,
+   "slot": "action.source_zone",
+   "label": "not_stated",
+   "decided_by": "agreement",
+   "clear": true
+  },
+  {
+   "unit": "69811710:2:action.target_filter",
+   "card_id": 69811710,
+   "frame": 2,
+   "slot": "action.target_filter",
+   "label": {
+    "card_types": [
+     "TYPE_TOKEN"
+    ],
+    "races": [
+     "RACE_MACHINE"
+    ],
+    "attributes": [
+     "ATTRIBUTE_DARK"
+    ],
+    "archetypes": [
+     "SET_WORLD_LEGACY"
+    ],
+    "names": [
+     "World Legacy Token"
+    ],
+    "controller": [
+     "both"
+    ],
+    "level_min": [
+     "1"
+    ],
+    "level_max": [
+     "1"
+    ],
+    "atk_min": [
+     "0"
+    ],
+    "atk_max": [
+     "0"
+    ],
+    "def_min": [
+     "0"
+    ],
+    "def_max": [
+     "0"
+    ],
+    "position": [
+     "defense_position"
+    ]
+   },
+   "decided_by": "agreement+adjudicated",
+   "clear": false,
+   "reader_changed": true
+  },
+  {
+   "unit": "71525232:0:activation_zone",
+   "card_id": 71525232,
+   "frame": 0,
+   "slot": "activation_zone",
+   "label": [
+    "monster_zone"
+   ],
+   "decided_by": "agreement+adjudicated",
+   "clear": false,
+   "reader_changed": false
+  },
+  {
+   "unit": "71525232:1:activation_zone",
+   "card_id": 71525232,
+   "frame": 1,
+   "slot": "activation_zone",
+   "label": [
+    "monster_zone"
+   ],
+   "decided_by": "agreement+adjudicated",
+   "clear": false,
+   "reader_changed": false
+  },
+  {
+   "unit": "71525232:2:action.dest_zone",
+   "card_id": 71525232,
+   "frame": 2,
+   "slot": "action.dest_zone",
+   "label": "not_stated",
+   "decided_by": "agreement+adjudicated",
+   "clear": false,
+   "reader_changed": false
+  },
+  {
+   "unit": "72053645:0:activation_zone",
+   "card_id": 72053645,
+   "frame": 0,
+   "slot": "activation_zone",
+   "label": [
+    "monster_zone"
+   ],
+   "decided_by": "agreement+adjudicated",
+   "clear": false,
+   "reader_changed": false
+  },
+  {
+   "unit": "72705654:0:action.source_zone",
+   "card_id": 72705654,
+   "frame": 0,
+   "slot": "action.source_zone",
+   "label": [
+    "hand"
+   ],
+   "decided_by": "agreement",
+   "clear": true
+  },
+  {
+   "unit": "72705654:0:activation_zone",
+   "card_id": 72705654,
+   "frame": 0,
+   "slot": "activation_zone",
+   "label": [
+    "hand"
+   ],
+   "decided_by": "agreement+adjudicated",
+   "clear": false,
+   "reader_changed": false
+  },
+  {
+   "unit": "72705654:1:action.target_filter",
+   "card_id": 72705654,
+   "frame": 1,
+   "slot": "action.target_filter",
+   "label": {
+    "card_types": [
+     "TYPE_MONSTER"
+    ],
+    "archetypes": [
+     "SET_TACHYON"
+    ],
+    "controller": [
+     "you"
+    ],
+    "exclude": [
+     "names:Tachyon Cloudragon"
+    ]
+   },
+   "decided_by": "agreement",
+   "clear": true
+  },
+  {
+   "unit": "72705654:2:action.quantity",
+   "card_id": 72705654,
+   "frame": 2,
+   "slot": "action.quantity",
+   "label": [
+    "1..1"
+   ],
+   "decided_by": "agreement",
+   "clear": true
+  },
+  {
+   "unit": "72705654:2:action.source_zone",
+   "card_id": 72705654,
+   "frame": 2,
+   "slot": "action.source_zone",
+   "label": [
+    "graveyard",
+    "hand"
+   ],
+   "decided_by": "agreement+adjudicated",
+   "clear": false,
+   "reader_changed": false
+  },
+  {
+   "unit": "72705654:2:action.target_filter",
+   "card_id": 72705654,
+   "frame": 2,
+   "slot": "action.target_filter",
+   "label": {
+    "card_types": [
+     "TYPE_XYZ"
+    ],
+    "races": [
+     "RACE_DRAGON"
+    ],
+    "controller": [
+     "you"
+    ]
+   },
+   "decided_by": "agreement+adjudicated",
+   "clear": false,
+   "reader_changed": false
+  },
+  {
+   "unit": "73578229:3:activation_zone",
+   "card_id": 73578229,
+   "frame": 3,
+   "slot": "activation_zone",
+   "label": [
+    "spell_trap_zone"
+   ],
+   "decided_by": "agreement+adjudicated",
+   "clear": false,
+   "reader_changed": true
+  },
+  {
+   "unit": "73578229:4:action.quantity",
+   "card_id": 73578229,
+   "frame": 4,
+   "slot": "action.quantity",
+   "label": "all",
+   "decided_by": "agreement",
+   "decided_by_v2": "step7:third",
+   "clear": false
+  },
+  {
+   "unit": "73578229:4:activation_zone",
+   "card_id": 73578229,
+   "frame": 4,
+   "slot": "activation_zone",
+   "label": [
+    "spell_trap_zone"
+   ],
+   "decided_by": "third+adjudicated",
+   "clear": false,
+   "reader_changed": false
+  },
+  {
+   "unit": "73776643:0:action.quantity",
+   "card_id": 73776643,
+   "frame": 0,
+   "slot": "action.quantity",
+   "label": "1..1",
+   "decided_by": "agreement+adjudicated",
+   "decided_by_v2": "step7:agreement",
+   "clear": true
+  },
+  {
+   "unit": "73776643:0:action.target_filter",
+   "card_id": 73776643,
+   "frame": 0,
+   "slot": "action.target_filter",
+   "label": {
+    "this_card": [
+     "is"
+    ]
+   },
+   "decided_by": "agreement+adjudicated",
+   "decided_by_v2": "step7:agreement",
+   "clear": true
+  },
+  {
+   "unit": "77894049:0:action.quantity",
+   "card_id": 77894049,
+   "frame": 0,
+   "slot": "action.quantity",
+   "label": "all",
+   "decided_by": "agreement",
+   "decided_by_v2": "step7:agreement",
+   "clear": true
+  },
+  {
+   "unit": "77894049:1:action.quantity",
+   "card_id": 77894049,
+   "frame": 1,
+   "slot": "action.quantity",
+   "label": "all",
+   "decided_by": "agreement+adjudicated",
+   "decided_by_v2": "step7:agreement",
+   "clear": true
+  },
+  {
+   "unit": "78114463:0:activation_zone",
+   "card_id": 78114463,
+   "frame": 0,
+   "slot": "activation_zone",
+   "label": [
+    "spell_trap_zone"
+   ],
+   "decided_by": "agreement+adjudicated",
+   "clear": false,
+   "reader_changed": false
+  },
+  {
+   "unit": "78266168:1:action.quantity",
+   "card_id": 78266168,
+   "frame": 1,
+   "slot": "action.quantity",
+   "label": [
+    "1..1"
+   ],
+   "decided_by": "third",
+   "clear": false
+  },
+  {
+   "unit": "78266168:1:action.source_zone",
+   "card_id": 78266168,
+   "frame": 1,
+   "slot": "action.source_zone",
+   "label": [
+    "monster_zone"
+   ],
+   "decided_by": "agreement",
+   "clear": true
+  },
+  {
+   "unit": "78266168:1:action.target_filter",
+   "card_id": 78266168,
+   "frame": 1,
+   "slot": "action.target_filter",
+   "label": {
+    "card_types": [
+     "TYPE_MONSTER"
+    ],
+    "controller": [
+     "opponent"
+    ]
+   },
+   "decided_by": "agreement+adjudicated",
+   "clear": false,
+   "reader_changed": false
+  },
+  {
+   "unit": "78266168:1:activation_zone",
+   "card_id": 78266168,
+   "frame": 1,
+   "slot": "activation_zone",
+   "label": [
+    "monster_zone"
+   ],
+   "decided_by": "agreement",
+   "clear": true
+  },
+  {
+   "unit": "78651105:1:activation_zone",
+   "card_id": 78651105,
+   "frame": 1,
+   "slot": "activation_zone",
+   "label": "not_stated",
+   "decided_by": "third+adjudicated",
+   "clear": false,
+   "reader_changed": false
+  },
+  {
+   "unit": "78651105:2:activation_zone",
+   "card_id": 78651105,
+   "frame": 2,
+   "slot": "activation_zone",
+   "label": [
+    "monster_zone"
+   ],
+   "decided_by": "agreement",
+   "clear": true
+  },
+  {
+   "unit": "78748366:2:action.quantity",
+   "card_id": 78748366,
+   "frame": 2,
+   "slot": "action.quantity",
+   "label": [
+    "2..2"
+   ],
+   "decided_by": "third+adjudicated",
+   "clear": false,
+   "reader_changed": false
+  },
+  {
+   "unit": "78748366:2:action.source_zone",
+   "card_id": 78748366,
+   "frame": 2,
+   "slot": "action.source_zone",
+   "label": [
+    "monster_zone"
+   ],
+   "decided_by": "agreement+adjudicated",
+   "clear": false,
+   "reader_changed": false
+  },
+  {
+   "unit": "78748366:2:action.target_filter",
+   "card_id": 78748366,
+   "frame": 2,
+   "slot": "action.target_filter",
+   "label": {
+    "card_types": [
+     "TYPE_MONSTER"
+    ],
+    "controller": [
+     "both"
+    ]
+   },
+   "decided_by": "third+adjudicated",
+   "clear": false,
+   "reader_changed": false
+  },
+  {
+   "unit": "79016563:0:action.dest_zone",
+   "card_id": 79016563,
+   "frame": 0,
+   "slot": "action.dest_zone",
+   "label": "not_stated",
+   "decided_by": "agreement+adjudicated",
+   "clear": false,
+   "reader_changed": false
+  },
+  {
+   "unit": "79016563:1:action.dest_zone",
+   "card_id": 79016563,
+   "frame": 1,
+   "slot": "action.dest_zone",
+   "label": "not_stated",
+   "decided_by": "agreement",
+   "clear": true
+  },
+  {
+   "unit": "7934362:1:activation_zone",
+   "card_id": 7934362,
+   "frame": 1,
+   "slot": "activation_zone",
+   "label": [
+    "monster_zone"
+   ],
+   "decided_by": "agreement+adjudicated",
+   "clear": false,
+   "reader_changed": false
+  },
+  {
+   "unit": "7934362:2:activation_zone",
+   "card_id": 7934362,
+   "frame": 2,
+   "slot": "activation_zone",
+   "label": [
+    "monster_zone"
+   ],
+   "decided_by": "agreement",
+   "clear": true
+  },
+  {
+   "unit": "7934362:3:action.dest_zone",
+   "card_id": 7934362,
+   "frame": 3,
+   "slot": "action.dest_zone",
+   "label": "not_stated",
+   "decided_by": "agreement",
+   "clear": true
+  },
+  {
+   "unit": "7934362:3:activation_zone",
+   "card_id": 7934362,
+   "frame": 3,
+   "slot": "activation_zone",
+   "label": [
+    "extra_deck"
+   ],
+   "decided_by": "agreement+adjudicated",
+   "clear": false,
+   "reader_changed": false
+  },
+  {
+   "unit": "7953868:0:action.dest_zone",
+   "card_id": 7953868,
+   "frame": 0,
+   "slot": "action.dest_zone",
+   "label": "not_stated",
+   "decided_by": "agreement",
+   "clear": true
+  },
+  {
+   "unit": "7953868:0:action.source_zone",
+   "card_id": 7953868,
+   "frame": 0,
+   "slot": "action.source_zone",
+   "label": [
+    "monster_zone"
+   ],
+   "decided_by": "agreement",
+   "clear": true
+  },
+  {
+   "unit": "7953868:0:activation_zone",
+   "card_id": 7953868,
+   "frame": 0,
+   "slot": "activation_zone",
+   "label": [
+    "monster_zone"
+   ],
+   "decided_by": "agreement+adjudicated",
+   "clear": false,
+   "reader_changed": false
+  },
+  {
+   "unit": "7953868:1:action.dest_zone",
+   "card_id": 7953868,
+   "frame": 1,
+   "slot": "action.dest_zone",
+   "label": "not_stated",
+   "decided_by": "agreement",
+   "clear": true
+  },
+  {
+   "unit": "7953868:1:action.source_zone",
+   "card_id": 7953868,
+   "frame": 1,
+   "slot": "action.source_zone",
+   "label": [
+    "monster_zone"
+   ],
+   "decided_by": "agreement",
+   "clear": true
+  },
+  {
+   "unit": "7953868:1:activation_zone",
+   "card_id": 7953868,
+   "frame": 1,
+   "slot": "activation_zone",
+   "label": [
+    "monster_zone"
+   ],
+   "decided_by": "agreement+adjudicated",
+   "clear": false,
+   "reader_changed": false
+  },
+  {
+   "unit": "79933029:0:activation_zone",
+   "card_id": 79933029,
+   "frame": 0,
+   "slot": "activation_zone",
+   "label": [
+    "monster_zone"
+   ],
+   "decided_by": "agreement+adjudicated",
+   "clear": false,
+   "reader_changed": false
+  },
+  {
+   "unit": "79933029:1:activation_zone",
+   "card_id": 79933029,
+   "frame": 1,
+   "slot": "activation_zone",
+   "label": [
+    "monster_zone"
+   ],
+   "decided_by": "agreement",
+   "clear": true
+  },
+  {
+   "unit": "80534031:0:action.quantity",
+   "card_id": 80534031,
+   "frame": 0,
+   "slot": "action.quantity",
+   "label": [
+    "3..3"
+   ],
+   "decided_by": "third+adjudicated",
+   "clear": false,
+   "reader_changed": false
+  },
+  {
+   "unit": "80534031:0:action.target_filter",
+   "card_id": 80534031,
+   "frame": 0,
+   "slot": "action.target_filter",
+   "label": {
+    "alternatives": [
+     "[\"card_types:TYPE_MONSTER\", \"controller:you\", \"races:RACE_AQUA\", \"races:RACE_FISH\", \"races:RACE_SEASERPENT\"]",
+     "[\"controller:opponent\"]"
+    ]
+   },
+   "decided_by": "agreement+adjudicated",
+   "decided_by_v2": "step7:third",
+   "clear": false
+  },
+  {
+   "unit": "81263643:0:action.target_filter",
+   "card_id": 81263643,
+   "frame": 0,
+   "slot": "action.target_filter",
+   "label": {
+    "card_types": [
+     "TYPE_MONSTER",
+     "TYPE_SPELL",
+     "TYPE_TRAP"
+    ],
+    "controller": [
+     "you"
+    ]
+   },
+   "decided_by": "agreement+adjudicated",
+   "clear": false,
+   "reader_changed": false
+  },
+  {
+   "unit": "81263643:0:activation_zone",
+   "card_id": 81263643,
+   "frame": 0,
+   "slot": "activation_zone",
+   "label": [
+    "monster_zone"
+   ],
+   "decided_by": "agreement+adjudicated",
+   "clear": false,
+   "reader_changed": false
+  },
+  {
+   "unit": "81263643:1:action.target_filter",
+   "card_id": 81263643,
+   "frame": 1,
+   "slot": "action.target_filter",
+   "label": {
+    "card_types": [
+     "TYPE_MONSTER",
+     "TYPE_SPELL",
+     "TYPE_TRAP"
+    ],
+    "controller": [
+     "you"
+    ]
+   },
+   "decided_by": "agreement+adjudicated",
+   "clear": false,
+   "reader_changed": false
+  },
+  {
+   "unit": "81263643:1:activation_zone",
+   "card_id": 81263643,
+   "frame": 1,
+   "slot": "activation_zone",
+   "label": [
+    "monster_zone"
+   ],
+   "decided_by": "agreement",
+   "clear": true
+  },
+  {
+   "unit": "8198620:1:activation_zone",
+   "card_id": 8198620,
+   "frame": 1,
+   "slot": "activation_zone",
+   "label": [
+    "monster_zone"
+   ],
+   "decided_by": "agreement+adjudicated",
+   "clear": false,
+   "reader_changed": false
+  },
+  {
+   "unit": "82270047:0:action.quantity",
+   "card_id": 82270047,
+   "frame": 0,
+   "slot": "action.quantity",
+   "label": [
+    "1..1"
+   ],
+   "decided_by": "agreement",
+   "clear": true
+  },
+  {
+   "unit": "82270047:0:action.source_zone",
+   "card_id": 82270047,
+   "frame": 0,
+   "slot": "action.source_zone",
+   "label": [
+    "monster_zone"
+   ],
+   "decided_by": "agreement+adjudicated",
+   "clear": false,
+   "reader_changed": false
+  },
+  {
+   "unit": "82270047:0:action.target_filter",
+   "card_id": 82270047,
+   "frame": 0,
+   "slot": "action.target_filter",
+   "label": {
+    "card_types": [
+     "TYPE_MONSTER"
+    ],
+    "races": [
+     "RACE_PSYCHIC"
+    ],
+    "archetypes": [
+     "SET_KOZMO"
+    ],
+    "controller": [
+     "both"
+    ],
+    "position": [
+     "face_up"
+    ]
+   },
+   "decided_by": "third+adjudicated",
+   "clear": false,
+   "reader_changed": false
+  },
+  {
+   "unit": "82270047:1:action.quantity",
+   "card_id": 82270047,
+   "frame": 1,
+   "slot": "action.quantity",
+   "label": "not_stated",
+   "decided_by": "agreement",
+   "clear": true
+  },
+  {
+   "unit": "82270047:1:action.target_filter",
+   "card_id": 82270047,
+   "frame": 1,
+   "slot": "action.target_filter",
+   "label": "not_stated",
+   "decided_by": "agreement+adjudicated",
+   "clear": false,
+   "reader_changed": false
+  },
+  {
+   "unit": "82270047:1:activation_zone",
+   "card_id": 82270047,
+   "frame": 1,
+   "slot": "activation_zone",
+   "label": [
+    "spell_trap_zone"
+   ],
+   "decided_by": "agreement+adjudicated",
+   "clear": false,
+   "reader_changed": false
+  },
+  {
+   "unit": "82270047:2:action.quantity",
+   "card_id": 82270047,
+   "frame": 2,
+   "slot": "action.quantity",
+   "label": "not_stated",
+   "decided_by": "agreement",
+   "clear": true
+  },
+  {
+   "unit": "82270047:2:action.target_filter",
+   "card_id": 82270047,
+   "frame": 2,
+   "slot": "action.target_filter",
+   "label": "not_stated",
+   "decided_by": "agreement+adjudicated",
+   "clear": false,
+   "reader_changed": false
+  },
+  {
+   "unit": "82270047:2:activation_zone",
+   "card_id": 82270047,
+   "frame": 2,
+   "slot": "activation_zone",
+   "label": [
+    "spell_trap_zone"
+   ],
+   "decided_by": "agreement",
+   "clear": true
+  },
+  {
+   "unit": "82270047:3:activation_zone",
+   "card_id": 82270047,
+   "frame": 3,
+   "slot": "activation_zone",
+   "label": [
+    "spell_trap_zone"
+   ],
+   "decided_by": "agreement",
+   "clear": true
+  },
+  {
+   "unit": "82270047:4:activation_zone",
+   "card_id": 82270047,
+   "frame": 4,
+   "slot": "activation_zone",
+   "label": [
+    "spell_trap_zone"
+   ],
+   "decided_by": "agreement",
+   "clear": true
+  },
+  {
+   "unit": "82270047:5:action.source_zone",
+   "card_id": 82270047,
+   "frame": 5,
+   "slot": "action.source_zone",
+   "label": [
+    "graveyard"
+   ],
+   "decided_by": "agreement",
+   "clear": true
+  },
+  {
+   "unit": "82270047:5:activation_zone",
+   "card_id": 82270047,
+   "frame": 5,
+   "slot": "activation_zone",
+   "label": [
+    "graveyard"
+   ],
+   "decided_by": "agreement",
+   "clear": true
+  },
+  {
+   "unit": "83102080:0:action.target_filter",
+   "card_id": 83102080,
+   "frame": 0,
+   "slot": "action.target_filter",
+   "label": {
+    "controller": [
+     "both"
+    ]
+   },
+   "decided_by": "agreement+adjudicated",
+   "clear": false,
+   "reader_changed": false
+  },
+  {
+   "unit": "83135907:0:activation_zone",
+   "card_id": 83135907,
+   "frame": 0,
+   "slot": "activation_zone",
+   "label": "not_stated",
+   "decided_by": "agreement+adjudicated",
+   "clear": false,
+   "reader_changed": true
+  },
+  {
+   "unit": "83135907:1:action.source_zone",
+   "card_id": 83135907,
+   "frame": 1,
+   "slot": "action.source_zone",
+   "label": [
+    "monster_zone"
+   ],
+   "decided_by": "agreement",
+   "clear": true
+  },
+  {
+   "unit": "83135907:2:activation_zone",
+   "card_id": 83135907,
+   "frame": 2,
+   "slot": "activation_zone",
+   "label": [
+    "monster_zone"
+   ],
+   "decided_by": "agreement",
+   "clear": true
+  },
+  {
+   "unit": "83135907:3:activation_zone",
+   "card_id": 83135907,
+   "frame": 3,
+   "slot": "activation_zone",
+   "label": [
+    "graveyard"
+   ],
+   "decided_by": "agreement",
+   "clear": true
+  },
+  {
+   "unit": "83604828:0:activation_zone",
+   "card_id": 83604828,
+   "frame": 0,
+   "slot": "activation_zone",
+   "label": "not_stated",
+   "decided_by": "agreement",
+   "clear": true
+  },
+  {
+   "unit": "83604828:1:action.quantity",
+   "card_id": 83604828,
+   "frame": 1,
+   "slot": "action.quantity",
+   "label": "not_stated",
+   "decided_by": "agreement",
+   "clear": true
+  },
+  {
+   "unit": "83604828:1:action.target_filter",
+   "card_id": 83604828,
+   "frame": 1,
+   "slot": "action.target_filter",
+   "label": "not_stated",
+   "decided_by": "agreement+adjudicated",
+   "clear": false,
+   "reader_changed": false
+  },
+  {
+   "unit": "83604828:1:activation_zone",
+   "card_id": 83604828,
+   "frame": 1,
+   "slot": "activation_zone",
+   "label": [
+    "monster_zone"
+   ],
+   "decided_by": "agreement+adjudicated",
+   "clear": false,
+   "reader_changed": false
+  },
+  {
+   "unit": "83604828:2:action.quantity",
+   "card_id": 83604828,
+   "frame": 2,
+   "slot": "action.quantity",
+   "label": "not_stated",
+   "decided_by": "agreement",
+   "clear": true
+  },
+  {
+   "unit": "83604828:2:action.target_filter",
+   "card_id": 83604828,
+   "frame": 2,
+   "slot": "action.target_filter",
+   "label": "not_stated",
+   "decided_by": "agreement",
+   "clear": true
+  },
+  {
+   "unit": "83604828:2:activation_zone",
+   "card_id": 83604828,
+   "frame": 2,
+   "slot": "activation_zone",
+   "label": [
+    "monster_zone"
+   ],
+   "decided_by": "agreement",
+   "clear": true
+  },
+  {
+   "unit": "83604828:3:action.dest_zone",
+   "card_id": 83604828,
+   "frame": 3,
+   "slot": "action.dest_zone",
+   "label": "not_stated",
+   "decided_by": "agreement+adjudicated",
+   "clear": false,
+   "reader_changed": false
+  },
+  {
+   "unit": "83604828:3:action.quantity",
+   "card_id": 83604828,
+   "frame": 3,
+   "slot": "action.quantity",
+   "label": "not_stated",
+   "decided_by": "agreement",
+   "clear": true
+  },
+  {
+   "unit": "83604828:3:activation_zone",
+   "card_id": 83604828,
+   "frame": 3,
+   "slot": "activation_zone",
+   "label": [
+    "graveyard"
+   ],
+   "decided_by": "agreement",
+   "clear": true
+  },
+  {
+   "unit": "84550200:0:activation_zone",
+   "card_id": 84550200,
+   "frame": 0,
+   "slot": "activation_zone",
+   "label": [
+    "monster_zone"
+   ],
+   "decided_by": "agreement",
+   "clear": true
+  },
+  {
+   "unit": "85032782:1:activation_zone",
+   "card_id": 85032782,
+   "frame": 1,
+   "slot": "activation_zone",
+   "label": [
+    "graveyard"
+   ],
+   "decided_by": "agreement+adjudicated",
+   "clear": false,
+   "reader_changed": false
+  },
+  {
+   "unit": "86100785:0:action.quantity",
+   "card_id": 86100785,
+   "frame": 0,
+   "slot": "action.quantity",
+   "label": [
+    "1..1"
+   ],
+   "decided_by": "third+adjudicated",
+   "clear": false,
+   "reader_changed": true
+  },
+  {
+   "unit": "86100785:0:action.source_zone",
+   "card_id": 86100785,
+   "frame": 0,
+   "slot": "action.source_zone",
+   "label": [
+    "monster_zone"
+   ],
+   "decided_by": "agreement+adjudicated",
+   "clear": false,
+   "reader_changed": false
+  },
+  {
+   "unit": "86100785:0:action.target_filter",
+   "card_id": 86100785,
+   "frame": 0,
+   "slot": "action.target_filter",
+   "label": {
+    "card_types": [
+     "TYPE_MONSTER"
+    ],
+    "controller": [
+     "opponent"
+    ]
+   },
+   "decided_by": "third+adjudicated",
+   "clear": false,
+   "reader_changed": false
+  },
+  {
+   "unit": "86100785:0:activation_zone",
+   "card_id": 86100785,
+   "frame": 0,
+   "slot": "activation_zone",
+   "label": [
+    "monster_zone"
+   ],
+   "decided_by": "agreement+adjudicated",
+   "clear": false,
+   "reader_changed": false
+  },
+  {
+   "unit": "86100785:1:activation_zone",
+   "card_id": 86100785,
+   "frame": 1,
+   "slot": "activation_zone",
+   "label": "not_stated",
+   "decided_by": "agreement+adjudicated",
+   "clear": false,
+   "reader_changed": false
+  },
+  {
+   "unit": "86100785:2:activation_zone",
+   "card_id": 86100785,
+   "frame": 2,
+   "slot": "activation_zone",
+   "label": "not_stated",
+   "decided_by": "agreement+adjudicated",
+   "clear": false,
+   "reader_changed": false
+  },
+  {
+   "unit": "86239173:0:activation_zone",
+   "card_id": 86239173,
+   "frame": 0,
+   "slot": "activation_zone",
+   "label": [
+    "monster_zone"
+   ],
+   "decided_by": "agreement",
+   "clear": true
+  },
+  {
+   "unit": "86239173:1:activation_zone",
+   "card_id": 86239173,
+   "frame": 1,
+   "slot": "activation_zone",
+   "label": [
+    "monster_zone"
+   ],
+   "decided_by": "agreement+adjudicated",
+   "clear": false,
+   "reader_changed": false
+  },
+  {
+   "unit": "86643777:1:action.quantity",
+   "card_id": 86643777,
+   "frame": 1,
+   "slot": "action.quantity",
+   "label": "all",
+   "decided_by": "agreement",
+   "decided_by_v2": "step7:agreement",
+   "clear": true
+  },
+  {
+   "unit": "86643777:2:action.quantity",
+   "card_id": 86643777,
+   "frame": 2,
+   "slot": "action.quantity",
+   "label": "all",
+   "decided_by": "agreement",
+   "decided_by_v2": "step7:agreement",
+   "clear": true
+  },
+  {
+   "unit": "86643777:3:action.source_zone",
+   "card_id": 86643777,
+   "frame": 3,
+   "slot": "action.source_zone",
+   "label": [
+    "hand"
+   ],
+   "decided_by": "agreement",
+   "clear": true
+  },
+  {
+   "unit": "86643777:3:action.target_filter",
+   "card_id": 86643777,
+   "frame": 3,
+   "slot": "action.target_filter",
+   "label": {
+    "card_types": [
+     "TYPE_XYZ"
+    ],
+    "races": [
+     "RACE_INSECT"
+    ],
+    "controller": [
+     "you"
+    ]
+   },
+   "decided_by": "agreement+adjudicated",
+   "clear": false,
+   "reader_changed": false
+  },
+  {
+   "unit": "87102774:0:action.dest_zone",
+   "card_id": 87102774,
+   "frame": 0,
+   "slot": "action.dest_zone",
+   "label": "not_stated",
+   "decided_by": "agreement+adjudicated",
+   "clear": false,
+   "reader_changed": false
+  },
+  {
+   "unit": "876330:1:activation_zone",
+   "card_id": 876330,
+   "frame": 1,
+   "slot": "activation_zone",
+   "label": [
+    "monster_zone"
+   ],
+   "decided_by": "agreement",
+   "clear": true
+  },
+  {
+   "unit": "876330:2:activation_zone",
+   "card_id": 876330,
+   "frame": 2,
+   "slot": "activation_zone",
+   "label": [
+    "monster_zone"
+   ],
+   "decided_by": "agreement",
+   "clear": true
+  },
+  {
+   "unit": "88610708:0:action.quantity",
+   "card_id": 88610708,
+   "frame": 0,
+   "slot": "action.quantity",
+   "label": [
+    "1..1"
+   ],
+   "decided_by": "agreement",
+   "clear": true
+  },
+  {
+   "unit": "88610708:0:action.source_zone",
+   "card_id": 88610708,
+   "frame": 0,
+   "slot": "action.source_zone",
+   "label": [
+    "monster_zone"
+   ],
+   "decided_by": "agreement+adjudicated",
+   "clear": false,
+   "reader_changed": false
+  },
+  {
+   "unit": "88610708:0:action.target_filter",
+   "card_id": 88610708,
+   "frame": 0,
+   "slot": "action.target_filter",
+   "label": {
+    "card_types": [
+     "TYPE_MONSTER"
+    ],
+    "controller": [
+     "both"
+    ]
+   },
+   "decided_by": "agreement+adjudicated",
+   "clear": false,
+   "reader_changed": false
+  },
+  {
+   "unit": "88610708:1:action.quantity",
+   "card_id": 88610708,
+   "frame": 1,
+   "slot": "action.quantity",
+   "label": "not_stated",
+   "decided_by": "agreement",
+   "clear": true
+  },
+  {
+   "unit": "88610708:1:action.target_filter",
+   "card_id": 88610708,
+   "frame": 1,
+   "slot": "action.target_filter",
+   "label": "not_stated",
+   "decided_by": "agreement",
+   "clear": true
+  },
+  {
+   "unit": "88610708:1:activation_zone",
+   "card_id": 88610708,
+   "frame": 1,
+   "slot": "activation_zone",
+   "label": [
+    "spell_trap_zone"
+   ],
+   "decided_by": "agreement",
+   "clear": true
+  },
+  {
+   "unit": "88610708:2:action.quantity",
+   "card_id": 88610708,
+   "frame": 2,
+   "slot": "action.quantity",
+   "label": "not_stated",
+   "decided_by": "agreement",
+   "clear": true
+  },
+  {
+   "unit": "88610708:2:action.target_filter",
+   "card_id": 88610708,
+   "frame": 2,
+   "slot": "action.target_filter",
+   "label": "not_stated",
+   "decided_by": "agreement",
+   "clear": true
+  },
+  {
+   "unit": "88610708:2:activation_zone",
+   "card_id": 88610708,
+   "frame": 2,
+   "slot": "activation_zone",
+   "label": [
+    "spell_trap_zone"
+   ],
+   "decided_by": "agreement",
+   "clear": true
+  },
+  {
+   "unit": "89362180:0:action.quantity",
+   "card_id": 89362180,
+   "frame": 0,
+   "slot": "action.quantity",
+   "label": "1..1",
+   "decided_by": "agreement",
+   "decided_by_v2": "step7:agreement",
+   "clear": true
+  },
+  {
+   "unit": "89362180:0:action.target_filter",
+   "card_id": 89362180,
+   "frame": 0,
+   "slot": "action.target_filter",
+   "label": {
+    "this_card": [
+     "is"
+    ]
+   },
+   "decided_by": "agreement+adjudicated",
+   "decided_by_v2": "step7:agreement",
+   "clear": true
+  },
+  {
+   "unit": "89362180:1:action.quantity",
+   "card_id": 89362180,
+   "frame": 1,
+   "slot": "action.quantity",
+   "label": "1..1",
+   "decided_by": "agreement+adjudicated",
+   "decided_by_v2": "step7:agreement",
+   "clear": true
+  },
+  {
+   "unit": "89362180:1:action.target_filter",
+   "card_id": 89362180,
+   "frame": 1,
+   "slot": "action.target_filter",
+   "label": {
+    "this_card": [
+     "is"
+    ]
+   },
+   "decided_by": "agreement",
+   "decided_by_v2": "step7:agreement",
+   "clear": true
+  },
+  {
+   "unit": "89362180:2:activation_zone",
+   "card_id": 89362180,
+   "frame": 2,
+   "slot": "activation_zone",
+   "label": [
+    "monster_zone"
+   ],
+   "decided_by": "agreement",
+   "clear": true
+  },
+  {
+   "unit": "90790253:0:action.dest_zone",
+   "card_id": 90790253,
+   "frame": 0,
+   "slot": "action.dest_zone",
+   "label": [
+    "monster_zone"
+   ],
+   "decided_by": "third+adjudicated",
+   "clear": false,
+   "reader_changed": false
+  },
+  {
+   "unit": "90790253:0:action.source_zone",
+   "card_id": 90790253,
+   "frame": 0,
+   "slot": "action.source_zone",
+   "label": [
+    "monster_zone"
+   ],
+   "decided_by": "agreement",
+   "clear": true
+  },
+  {
+   "unit": "91188343:0:action.target_filter",
+   "card_id": 91188343,
+   "frame": 0,
+   "slot": "action.target_filter",
+   "label": {
+    "card_types": [
+     "TYPE_MONSTER"
+    ],
+    "archetypes": [
+     "SET_THE_AGENT"
+    ],
+    "names": [
+     "Master Hyperion"
+    ],
+    "exclude": [
+     "names:The Agent of Mystery - Earth"
+    ],
+    "controller": [
+     "you"
+    ]
+   },
+   "decided_by": "third+adjudicated",
+   "clear": false,
+   "reader_changed": false
+  },
+  {
+   "unit": "91188343:0:activation_zone",
+   "card_id": 91188343,
+   "frame": 0,
+   "slot": "activation_zone",
+   "label": [
+    "monster_zone"
+   ],
+   "decided_by": "agreement+adjudicated",
+   "clear": false,
+   "reader_changed": false
+  },
+  {
+   "unit": "92821268:0:action.source_zone",
+   "card_id": 92821268,
+   "frame": 0,
+   "slot": "action.source_zone",
+   "label": [
+    "hand"
+   ],
+   "decided_by": "agreement+adjudicated",
+   "clear": false,
+   "reader_changed": false
+  },
+  {
+   "unit": "94253655:0:action.quantity",
+   "card_id": 94253655,
+   "frame": 0,
+   "slot": "action.quantity",
+   "label": "all",
+   "decided_by": "agreement",
+   "decided_by_v2": "step7:agreement",
+   "clear": true
+  },
+  {
+   "unit": "95084054:1:action.dest_zone",
+   "card_id": 95084054,
+   "frame": 1,
+   "slot": "action.dest_zone",
+   "label": "not_stated",
+   "decided_by": "agreement",
+   "clear": true
+  },
+  {
+   "unit": "95084054:2:action.dest_zone",
+   "card_id": 95084054,
+   "frame": 2,
+   "slot": "action.dest_zone",
+   "label": "not_stated",
+   "decided_by": "agreement",
+   "clear": true
+  },
+  {
+   "unit": "9553721:1:action.quantity",
+   "card_id": 9553721,
+   "frame": 1,
+   "slot": "action.quantity",
+   "label": "all",
+   "decided_by": "agreement",
+   "decided_by_v2": "step7:agreement",
+   "clear": true
+  },
+  {
+   "unit": "9553721:2:action.quantity",
+   "card_id": 9553721,
+   "frame": 2,
+   "slot": "action.quantity",
+   "label": "all",
+   "decided_by": "agreement",
+   "decided_by_v2": "step7:agreement",
+   "clear": true
+  },
+  {
+   "unit": "9553721:3:action.target_filter",
+   "card_id": 9553721,
+   "frame": 3,
+   "slot": "action.target_filter",
+   "label": {
+    "controller": [
+     "you"
+    ],
+    "alternatives": [
+     "[\"card_types:TYPE_RITUAL\", \"exclude:card_types:TYPE_MONSTER\"]",
+     "[\"card_types:TYPE_SPIRIT\"]"
+    ]
+   },
+   "decided_by": "agreement+adjudicated",
+   "decided_by_v2": "relabel:agreement+controller",
+   "clear": false
+  },
+  {
+   "unit": "95784714:1:action.target_filter",
+   "card_id": 95784714,
+   "frame": 1,
+   "slot": "action.target_filter",
+   "label": {
+    "card_types": [
+     "TYPE_MONSTER"
+    ],
+    "controller": [
+     "opponent"
+    ]
+   },
+   "decided_by": "agreement+adjudicated",
+   "decided_by_v2": "step7:agreement",
+   "clear": true
+  },
+  {
+   "unit": "96029570:1:action.dest_zone",
+   "card_id": 96029570,
+   "frame": 1,
+   "slot": "action.dest_zone",
+   "label": "not_stated",
+   "decided_by": "agreement",
+   "clear": true
+  },
+  {
+   "unit": "96029570:3:action.dest_zone",
+   "card_id": 96029570,
+   "frame": 3,
+   "slot": "action.dest_zone",
+   "label": "not_stated",
+   "decided_by": "agreement",
+   "clear": true
+  },
+  {
+   "unit": "96029570:3:action.quantity",
+   "card_id": 96029570,
+   "frame": 3,
+   "slot": "action.quantity",
+   "label": [
+    "1..1"
+   ],
+   "decided_by": "agreement",
+   "clear": true
+  },
+  {
+   "unit": "96029570:3:action.source_zone",
+   "card_id": 96029570,
+   "frame": 3,
+   "slot": "action.source_zone",
+   "label": [
+    "monster_zone"
+   ],
+   "decided_by": "agreement",
+   "clear": true
+  },
+  {
+   "unit": "96029570:3:action.target_filter",
+   "card_id": 96029570,
+   "frame": 3,
+   "slot": "action.target_filter",
+   "label": {
+    "card_types": [
+     "TYPE_MONSTER"
+    ],
+    "position": [
+     "face_up"
+    ]
+   },
+   "decided_by": "third+adjudicated",
+   "clear": false,
+   "reader_changed": false
+  },
+  {
+   "unit": "96029570:5:action.quantity",
+   "card_id": 96029570,
+   "frame": 5,
+   "slot": "action.quantity",
+   "label": [
+    "1..1"
+   ],
+   "decided_by": "agreement",
+   "clear": true
+  },
+  {
+   "unit": "96029570:5:action.source_zone",
+   "card_id": 96029570,
+   "frame": 5,
+   "slot": "action.source_zone",
+   "label": [
+    "graveyard"
+   ],
+   "decided_by": "agreement+adjudicated",
+   "clear": false,
+   "reader_changed": false
+  },
+  {
+   "unit": "96029570:5:action.target_filter",
+   "card_id": 96029570,
+   "frame": 5,
+   "slot": "action.target_filter",
+   "label": {
+    "card_types": [
+     "TYPE_SPELL",
+     "TYPE_TRAP"
+    ],
+    "controller": [
+     "you"
+    ]
+   },
+   "decided_by": "agreement+adjudicated",
+   "clear": false,
+   "reader_changed": false
+  },
+  {
+   "unit": "97036149:0:action.source_zone",
+   "card_id": 97036149,
+   "frame": 0,
+   "slot": "action.source_zone",
+   "label": [
+    "hand"
+   ],
+   "decided_by": "agreement",
+   "clear": true
+  },
+  {
+   "unit": "97036149:1:action.dest_zone",
+   "card_id": 97036149,
+   "frame": 1,
+   "slot": "action.dest_zone",
+   "label": "not_stated",
+   "decided_by": "third",
+   "clear": false
+  },
+  {
+   "unit": "97036149:1:action.quantity",
+   "card_id": 97036149,
+   "frame": 1,
+   "slot": "action.quantity",
+   "label": [
+    "1..1"
+   ],
+   "decided_by": "third",
+   "clear": false
+  },
+  {
+   "unit": "97036149:1:action.source_zone",
+   "card_id": 97036149,
+   "frame": 1,
+   "slot": "action.source_zone",
+   "label": [
+    "monster_zone"
+   ],
+   "decided_by": "third+adjudicated",
+   "clear": false,
+   "reader_changed": false
+  },
+  {
+   "unit": "97036149:1:action.target_filter",
+   "card_id": 97036149,
+   "frame": 1,
+   "slot": "action.target_filter",
+   "label": {
+    "card_types": [
+     "TYPE_MONSTER"
+    ],
+    "controller": [
+     "opponent"
+    ],
+    "position": [
+     "face_up"
+    ]
+   },
+   "decided_by": "agreement+adjudicated",
+   "clear": false,
+   "reader_changed": false
+  },
+  {
+   "unit": "97584500:0:activation_zone",
+   "card_id": 97584500,
+   "frame": 0,
+   "slot": "activation_zone",
+   "label": "not_stated",
+   "decided_by": "agreement",
+   "clear": true
+  },
+  {
+   "unit": "98173209:1:action.target_filter",
+   "card_id": 98173209,
+   "frame": 1,
+   "slot": "action.target_filter",
+   "label": {
+    "names": [
+     "Red Dragon Archfiend"
+    ],
+    "exclude": [
+     "names:Crimson Gaia"
+    ],
+    "controller": [
+     "you"
+    ]
+   },
+   "decided_by": "third+adjudicated",
+   "clear": false,
+   "reader_changed": false
+  },
+  {
+   "unit": "98437424:0:action.source_zone",
+   "card_id": 98437424,
+   "frame": 0,
+   "slot": "action.source_zone",
+   "label": [
+    "hand"
+   ],
+   "decided_by": "agreement",
+   "clear": true
+  },
+  {
+   "unit": "98437424:1:action.source_zone",
+   "card_id": 98437424,
+   "frame": 1,
+   "slot": "action.source_zone",
+   "label": [
+    "hand"
+   ],
+   "decided_by": "agreement",
+   "clear": true
+  },
+  {
+   "unit": "98558751:0:activation_zone",
+   "card_id": 98558751,
+   "frame": 0,
+   "slot": "activation_zone",
+   "label": [
+    "monster_zone"
+   ],
+   "decided_by": "agreement",
+   "clear": true
+  },
+  {
+   "unit": "98558751:1:action.quantity",
+   "card_id": 98558751,
+   "frame": 1,
+   "slot": "action.quantity",
+   "label": [
+    "1..1"
+   ],
+   "decided_by": "third+adjudicated",
+   "clear": false,
+   "reader_changed": true
+  },
+  {
+   "unit": "98558751:1:action.target_filter",
+   "card_id": 98558751,
+   "frame": 1,
+   "slot": "action.target_filter",
+   "label": "not_stated",
+   "decided_by": "agreement",
+   "clear": true
+  },
+  {
+   "unit": "98558751:1:activation_zone",
+   "card_id": 98558751,
+   "frame": 1,
+   "slot": "activation_zone",
+   "label": [
+    "graveyard"
+   ],
+   "decided_by": "third+adjudicated",
+   "clear": false,
+   "reader_changed": false
+  },
+  {
+   "unit": "98558751:2:action.quantity",
+   "card_id": 98558751,
+   "frame": 2,
+   "slot": "action.quantity",
+   "label": [
+    "1..1"
+   ],
+   "decided_by": "agreement",
+   "clear": true
+  },
+  {
+   "unit": "99173029:2:activation_zone",
+   "card_id": 99173029,
+   "frame": 2,
+   "slot": "activation_zone",
+   "label": "not_stated",
+   "decided_by": "agreement+adjudicated",
+   "clear": false,
+   "reader_changed": false
+  },
+  {
+   "unit": "99877698:0:action.dest_zone",
+   "card_id": 99877698,
+   "frame": 0,
+   "slot": "action.dest_zone",
+   "label": "not_stated",
+   "decided_by": "agreement",
+   "clear": true
+  }
+ ]
+}

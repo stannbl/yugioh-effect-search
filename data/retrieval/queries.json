@@ -1,0 +1,1103 @@
+{
+ "card_scripts_commit": "2a569dcde58930999c0df8de2fe9eba7946cd4f8",
+ "card_database_date": "2026-08-03",
+ "queries": [
+  {
+   "qid": "S01",
+   "seed_id": 46083380,
+   "asked_as": "continuous card that stops the opponent's monsters from attacking",
+   "printed_filter": {
+    "kind": null,
+    "race": null,
+    "attribute": null,
+    "level_min": null,
+    "level_max": null,
+    "card_type_contains": "Continuous"
+   },
+   "conditions": [
+    "A Continuous Spell/Trap",
+    "An effect that prevents the opponent from declaring attacks"
+   ],
+   "scope": "anywhere",
+   "count_rules": [
+    "Continuous Spell or Continuous Trap both count; partial restrictions (e.g. only some monsters) count as preventing attacks only if the text says cannot declare an attack"
+   ],
+   "expected_size": "5-20",
+   "translation": {
+    "variants": [
+     {
+      "card": {
+       "card_types": [
+        "TYPE_CONTINUOUS"
+       ]
+      },
+      "restrictions": [
+       {
+        "code": "EFFECT_CANNOT_ATTACK_ANNOUNCE",
+        "cards": {
+         "controller": "opponent"
+        }
+       }
+      ]
+     },
+     {
+      "card": {
+       "card_types": [
+        "TYPE_CONTINUOUS"
+       ]
+      },
+      "restrictions": [
+       {
+        "code": "EFFECT_CANNOT_ATTACK",
+        "cards": {
+         "controller": "opponent"
+        }
+       }
+      ]
+     }
+    ],
+    "unmapped": []
+   },
+   "fully_mapped": true
+  },
+  {
+   "qid": "S02",
+   "seed_id": 92784374,
+   "asked_as": "Flip monster that searches a monster from the Deck",
+   "printed_filter": {
+    "kind": "Monster",
+    "race": null,
+    "attribute": null,
+    "level_min": null,
+    "level_max": null,
+    "card_type_contains": "Flip"
+   },
+   "conditions": [
+    "Flip monster",
+    "Its effect adds a monster from the Deck to the hand"
+   ],
+   "scope": "one effect",
+   "count_rules": [],
+   "expected_size": "5-20",
+   "translation": {
+    "variants": [
+     {
+      "card": {
+       "card_types": [
+        "TYPE_FLIP"
+       ]
+      },
+      "actions": [
+       {
+        "verb": "CATEGORY_SEARCH",
+        "target": {
+         "card_types": [
+          "TYPE_MONSTER"
+         ]
+        }
+       }
+      ]
+     }
+    ],
+    "unmapped": []
+   },
+   "fully_mapped": true
+  },
+  {
+   "qid": "S03",
+   "seed_id": 50712728,
+   "asked_as": "monster that deals 500 burn damage to the opponent when Summoned",
+   "printed_filter": {
+    "kind": "Monster",
+    "race": null,
+    "attribute": null,
+    "level_min": null,
+    "level_max": null,
+    "card_type_contains": null
+   },
+   "conditions": [
+    "Monster",
+    "When Summoned, inflicts exactly 500 damage to the opponent"
+   ],
+   "scope": "one effect",
+   "count_rules": [
+    "'Summoned' means Normal or Special Summon trigger; exact 500"
+   ],
+   "expected_size": "5-20",
+   "translation": {
+    "variants": [
+     {
+      "card": {
+       "card_types": [
+        "TYPE_MONSTER"
+       ]
+      },
+      "trigger_event": "EVENT_SUMMON_SUCCESS",
+      "trigger_subject": "this_card",
+      "actions": [
+       {
+        "verb": "CATEGORY_DAMAGE"
+       }
+      ]
+     },
+     {
+      "card": {
+       "card_types": [
+        "TYPE_MONSTER"
+       ]
+      },
+      "trigger_event": "EVENT_SPSUMMON_SUCCESS",
+      "trigger_subject": "this_card",
+      "actions": [
+       {
+        "verb": "CATEGORY_DAMAGE"
+       }
+      ]
+     },
+     {
+      "card": {
+       "card_types": [
+        "TYPE_MONSTER"
+       ]
+      },
+      "trigger_event": "EVENT_FLIP_SUMMON_SUCCESS",
+      "trigger_subject": "this_card",
+      "actions": [
+       {
+        "verb": "CATEGORY_DAMAGE"
+       }
+      ]
+     }
+    ],
+    "unmapped": [
+     "the amount, 500: the schema has no damage amount",
+     "to the opponent: the schema has no damaged player"
+    ]
+   },
+   "fully_mapped": false
+  },
+  {
+   "qid": "S04",
+   "seed_id": 4807253,
+   "asked_as": "monster that Special Summons itself from the hand when a card or effect is activated",
+   "printed_filter": {
+    "kind": "Monster",
+    "race": null,
+    "attribute": null,
+    "level_min": null,
+    "level_max": null,
+    "card_type_contains": null
+   },
+   "conditions": [
+    "Monster",
+    "Special Summons itself from the hand",
+    "Trigger: a card or effect is activated"
+   ],
+   "scope": "one effect",
+   "count_rules": [
+    "Trigger is an activation (either player)"
+   ],
+   "expected_size": "5-20",
+   "translation": {
+    "variants": [
+     {
+      "card": {
+       "card_types": [
+        "TYPE_MONSTER"
+       ]
+      },
+      "activation_zone": [
+       "hand"
+      ],
+      "trigger_event": "EVENT_CHAINING",
+      "actions": [
+       {
+        "verb": "CATEGORY_SPECIAL_SUMMON"
+       }
+      ]
+     }
+    ],
+    "unmapped": [
+     "'itself': no filter says 'this card'; activation from the hand stands in for it"
+    ]
+   },
+   "fully_mapped": false
+  },
+  {
+   "qid": "S05",
+   "seed_id": 31189536,
+   "asked_as": "Normal Trap that Special Summons a monster from your Deck",
+   "printed_filter": {
+    "kind": "Trap",
+    "race": null,
+    "attribute": null,
+    "level_min": null,
+    "level_max": null,
+    "card_type_contains": "Normal"
+   },
+   "conditions": [
+    "Normal Trap",
+    "Special Summons a monster from the Deck"
+   ],
+   "scope": "anywhere",
+   "count_rules": [
+    "Normal Trap only, not Continuous/Counter"
+   ],
+   "expected_size": "5-20",
+   "translation": {
+    "variants": [
+     {
+      "card": {
+       "card_types": [
+        "TYPE_TRAP"
+       ],
+       "exclude": {
+        "card_types": [
+         "TYPE_CONTINUOUS",
+         "TYPE_COUNTER"
+        ]
+       }
+      },
+      "actions": [
+       {
+        "verb": "CATEGORY_SPECIAL_SUMMON",
+        "source_zone": [
+         "deck"
+        ],
+        "target": {
+         "card_types": [
+          "TYPE_MONSTER"
+         ]
+        }
+       }
+      ]
+     }
+    ],
+    "unmapped": []
+   },
+   "fully_mapped": true
+  },
+  {
+   "qid": "S06",
+   "seed_id": 61528025,
+   "asked_as": "any card sent to the GY is banished instead",
+   "printed_filter": {
+    "kind": null,
+    "race": null,
+    "attribute": null,
+    "level_min": null,
+    "level_max": null,
+    "card_type_contains": null
+   },
+   "conditions": [
+    "Continuous effect: cards sent to the GY are banished instead"
+   ],
+   "scope": "anywhere",
+   "count_rules": [
+    "Both players' cards, any card"
+   ],
+   "expected_size": "5-20",
+   "translation": {
+    "variants": [],
+    "unmapped": [
+     "the whole query: 'sent to the GY is banished instead' is EFFECT_TO_GRAVE_REDIRECT, which the vocabulary classes ENGINE and the compiler does not read (Banisher of the Light's frame is empty)"
+    ]
+   },
+   "fully_mapped": false
+  },
+  {
+   "qid": "S07",
+   "seed_id": 58468105,
+   "asked_as": "Fusion monster that negates an effect that targets it",
+   "printed_filter": {
+    "kind": "Monster",
+    "race": null,
+    "attribute": null,
+    "level_min": null,
+    "level_max": null,
+    "card_type_contains": "Fusion"
+   },
+   "conditions": [
+    "Fusion monster",
+    "Negates an effect that targets itself"
+   ],
+   "scope": "one effect",
+   "count_rules": [],
+   "expected_size": "5-20",
+   "translation": {
+    "variants": [
+     {
+      "card": {
+       "card_types": [
+        "TYPE_FUSION"
+       ]
+      },
+      "trigger_event": "EVENT_CHAINING",
+      "trigger_activation": {
+       "targets_this_card": true
+      },
+      "actions": [
+       {
+        "verb": "CATEGORY_DISABLE"
+       }
+      ]
+     },
+     {
+      "card": {
+       "card_types": [
+        "TYPE_FUSION"
+       ]
+      },
+      "trigger_event": "EVENT_CHAINING",
+      "trigger_activation": {
+       "targets_this_card": true
+      },
+      "actions": [
+       {
+        "verb": "CATEGORY_NEGATE"
+       }
+      ]
+     }
+    ],
+    "unmapped": []
+   },
+   "fully_mapped": true
+  },
+  {
+   "qid": "S08",
+   "seed_id": 48654323,
+   "asked_as": "looks at the opponent's Extra Deck and sends a monster from it to the GY",
+   "printed_filter": {
+    "kind": null,
+    "race": null,
+    "attribute": null,
+    "level_min": null,
+    "level_max": null,
+    "card_type_contains": null
+   },
+   "conditions": [
+    "Looks at opponent's Extra Deck",
+    "Sends 1 monster from it to the GY"
+   ],
+   "scope": "one effect",
+   "count_rules": [],
+   "expected_size": "5-20",
+   "translation": {
+    "variants": [
+     {
+      "actions": [
+       {
+        "verb": "LOOK",
+        "source_zone": [
+         "extra_deck"
+        ],
+        "target": {
+         "controller": "opponent"
+        }
+       },
+       {
+        "verb": "CATEGORY_TOGRAVE",
+        "source_zone": [
+         "extra_deck"
+        ],
+        "target": {
+         "card_types": [
+          "TYPE_MONSTER"
+         ],
+         "controller": "opponent"
+        }
+       }
+      ]
+     }
+    ],
+    "unmapped": []
+   },
+   "fully_mapped": true
+  },
+  {
+   "qid": "S09",
+   "seed_id": 95841282,
+   "asked_as": "Level 1 monster that makes the ATK of an opponent's monster battling it 200",
+   "printed_filter": {
+    "kind": "Monster",
+    "race": null,
+    "attribute": null,
+    "level_min": 1,
+    "level_max": 1,
+    "card_type_contains": null
+   },
+   "conditions": [
+    "Level 1 monster",
+    "Changes the original ATK of opponent's monster battling it to a set value"
+   ],
+   "scope": "one effect",
+   "count_rules": [],
+   "expected_size": "5-20",
+   "translation": {
+    "variants": [
+     {
+      "card": {
+       "card_types": [
+        "TYPE_MONSTER"
+       ],
+       "level_min": 1,
+       "level_max": 1
+      },
+      "actions": [
+       {
+        "verb": "EFFECT_SET_ATTACK",
+        "target": {
+         "controller": "opponent"
+        }
+       }
+      ]
+     },
+     {
+      "card": {
+       "card_types": [
+        "TYPE_MONSTER"
+       ],
+       "level_min": 1,
+       "level_max": 1
+      },
+      "actions": [
+       {
+        "verb": "EFFECT_SET_ATTACK_FINAL",
+        "target": {
+         "controller": "opponent"
+        }
+       }
+      ]
+     },
+     {
+      "card": {
+       "card_types": [
+        "TYPE_MONSTER"
+       ],
+       "level_min": 1,
+       "level_max": 1
+      },
+      "actions": [
+       {
+        "verb": "EFFECT_SET_BASE_ATTACK",
+        "target": {
+         "controller": "opponent"
+        }
+       }
+      ]
+     }
+    ],
+    "unmapped": [
+     "the value, 200",
+     "'battling it': only during battle with this card"
+    ]
+   },
+   "fully_mapped": false
+  },
+  {
+   "qid": "S10",
+   "seed_id": 36378213,
+   "asked_as": "when a monster is added from your GY to your hand, Special Summon it",
+   "printed_filter": {
+    "kind": null,
+    "race": null,
+    "attribute": null,
+    "level_min": null,
+    "level_max": null,
+    "card_type_contains": null
+   },
+   "conditions": [
+    "Trigger: a monster is added from the GY to the hand",
+    "Special Summons that monster"
+   ],
+   "scope": "one effect",
+   "count_rules": [],
+   "expected_size": "5-20",
+   "translation": {
+    "variants": [
+     {
+      "trigger_event": "EVENT_TO_HAND",
+      "trigger_cards": {
+       "card_types": [
+        "TYPE_MONSTER"
+       ]
+      },
+      "actions": [
+       {
+        "verb": "CATEGORY_SPECIAL_SUMMON",
+        "source_zone": [
+         "hand"
+        ]
+       }
+      ]
+     }
+    ],
+    "unmapped": [
+     "'from your GY': where the added card came from",
+     "'it': the Summoned monster is the added one"
+    ]
+   },
+   "fully_mapped": false
+  },
+  {
+   "qid": "S11",
+   "seed_id": 57314798,
+   "asked_as": "Xyz monster that gains ATK by detaching a material",
+   "printed_filter": {
+    "kind": "Monster",
+    "race": null,
+    "attribute": null,
+    "level_min": null,
+    "level_max": null,
+    "card_type_contains": "Xyz"
+   },
+   "conditions": [
+    "Xyz monster",
+    "Detaches Xyz Material as cost to gain ATK"
+   ],
+   "scope": "one effect",
+   "count_rules": [
+    "ATK gain is the effect, not just a cost for something else"
+   ],
+   "expected_size": "20-60",
+   "translation": {
+    "variants": [
+     {
+      "card": {
+       "card_types": [
+        "TYPE_XYZ"
+       ]
+      },
+      "actions": [
+       {
+        "verb": "EFFECT_UPDATE_ATTACK"
+       },
+       {
+        "as_cost": true,
+        "source_zone": [
+         "xyz_material"
+        ]
+       }
+      ]
+     },
+     {
+      "card": {
+       "card_types": [
+        "TYPE_XYZ"
+       ]
+      },
+      "actions": [
+       {
+        "verb": "CATEGORY_ATKCHANGE"
+       },
+       {
+        "as_cost": true,
+        "source_zone": [
+         "xyz_material"
+        ]
+       }
+      ]
+     }
+    ],
+    "unmapped": [
+     "the detach and the gain in ONE effect: two action conditions may be met by different effects (D7)",
+     "'gains', not 'loses' or 'becomes'"
+    ]
+   },
+   "fully_mapped": false
+  },
+  {
+   "qid": "S12",
+   "seed_id": 42940404,
+   "asked_as": "Machine monster that searches a monster from the Deck when Normal Summoned",
+   "printed_filter": {
+    "kind": "Monster",
+    "race": "Machine",
+    "attribute": null,
+    "level_min": null,
+    "level_max": null,
+    "card_type_contains": null
+   },
+   "conditions": [
+    "Machine monster",
+    "Trigger: Normal Summoned",
+    "Adds a monster from the Deck to the hand"
+   ],
+   "scope": "one effect",
+   "count_rules": [],
+   "expected_size": "5-20",
+   "translation": {
+    "variants": [
+     {
+      "card": {
+       "card_types": [
+        "TYPE_MONSTER"
+       ],
+       "races": [
+        "RACE_MACHINE"
+       ]
+      },
+      "trigger_event": "EVENT_SUMMON_SUCCESS",
+      "trigger_subject": "this_card",
+      "actions": [
+       {
+        "verb": "CATEGORY_SEARCH",
+        "target": {
+         "card_types": [
+          "TYPE_MONSTER"
+         ]
+        }
+       }
+      ]
+     }
+    ],
+    "unmapped": []
+   },
+   "fully_mapped": true
+  },
+  {
+   "qid": "S13",
+   "seed_id": 70676581,
+   "asked_as": "DARK monster that cannot be Special Summoned",
+   "printed_filter": {
+    "kind": "Monster",
+    "race": null,
+    "attribute": "DARK",
+    "level_min": null,
+    "level_max": null,
+    "card_type_contains": null
+   },
+   "conditions": [
+    "DARK monster",
+    "Cannot be Special Summoned"
+   ],
+   "scope": "anywhere",
+   "count_rules": [
+    "Spirit/Gemini 'cannot be Special Summoned' text counts if printed"
+   ],
+   "expected_size": "20-60",
+   "translation": {
+    "variants": [],
+    "unmapped": [
+     "the whole query: 'cannot be Special Summoned' is EFFECT_SPSUMMON_CONDITION, which the compiler leaves as an empty frame (Dark General Freed's frame 0)"
+    ]
+   },
+   "fully_mapped": false
+  },
+  {
+   "qid": "S14",
+   "seed_id": 26268488,
+   "asked_as": "Synchro monster that negates a monster effect and destroys a card",
+   "printed_filter": {
+    "kind": "Monster",
+    "race": null,
+    "attribute": null,
+    "level_min": null,
+    "level_max": null,
+    "card_type_contains": "Synchro"
+   },
+   "conditions": [
+    "Synchro monster",
+    "Negates a monster effect",
+    "Destroys a card"
+   ],
+   "scope": "one effect",
+   "count_rules": [],
+   "expected_size": "5-20",
+   "translation": {
+    "variants": [
+     {
+      "card": {
+       "card_types": [
+        "TYPE_SYNCHRO"
+       ]
+      },
+      "actions": [
+       {
+        "verb": "CATEGORY_DISABLE"
+       },
+       {
+        "verb": "CATEGORY_DESTROY"
+       }
+      ],
+      "trigger_event": "EVENT_CHAINING",
+      "trigger_activation": {
+       "kinds": [
+        "TYPE_MONSTER"
+       ]
+      }
+     },
+     {
+      "card": {
+       "card_types": [
+        "TYPE_SYNCHRO"
+       ]
+      },
+      "actions": [
+       {
+        "verb": "CATEGORY_NEGATE"
+       },
+       {
+        "verb": "CATEGORY_DESTROY"
+       }
+      ],
+      "trigger_event": "EVENT_CHAINING",
+      "trigger_activation": {
+       "kinds": [
+        "TYPE_MONSTER"
+       ]
+      }
+     },
+     {
+      "card": {
+       "card_types": [
+        "TYPE_SYNCHRO"
+       ]
+      },
+      "actions": [
+       {
+        "verb": "CATEGORY_DISABLE",
+        "target": {
+         "card_types": [
+          "TYPE_MONSTER"
+         ]
+        }
+       },
+       {
+        "verb": "CATEGORY_DESTROY"
+       }
+      ]
+     }
+    ],
+    "unmapped": []
+   },
+   "fully_mapped": true
+  },
+  {
+   "qid": "S15",
+   "seed_id": 60694662,
+   "asked_as": "Flip monster that lets you draw 1 card",
+   "printed_filter": {
+    "kind": "Monster",
+    "race": null,
+    "attribute": null,
+    "level_min": null,
+    "level_max": null,
+    "card_type_contains": "Flip"
+   },
+   "conditions": [
+    "Flip monster",
+    "Draws 1 card"
+   ],
+   "scope": "one effect",
+   "count_rules": [
+    "Exactly draw 1"
+   ],
+   "expected_size": "5-20",
+   "translation": {
+    "variants": [
+     {
+      "card": {
+       "card_types": [
+        "TYPE_FLIP"
+       ]
+      },
+      "actions": [
+       {
+        "verb": "CATEGORY_DRAW",
+        "quantity": {
+         "minimum": 1,
+         "maximum": 1
+        }
+       }
+      ]
+     }
+    ],
+    "unmapped": []
+   },
+   "fully_mapped": true
+  },
+  {
+   "qid": "S16",
+   "seed_id": 16802689,
+   "asked_as": "monster that draws 1 card when it inflicts battle damage to the opponent",
+   "printed_filter": {
+    "kind": "Monster",
+    "race": null,
+    "attribute": null,
+    "level_min": null,
+    "level_max": null,
+    "card_type_contains": null
+   },
+   "conditions": [
+    "Monster",
+    "Trigger: inflicts battle damage to opponent",
+    "Draws 1 card"
+   ],
+   "scope": "one effect",
+   "count_rules": [],
+   "expected_size": "5-20",
+   "translation": {
+    "variants": [
+     {
+      "card": {
+       "card_types": [
+        "TYPE_MONSTER"
+       ]
+      },
+      "trigger_event": "EVENT_BATTLE_DAMAGE",
+      "trigger_subject": "this_card",
+      "actions": [
+       {
+        "verb": "CATEGORY_DRAW",
+        "quantity": {
+         "minimum": 1,
+         "maximum": 1
+        }
+       }
+      ]
+     }
+    ],
+    "unmapped": [
+     "'to the opponent': whose damage"
+    ]
+   },
+   "fully_mapped": false
+  },
+  {
+   "qid": "S17",
+   "seed_id": 33814281,
+   "asked_as": "Field Spell that adds a monster from the GY to your hand when it is sent to the GY",
+   "printed_filter": {
+    "kind": "Spell",
+    "race": null,
+    "attribute": null,
+    "level_min": null,
+    "level_max": null,
+    "card_type_contains": "Field"
+   },
+   "conditions": [
+    "Field Spell",
+    "Trigger: sent to the GY",
+    "Adds a monster from GY to hand"
+   ],
+   "scope": "one effect",
+   "count_rules": [],
+   "expected_size": "5-20",
+   "translation": {
+    "variants": [
+     {
+      "card": {
+       "card_types": [
+        "TYPE_FIELD"
+       ]
+      },
+      "trigger_event": "EVENT_TO_GRAVE",
+      "trigger_subject": "this_card",
+      "actions": [
+       {
+        "verb": "CATEGORY_TOHAND",
+        "source_zone": [
+         "graveyard"
+        ],
+        "target": {
+         "card_types": [
+          "TYPE_MONSTER"
+         ]
+        }
+       }
+      ]
+     }
+    ],
+    "unmapped": []
+   },
+   "fully_mapped": true
+  },
+  {
+   "qid": "S18",
+   "seed_id": 16898077,
+   "asked_as": "effect that destroys a monster your opponent Summons and inflicts damage to them",
+   "printed_filter": {
+    "kind": null,
+    "race": null,
+    "attribute": null,
+    "level_min": null,
+    "level_max": null,
+    "card_type_contains": null
+   },
+   "conditions": [
+    "Trigger: opponent Summons a monster",
+    "Destroys it",
+    "Inflicts damage to the opponent"
+   ],
+   "scope": "one effect",
+   "count_rules": [],
+   "expected_size": "5-20",
+   "translation": {
+    "variants": [
+     {
+      "trigger_event": "EVENT_SUMMON_SUCCESS",
+      "trigger_player": "opponent",
+      "actions": [
+       {
+        "verb": "CATEGORY_DESTROY"
+       },
+       {
+        "verb": "CATEGORY_DAMAGE"
+       }
+      ]
+     },
+     {
+      "trigger_event": "EVENT_SPSUMMON_SUCCESS",
+      "trigger_player": "opponent",
+      "actions": [
+       {
+        "verb": "CATEGORY_DESTROY"
+       },
+       {
+        "verb": "CATEGORY_DAMAGE"
+       }
+      ]
+     },
+     {
+      "trigger_event": "EVENT_FLIP_SUMMON_SUCCESS",
+      "trigger_player": "opponent",
+      "actions": [
+       {
+        "verb": "CATEGORY_DESTROY"
+       },
+       {
+        "verb": "CATEGORY_DAMAGE"
+       }
+      ]
+     }
+    ],
+    "unmapped": [
+     "'destroys it': the destroyed monster is the Summoned one",
+     "'to them': the damaged player"
+    ]
+   },
+   "fully_mapped": false
+  },
+  {
+   "qid": "S19",
+   "seed_id": 92534075,
+   "asked_as": "Continuous Trap that adds a card to your hand when it is sent to the GY by an opponent's card effect",
+   "printed_filter": {
+    "kind": "Trap",
+    "race": null,
+    "attribute": null,
+    "level_min": null,
+    "level_max": null,
+    "card_type_contains": "Continuous"
+   },
+   "conditions": [
+    "Continuous Trap",
+    "Trigger: this card sent to GY by opponent's card effect",
+    "Adds a card to hand"
+   ],
+   "scope": "one effect",
+   "count_rules": [],
+   "expected_size": "5-20",
+   "translation": {
+    "variants": [
+     {
+      "card": {
+       "card_types": [
+        "TYPE_CONTINUOUS"
+       ],
+       "exclude": {
+        "card_types": [
+         "TYPE_SPELL"
+        ]
+       }
+      },
+      "trigger_event": "EVENT_TO_GRAVE",
+      "trigger_subject": "this_card",
+      "trigger_player": "opponent",
+      "trigger_reason": [
+       "effect"
+      ],
+      "actions": [
+       {
+        "verb": "CATEGORY_SEARCH"
+       }
+      ]
+     },
+     {
+      "card": {
+       "card_types": [
+        "TYPE_CONTINUOUS"
+       ],
+       "exclude": {
+        "card_types": [
+         "TYPE_SPELL"
+        ]
+       }
+      },
+      "trigger_event": "EVENT_TO_GRAVE",
+      "trigger_subject": "this_card",
+      "trigger_player": "opponent",
+      "trigger_reason": [
+       "effect"
+      ],
+      "actions": [
+       {
+        "verb": "CATEGORY_TOHAND"
+       }
+      ]
+     }
+    ],
+    "unmapped": []
+   },
+   "fully_mapped": true
+  },
+  {
+   "qid": "S20",
+   "seed_id": 11302671,
+   "asked_as": "monster that can Special Summon itself from the hand if only your opponent controls a monster",
+   "printed_filter": {
+    "kind": "Monster",
+    "race": null,
+    "attribute": null,
+    "level_min": null,
+    "level_max": null,
+    "card_type_contains": null
+   },
+   "conditions": [
+    "Monster",
+    "Special Summons itself from the hand",
+    "Condition: only the opponent controls a monster"
+   ],
+   "scope": "one effect",
+   "count_rules": [
+    "'Only opponent controls a monster' = you control none"
+   ],
+   "expected_size": "20-60",
+   "translation": {
+    "variants": [
+     {
+      "card": {
+       "card_types": [
+        "TYPE_MONSTER"
+       ]
+      },
+      "activation_zone": [
+       "hand"
+      ],
+      "actions": [
+       {
+        "verb": "CATEGORY_SPECIAL_SUMMON"
+       }
+      ]
+     }
+    ],
+    "unmapped": [
+     "the condition 'only your opponent controls a monster': state_conditions has no oracle and nothing fills it",
+     "'itself': activation from the hand stands in for it"
+    ]
+   },
+   "fully_mapped": false
+  }
+ ]
+}

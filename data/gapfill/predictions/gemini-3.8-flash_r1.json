@@ -1,0 +1,2709 @@
+{
+ "model": "gemini-3.8-flash",
+ "run": "gemini_gap_r1",
+ "answers": {
+  "83135907:0:activation_zone": {
+   "kind": "fill",
+   "value": [
+    "monster_zone"
+   ]
+  },
+  "83135907:1:action.source_zone": {
+   "kind": "fill",
+   "value": [
+    "monster_zone"
+   ]
+  },
+  "83135907:2:activation_zone": {
+   "kind": "fill",
+   "value": [
+    "monster_zone"
+   ]
+  },
+  "83135907:3:activation_zone": {
+   "kind": "fill",
+   "value": [
+    "graveyard"
+   ]
+  },
+  "69243953:0:action.source_zone": {
+   "kind": "fill",
+   "value": [
+    "monster_zone"
+   ]
+  },
+  "69243953:0:action.quantity": {
+   "kind": "fill",
+   "value": [
+    "1..1"
+   ]
+  },
+  "69243953:0:action.target_filter": {
+   "kind": "fill",
+   "value": {
+    "card_types": [
+     "TYPE_MONSTER"
+    ]
+   }
+  },
+  "69243953:1:activation_zone": {
+   "kind": "fill",
+   "value": [
+    "spell_trap_zone"
+   ]
+  },
+  "69243953:1:action.quantity": {
+   "kind": "fill",
+   "value": [
+    "1..1"
+   ]
+  },
+  "69243953:1:action.target_filter": {
+   "kind": "fill",
+   "value": {
+    "card_types": [
+     "TYPE_MONSTER"
+    ]
+   }
+  },
+  "69243953:2:activation_zone": {
+   "kind": "fill",
+   "value": [
+    "graveyard"
+   ]
+  },
+  "69243953:2:action.source_zone": {
+   "kind": "fill",
+   "value": [
+    "graveyard"
+   ]
+  },
+  "71525232:0:activation_zone": {
+   "kind": "fill",
+   "value": [
+    "monster_zone"
+   ]
+  },
+  "71525232:1:activation_zone": {
+   "kind": "fill",
+   "value": [
+    "monster_zone"
+   ]
+  },
+  "71525232:2:action.dest_zone": {
+   "kind": "silent",
+   "value": null
+  },
+  "35058588:0:action.dest_zone": {
+   "kind": "silent",
+   "value": null
+  },
+  "35058588:0:action.target_filter": {
+   "kind": "fill",
+   "value": {
+    "card_types": [
+     "TYPE_MONSTER"
+    ],
+    "archetypes": [
+     "SET_CUBIC"
+    ],
+    "controller": [
+     "you"
+    ]
+   }
+  },
+  "72705654:0:activation_zone": {
+   "kind": "fill",
+   "value": [
+    "hand"
+   ]
+  },
+  "72705654:0:action.source_zone": {
+   "kind": "fill",
+   "value": [
+    "hand"
+   ]
+  },
+  "72705654:1:action.target_filter": {
+   "kind": "fill",
+   "value": {
+    "card_types": [
+     "TYPE_MONSTER"
+    ],
+    "archetypes": [
+     "SET_TACHYON"
+    ],
+    "exclude": [
+     "names:Tachyon Cloudragon"
+    ]
+   }
+  },
+  "72705654:2:action.source_zone": {
+   "kind": "fill",
+   "value": [
+    "graveyard",
+    "hand"
+   ]
+  },
+  "72705654:2:action.quantity": {
+   "kind": "fill",
+   "value": [
+    "1..1"
+   ]
+  },
+  "72705654:2:action.target_filter": {
+   "kind": "fill",
+   "value": {
+    "this_card": [
+     "is"
+    ]
+   }
+  },
+  "5041348:0:action.source_zone": {
+   "kind": "silent",
+   "value": null
+  },
+  "5041348:0:action.quantity": {
+   "kind": "fill",
+   "value": [
+    "1..1"
+   ]
+  },
+  "5041348:0:action.target_filter": {
+   "kind": "fill",
+   "value": {
+    "card_types": [
+     "TYPE_MONSTER"
+    ],
+    "controller": [
+     "opponent"
+    ]
+   }
+  },
+  "5041348:1:activation_zone": {
+   "kind": "fill",
+   "value": [
+    "monster_zone"
+   ]
+  },
+  "5041348:1:action.source_zone": {
+   "kind": "fill",
+   "value": [
+    "monster_zone"
+   ]
+  },
+  "5041348:1:action.dest_zone": {
+   "kind": "silent",
+   "value": null
+  },
+  "5041348:1:action.quantity": {
+   "kind": "fill",
+   "value": [
+    "1..1"
+   ]
+  },
+  "5041348:1:action.target_filter": {
+   "kind": "fill",
+   "value": {
+    "this_card": [
+     "is"
+    ]
+   }
+  },
+  "17760003:0:activation_zone": {
+   "kind": "fill",
+   "value": [
+    "monster_zone"
+   ]
+  },
+  "17760003:1:activation_zone": {
+   "kind": "fill",
+   "value": [
+    "monster_zone"
+   ]
+  },
+  "86239173:0:activation_zone": {
+   "kind": "fill",
+   "value": [
+    "monster_zone"
+   ]
+  },
+  "86239173:1:activation_zone": {
+   "kind": "fill",
+   "value": [
+    "monster_zone"
+   ]
+  },
+  "72053645:0:activation_zone": {
+   "kind": "fill",
+   "value": [
+    "monster_zone"
+   ]
+  },
+  "8198620:1:activation_zone": {
+   "kind": "fill",
+   "value": [
+    "monster_zone"
+   ]
+  },
+  "37953640:0:activation_zone": {
+   "kind": "silent",
+   "value": null
+  },
+  "53154400:0:activation_zone": {
+   "kind": "fill",
+   "value": [
+    "monster_zone"
+   ]
+  },
+  "53154400:1:activation_zone": {
+   "kind": "fill",
+   "value": [
+    "graveyard"
+   ]
+  },
+  "65830223:1:action.dest_zone": {
+   "kind": "silent",
+   "value": null
+  },
+  "97584500:0:activation_zone": {
+   "kind": "fill",
+   "value": [
+    "hand"
+   ]
+  },
+  "80534031:0:action.quantity": {
+   "kind": "fill",
+   "value": [
+    "3..3"
+   ]
+  },
+  "80534031:0:action.target_filter": {
+   "kind": "fill",
+   "value": {
+    "alternatives": [
+     "[\"card_types:TYPE_MONSTER\", \"controller:you\", \"races:RACE_AQUA\", \"races:RACE_FISH\", \"races:RACE_SEASERPENT\"]",
+     "[\"controller:opponent\"]"
+    ]
+   }
+  },
+  "66815913:0:activation_zone": {
+   "kind": "silent",
+   "value": null
+  },
+  "66815913:1:action.quantity": {
+   "kind": "fill",
+   "value": [
+    "1..1"
+   ]
+  },
+  "66815913:1:action.target_filter": {
+   "kind": "silent",
+   "value": null
+  },
+  "66815913:2:action.quantity": {
+   "kind": "fill",
+   "value": [
+    "1..1"
+   ]
+  },
+  "66815913:2:action.target_filter": {
+   "kind": "silent",
+   "value": null
+  },
+  "78266168:1:activation_zone": {
+   "kind": "fill",
+   "value": [
+    "monster_zone"
+   ]
+  },
+  "78266168:1:action.source_zone": {
+   "kind": "fill",
+   "value": [
+    "monster_zone"
+   ]
+  },
+  "78266168:1:action.quantity": {
+   "kind": "fill",
+   "value": [
+    "1..1"
+   ]
+  },
+  "78266168:1:action.target_filter": {
+   "kind": "fill",
+   "value": {
+    "card_types": [
+     "TYPE_MONSTER"
+    ],
+    "controller": [
+     "opponent"
+    ]
+   }
+  },
+  "45974017:2:action.dest_zone": {
+   "kind": "silent",
+   "value": null
+  },
+  "28868394:1:action.source_zone": {
+   "kind": "fill",
+   "value": [
+    "hand"
+   ]
+  },
+  "26202165:0:activation_zone": {
+   "kind": "fill",
+   "value": [
+    "graveyard"
+   ]
+  },
+  "46083111:0:activation_zone": {
+   "kind": "fill",
+   "value": [
+    "monster_zone"
+   ]
+  },
+  "46083111:1:activation_zone": {
+   "kind": "fill",
+   "value": [
+    "monster_zone"
+   ]
+  },
+  "65079854:0:action.source_zone": {
+   "kind": "fill",
+   "value": [
+    "monster_zone"
+   ]
+  },
+  "65079854:0:action.quantity": {
+   "kind": "fill",
+   "value": [
+    "1..1"
+   ]
+  },
+  "65079854:0:action.target_filter": {
+   "kind": "fill",
+   "value": {
+    "alternatives": [
+     "[\"card_types:TYPE_MONSTER\", \"races:RACE_PLANT\"]",
+     "[\"names:Black Rose Dragon\"]"
+    ]
+   }
+  },
+  "65079854:1:activation_zone": {
+   "kind": "fill",
+   "value": [
+    "spell_trap_zone"
+   ]
+  },
+  "65079854:1:action.quantity": {
+   "kind": "fill",
+   "value": [
+    "1..1"
+   ]
+  },
+  "65079854:1:action.target_filter": {
+   "kind": "silent",
+   "value": null
+  },
+  "65079854:2:activation_zone": {
+   "kind": "fill",
+   "value": [
+    "spell_trap_zone"
+   ]
+  },
+  "6480253:0:activation_zone": {
+   "kind": "fill",
+   "value": [
+    "graveyard"
+   ]
+  },
+  "6480253:0:action.quantity": {
+   "kind": "fill",
+   "value": [
+    "2..2"
+   ]
+  },
+  "1269512:0:action.quantity": {
+   "kind": "fill",
+   "value": [
+    "all"
+   ]
+  },
+  "1269512:1:action.dest_zone": {
+   "kind": "silent",
+   "value": null
+  },
+  "1269512:1:action.quantity": {
+   "kind": "fill",
+   "value": [
+    "all"
+   ]
+  },
+  "1269512:2:activation_zone": {
+   "kind": "fill",
+   "value": [
+    "monster_zone"
+   ]
+  },
+  "1269512:2:action.source_zone": {
+   "kind": "fill",
+   "value": [
+    "monster_zone"
+   ]
+  },
+  "1269512:2:action.dest_zone": {
+   "kind": "silent",
+   "value": null
+  },
+  "1269512:2:action.quantity": {
+   "kind": "fill",
+   "value": [
+    "1..1"
+   ]
+  },
+  "1269512:2:action.target_filter": {
+   "kind": "fill",
+   "value": {
+    "this_card": [
+     "is"
+    ]
+   }
+  },
+  "85032782:1:activation_zone": {
+   "kind": "fill",
+   "value": [
+    "graveyard"
+   ]
+  },
+  "29177818:0:action.source_zone": {
+   "kind": "fill",
+   "value": [
+    "hand"
+   ]
+  },
+  "29177818:1:action.source_zone": {
+   "kind": "fill",
+   "value": [
+    "graveyard"
+   ]
+  },
+  "79933029:0:activation_zone": {
+   "kind": "fill",
+   "value": [
+    "monster_zone"
+   ]
+  },
+  "79933029:1:activation_zone": {
+   "kind": "fill",
+   "value": [
+    "monster_zone"
+   ]
+  },
+  "81263643:0:activation_zone": {
+   "kind": "fill",
+   "value": [
+    "monster_zone"
+   ]
+  },
+  "81263643:0:action.target_filter": {
+   "kind": "fill",
+   "value": {
+    "controller": [
+     "you"
+    ],
+    "alternatives": [
+     "[\"card_types:TYPE_MONSTER\"]",
+     "[\"card_types:TYPE_SPELL\"]",
+     "[\"card_types:TYPE_TRAP\"]"
+    ]
+   }
+  },
+  "81263643:1:activation_zone": {
+   "kind": "fill",
+   "value": [
+    "monster_zone"
+   ]
+  },
+  "81263643:1:action.target_filter": {
+   "kind": "fill",
+   "value": {
+    "controller": [
+     "you"
+    ],
+    "alternatives": [
+     "[\"card_types:TYPE_MONSTER\"]",
+     "[\"card_types:TYPE_SPELL\"]",
+     "[\"card_types:TYPE_TRAP\"]"
+    ]
+   }
+  },
+  "35886170:0:activation_zone": {
+   "kind": "fill",
+   "value": [
+    "monster_zone"
+   ]
+  },
+  "35886170:1:activation_zone": {
+   "kind": "fill",
+   "value": [
+    "graveyard"
+   ]
+  },
+  "35886170:2:activation_zone": {
+   "kind": "fill",
+   "value": [
+    "banished"
+   ]
+  },
+  "99173029:2:activation_zone": {
+   "kind": "silent",
+   "value": null
+  },
+  "54525057:1:activation_zone": {
+   "kind": "fill",
+   "value": [
+    "monster_zone"
+   ]
+  },
+  "54525057:2:activation_zone": {
+   "kind": "fill",
+   "value": [
+    "monster_zone"
+   ]
+  },
+  "67111213:0:activation_zone": {
+   "kind": "fill",
+   "value": [
+    "monster_zone"
+   ]
+  },
+  "67111213:1:activation_zone": {
+   "kind": "fill",
+   "value": [
+    "monster_zone"
+   ]
+  },
+  "67111213:2:activation_zone": {
+   "kind": "fill",
+   "value": [
+    "monster_zone"
+   ]
+  },
+  "6390406:0:action.target_filter": {
+   "kind": "fill",
+   "value": {
+    "names": [
+     "Buster Blader"
+    ]
+   }
+  },
+  "464362:0:activation_zone": {
+   "kind": "fill",
+   "value": [
+    "monster_zone"
+   ]
+  },
+  "464362:1:action.quantity": {
+   "kind": "fill",
+   "value": [
+    "all"
+   ]
+  },
+  "18378992:0:action.quantity": {
+   "kind": "fill",
+   "value": [
+    "2..2"
+   ]
+  },
+  "7953868:0:activation_zone": {
+   "kind": "fill",
+   "value": [
+    "monster_zone"
+   ]
+  },
+  "7953868:0:action.source_zone": {
+   "kind": "fill",
+   "value": [
+    "monster_zone"
+   ]
+  },
+  "7953868:0:action.dest_zone": {
+   "kind": "silent",
+   "value": null
+  },
+  "7953868:1:activation_zone": {
+   "kind": "fill",
+   "value": [
+    "monster_zone"
+   ]
+  },
+  "7953868:1:action.source_zone": {
+   "kind": "fill",
+   "value": [
+    "monster_zone"
+   ]
+  },
+  "7953868:1:action.dest_zone": {
+   "kind": "silent",
+   "value": null
+  },
+  "61728808:0:activation_zone": {
+   "kind": "fill",
+   "value": [
+    "graveyard"
+   ]
+  },
+  "78114463:0:activation_zone": {
+   "kind": "fill",
+   "value": [
+    "spell_trap_zone"
+   ]
+  },
+  "54862960:0:activation_zone": {
+   "kind": "fill",
+   "value": [
+    "monster_zone"
+   ]
+  },
+  "54862960:0:action.quantity": {
+   "kind": "fill",
+   "value": [
+    "1..1"
+   ]
+  },
+  "54862960:0:action.target_filter": {
+   "kind": "fill",
+   "value": {
+    "this_card": [
+     "is"
+    ]
+   }
+  },
+  "54862960:1:activation_zone": {
+   "kind": "fill",
+   "value": [
+    "monster_zone"
+   ]
+  },
+  "54862960:2:activation_zone": {
+   "kind": "fill",
+   "value": [
+    "monster_zone"
+   ]
+  },
+  "54862960:2:action.quantity": {
+   "kind": "fill",
+   "value": [
+    "1..1"
+   ]
+  },
+  "54862960:2:action.target_filter": {
+   "kind": "fill",
+   "value": {
+    "this_card": [
+     "is"
+    ]
+   }
+  },
+  "54862960:3:action.dest_zone": {
+   "kind": "fill",
+   "value": [
+    "monster_zone"
+   ]
+  },
+  "43236494:1:action.quantity": {
+   "kind": "silent",
+   "value": null
+  },
+  "43236494:1:action.target_filter": {
+   "kind": "silent",
+   "value": null
+  },
+  "43236494:2:action.quantity": {
+   "kind": "fill",
+   "value": [
+    "1..1"
+   ]
+  },
+  "43236494:2:action.target_filter": {
+   "kind": "silent",
+   "value": null
+  },
+  "23562407:0:action.source_zone": {
+   "kind": "fill",
+   "value": [
+    "hand",
+    "spell_trap_zone"
+   ]
+  },
+  "23562407:0:action.quantity": {
+   "kind": "fill",
+   "value": [
+    "1..1"
+   ]
+  },
+  "23562407:0:action.target_filter": {
+   "kind": "fill",
+   "value": {
+    "card_types": [
+     "TYPE_MONSTER"
+    ],
+    "races": [
+     "RACE_WARRIOR"
+    ]
+   }
+  },
+  "23562407:1:activation_zone": {
+   "kind": "fill",
+   "value": [
+    "spell_trap_zone"
+   ]
+  },
+  "23562407:1:action.quantity": {
+   "kind": "fill",
+   "value": [
+    "1..1"
+   ]
+  },
+  "23562407:1:action.target_filter": {
+   "kind": "silent",
+   "value": null
+  },
+  "23562407:2:action.dest_zone": {
+   "kind": "silent",
+   "value": null
+  },
+  "23562407:3:activation_zone": {
+   "kind": "fill",
+   "value": [
+    "graveyard"
+   ]
+  },
+  "14965712:0:action.source_zone": {
+   "kind": "fill",
+   "value": [
+    "hand"
+   ]
+  },
+  "14965712:1:action.source_zone": {
+   "kind": "fill",
+   "value": [
+    "hand"
+   ]
+  },
+  "61901281:0:activation_zone": {
+   "kind": "silent",
+   "value": null
+  },
+  "61901281:2:activation_zone": {
+   "kind": "fill",
+   "value": [
+    "graveyard"
+   ]
+  },
+  "5125629:0:activation_zone": {
+   "kind": "fill",
+   "value": [
+    "hand"
+   ]
+  },
+  "44482554:0:activation_zone": {
+   "kind": "fill",
+   "value": [
+    "graveyard"
+   ]
+  },
+  "78748366:2:action.source_zone": {
+   "kind": "fill",
+   "value": [
+    "monster_zone"
+   ]
+  },
+  "78748366:2:action.quantity": {
+   "kind": "fill",
+   "value": [
+    "2..2"
+   ]
+  },
+  "78748366:2:action.target_filter": {
+   "kind": "fill",
+   "value": {
+    "card_types": [
+     "TYPE_MONSTER"
+    ]
+   }
+  },
+  "876330:1:activation_zone": {
+   "kind": "fill",
+   "value": [
+    "monster_zone"
+   ]
+  },
+  "876330:2:activation_zone": {
+   "kind": "fill",
+   "value": [
+    "monster_zone"
+   ]
+  },
+  "30757396:0:action.dest_zone": {
+   "kind": "silent",
+   "value": null
+  },
+  "30757396:1:action.dest_zone": {
+   "kind": "silent",
+   "value": null
+  },
+  "38745241:0:activation_zone": {
+   "kind": "fill",
+   "value": [
+    "monster_zone"
+   ]
+  },
+  "86100785:0:activation_zone": {
+   "kind": "fill",
+   "value": [
+    "monster_zone"
+   ]
+  },
+  "86100785:0:action.source_zone": {
+   "kind": "fill",
+   "value": [
+    "monster_zone"
+   ]
+  },
+  "86100785:0:action.quantity": {
+   "kind": "fill",
+   "value": [
+    "1..1"
+   ]
+  },
+  "86100785:0:action.target_filter": {
+   "kind": "fill",
+   "value": {
+    "card_types": [
+     "TYPE_MONSTER"
+    ]
+   }
+  },
+  "86100785:1:activation_zone": {
+   "kind": "fill",
+   "value": [
+    "monster_zone"
+   ]
+  },
+  "86100785:2:activation_zone": {
+   "kind": "fill",
+   "value": [
+    "monster_zone"
+   ]
+  },
+  "20351153:0:activation_zone": {
+   "kind": "fill",
+   "value": [
+    "monster_zone"
+   ]
+  },
+  "2137678:0:action.quantity": {
+   "kind": "fill",
+   "value": [
+    "1..1"
+   ]
+  },
+  "2137678:0:action.target_filter": {
+   "kind": "fill",
+   "value": {
+    "this_card": [
+     "is"
+    ]
+   }
+  },
+  "2137678:1:activation_zone": {
+   "kind": "fill",
+   "value": [
+    "monster_zone"
+   ]
+  },
+  "2137678:1:action.dest_zone": {
+   "kind": "silent",
+   "value": null
+  },
+  "42647539:0:activation_zone": {
+   "kind": "fill",
+   "value": [
+    "monster_zone"
+   ]
+  },
+  "42647539:0:action.dest_zone": {
+   "kind": "silent",
+   "value": null
+  },
+  "42647539:1:activation_zone": {
+   "kind": "fill",
+   "value": [
+    "monster_zone"
+   ]
+  },
+  "42647539:1:action.dest_zone": {
+   "kind": "silent",
+   "value": null
+  },
+  "42647539:2:activation_zone": {
+   "kind": "fill",
+   "value": [
+    "monster_zone"
+   ]
+  },
+  "42647539:2:action.dest_zone": {
+   "kind": "silent",
+   "value": null
+  },
+  "65952776:0:action.source_zone": {
+   "kind": "fill",
+   "value": [
+    "hand",
+    "spell_trap_zone"
+   ]
+  },
+  "65952776:0:action.quantity": {
+   "kind": "fill",
+   "value": [
+    "1..1"
+   ]
+  },
+  "65952776:0:action.target_filter": {
+   "kind": "fill",
+   "value": {
+    "card_types": [
+     "TYPE_MONSTER"
+    ],
+    "controller": [
+     "you"
+    ]
+   }
+  },
+  "65952776:1:activation_zone": {
+   "kind": "fill",
+   "value": [
+    "spell_trap_zone"
+   ]
+  },
+  "65952776:1:action.quantity": {
+   "kind": "fill",
+   "value": [
+    "1..1"
+   ]
+  },
+  "65952776:1:action.target_filter": {
+   "kind": "silent",
+   "value": null
+  },
+  "65952776:2:activation_zone": {
+   "kind": "fill",
+   "value": [
+    "graveyard"
+   ]
+  },
+  "88610708:0:action.source_zone": {
+   "kind": "fill",
+   "value": [
+    "monster_zone"
+   ]
+  },
+  "88610708:0:action.quantity": {
+   "kind": "fill",
+   "value": [
+    "1..1"
+   ]
+  },
+  "88610708:0:action.target_filter": {
+   "kind": "fill",
+   "value": {
+    "card_types": [
+     "TYPE_MONSTER"
+    ]
+   }
+  },
+  "88610708:1:activation_zone": {
+   "kind": "fill",
+   "value": [
+    "spell_trap_zone"
+   ]
+  },
+  "88610708:1:action.quantity": {
+   "kind": "silent",
+   "value": null
+  },
+  "88610708:1:action.target_filter": {
+   "kind": "silent",
+   "value": null
+  },
+  "88610708:2:activation_zone": {
+   "kind": "fill",
+   "value": [
+    "spell_trap_zone"
+   ]
+  },
+  "88610708:2:action.quantity": {
+   "kind": "silent",
+   "value": null
+  },
+  "88610708:2:action.target_filter": {
+   "kind": "silent",
+   "value": null
+  },
+  "10000000:0:activation_zone": {
+   "kind": "silent",
+   "value": null
+  },
+  "10000000:1:activation_zone": {
+   "kind": "silent",
+   "value": null
+  },
+  "10000000:3:action.source_zone": {
+   "kind": "fill",
+   "value": [
+    "monster_zone"
+   ]
+  },
+  "55276522:1:action.quantity": {
+   "kind": "fill",
+   "value": [
+    "3..3"
+   ]
+  },
+  "55276522:1:action.target_filter": {
+   "kind": "fill",
+   "value": {
+    "card_types": [
+     "TYPE_MONSTER"
+    ],
+    "archetypes": [
+     "SET_RYU_GE"
+    ]
+   }
+  },
+  "60394026:0:action.source_zone": {
+   "kind": "fill",
+   "value": [
+    "banished",
+    "graveyard"
+   ]
+  },
+  "60394026:0:action.target_filter": {
+   "kind": "fill",
+   "value": {
+    "controller": [
+     "you"
+    ],
+    "alternatives": [
+     "[\"archetypes:SET_RYZEAL\", \"card_types:TYPE_MONSTER\"]",
+     "[\"card_types:TYPE_XYZ\"]"
+    ]
+   }
+  },
+  "87102774:0:action.dest_zone": {
+   "kind": "silent",
+   "value": null
+  },
+  "59829423:1:activation_zone": {
+   "kind": "fill",
+   "value": [
+    "monster_zone"
+   ]
+  },
+  "59829423:1:action.quantity": {
+   "kind": "fill",
+   "value": [
+    "3..3"
+   ]
+  },
+  "5829717:1:action.dest_zone": {
+   "kind": "silent",
+   "value": null
+  },
+  "5829717:2:activation_zone": {
+   "kind": "fill",
+   "value": [
+    "banished",
+    "graveyard"
+   ]
+  },
+  "5829717:2:action.source_zone": {
+   "kind": "fill",
+   "value": [
+    "deck",
+    "extra_deck",
+    "graveyard",
+    "hand"
+   ]
+  },
+  "5829717:2:action.quantity": {
+   "kind": "fill",
+   "value": [
+    "2..2"
+   ]
+  },
+  "5829717:2:action.target_filter": {
+   "kind": "fill",
+   "value": {
+    "alternatives": [
+     "[\"names:Dark Magician\"]",
+     "[\"names:Gaia the Dragon Champion\"]"
+    ]
+   }
+  },
+  "96029570:1:action.dest_zone": {
+   "kind": "silent",
+   "value": null
+  },
+  "96029570:3:action.source_zone": {
+   "kind": "fill",
+   "value": [
+    "monster_zone"
+   ]
+  },
+  "96029570:3:action.dest_zone": {
+   "kind": "silent",
+   "value": null
+  },
+  "96029570:3:action.quantity": {
+   "kind": "fill",
+   "value": [
+    "1..1"
+   ]
+  },
+  "96029570:3:action.target_filter": {
+   "kind": "fill",
+   "value": {
+    "card_types": [
+     "TYPE_MONSTER"
+    ],
+    "position": [
+     "face_up"
+    ]
+   }
+  },
+  "96029570:5:action.source_zone": {
+   "kind": "fill",
+   "value": [
+    "graveyard"
+   ]
+  },
+  "96029570:5:action.quantity": {
+   "kind": "fill",
+   "value": [
+    "1..1"
+   ]
+  },
+  "96029570:5:action.target_filter": {
+   "kind": "fill",
+   "value": {
+    "alternatives": [
+     "[\"card_types:TYPE_SPELL\"]",
+     "[\"card_types:TYPE_TRAP\"]"
+    ]
+   }
+  },
+  "83102080:0:action.target_filter": {
+   "kind": "fill",
+   "value": {
+    "controller": [
+     "both"
+    ]
+   }
+  },
+  "56638325:4:activation_zone": {
+   "kind": "fill",
+   "value": [
+    "graveyard"
+   ]
+  },
+  "58996839:0:activation_zone": {
+   "kind": "fill",
+   "value": [
+    "monster_zone"
+   ]
+  },
+  "58996839:1:activation_zone": {
+   "kind": "fill",
+   "value": [
+    "monster_zone"
+   ]
+  },
+  "58996839:2:activation_zone": {
+   "kind": "fill",
+   "value": [
+    "monster_zone"
+   ]
+  },
+  "58996839:3:activation_zone": {
+   "kind": "fill",
+   "value": [
+    "banished",
+    "graveyard"
+   ]
+  },
+  "58996839:3:action.dest_zone": {
+   "kind": "silent",
+   "value": null
+  },
+  "26050548:0:activation_zone": {
+   "kind": "fill",
+   "value": [
+    "monster_zone"
+   ]
+  },
+  "26050548:1:action.quantity": {
+   "kind": "fill",
+   "value": [
+    "all"
+   ]
+  },
+  "26050548:2:activation_zone": {
+   "kind": "fill",
+   "value": [
+    "monster_zone"
+   ]
+  },
+  "26050548:2:action.quantity": {
+   "kind": "silent",
+   "value": null
+  },
+  "26050548:2:action.target_filter": {
+   "kind": "silent",
+   "value": null
+  },
+  "36750412:0:activation_zone": {
+   "kind": "fill",
+   "value": [
+    "monster_zone"
+   ]
+  },
+  "34318086:1:activation_zone": {
+   "kind": "fill",
+   "value": [
+    "monster_zone"
+   ]
+  },
+  "40348946:0:activation_zone": {
+   "kind": "fill",
+   "value": [
+    "graveyard"
+   ]
+  },
+  "3355732:2:action.quantity": {
+   "kind": "fill",
+   "value": [
+    "1..1"
+   ]
+  },
+  "22082432:1:activation_zone": {
+   "kind": "fill",
+   "value": [
+    "graveyard"
+   ]
+  },
+  "22082432:1:action.target_filter": {
+   "kind": "fill",
+   "value": {
+    "card_types": [
+     "TYPE_MONSTER"
+    ],
+    "controller": [
+     "both"
+    ],
+    "exclude": [
+     "names:The Winged Dragon of Ra"
+    ]
+   }
+  },
+  "63060238:0:activation_zone": {
+   "kind": "fill",
+   "value": [
+    "monster_zone"
+   ]
+  },
+  "63060238:1:activation_zone": {
+   "kind": "fill",
+   "value": [
+    "monster_zone"
+   ]
+  },
+  "64187086:0:action.target_filter": {
+   "kind": "fill",
+   "value": {
+    "alternatives": [
+     "[\"archetypes:SET_EARTHBOUND_IMMORTAL\", \"card_types:TYPE_MONSTER\"]",
+     "[\"card_types:TYPE_FIELD\"]"
+    ]
+   }
+  },
+  "95784714:1:action.target_filter": {
+   "kind": "fill",
+   "value": {
+    "card_types": [
+     "TYPE_MONSTER"
+    ],
+    "controller": [
+     "opponent"
+    ]
+   }
+  },
+  "67547370:0:activation_zone": {
+   "kind": "silent",
+   "value": null
+  },
+  "67547370:2:action.dest_zone": {
+   "kind": "silent",
+   "value": null
+  },
+  "67547370:4:activation_zone": {
+   "kind": "fill",
+   "value": [
+    "monster_zone"
+   ]
+  },
+  "65676461:0:activation_zone": {
+   "kind": "fill",
+   "value": [
+    "monster_zone"
+   ]
+  },
+  "42542842:0:action.source_zone": {
+   "kind": "fill",
+   "value": [
+    "graveyard"
+   ]
+  },
+  "98437424:0:action.source_zone": {
+   "kind": "fill",
+   "value": [
+    "hand"
+   ]
+  },
+  "98437424:1:action.source_zone": {
+   "kind": "fill",
+   "value": [
+    "hand"
+   ]
+  },
+  "32245230:1:action.source_zone": {
+   "kind": "fill",
+   "value": [
+    "spell_trap_zone"
+   ]
+  },
+  "32245230:1:action.dest_zone": {
+   "kind": "silent",
+   "value": null
+  },
+  "32245230:1:action.quantity": {
+   "kind": "fill",
+   "value": [
+    "1..1"
+   ]
+  },
+  "32245230:1:action.target_filter": {
+   "kind": "fill",
+   "value": {
+    "this_card": [
+     "is"
+    ]
+   }
+  },
+  "12652643:0:activation_zone": {
+   "kind": "silent",
+   "value": null
+  },
+  "12652643:1:activation_zone": {
+   "kind": "fill",
+   "value": [
+    "monster_zone"
+   ]
+  },
+  "12652643:3:activation_zone": {
+   "kind": "fill",
+   "value": [
+    "banished",
+    "graveyard"
+   ]
+  },
+  "78651105:1:activation_zone": {
+   "kind": "silent",
+   "value": null
+  },
+  "78651105:2:activation_zone": {
+   "kind": "fill",
+   "value": [
+    "monster_zone"
+   ]
+  },
+  "58820923:0:activation_zone": {
+   "kind": "fill",
+   "value": [
+    "monster_zone"
+   ]
+  },
+  "58820923:1:activation_zone": {
+   "kind": "fill",
+   "value": [
+    "monster_zone"
+   ]
+  },
+  "58820923:1:action.quantity": {
+   "kind": "fill",
+   "value": [
+    "3..3"
+   ]
+  },
+  "24919805:0:action.dest_zone": {
+   "kind": "silent",
+   "value": null
+  },
+  "9553721:1:action.quantity": {
+   "kind": "fill",
+   "value": [
+    "all"
+   ]
+  },
+  "9553721:2:action.quantity": {
+   "kind": "fill",
+   "value": [
+    "all"
+   ]
+  },
+  "9553721:3:action.target_filter": {
+   "kind": "fill",
+   "value": {
+    "alternatives": [
+     "[\"card_types:TYPE_RITUAL\", \"card_types:TYPE_SPELL\"]",
+     "[\"card_types:TYPE_SPIRIT\"]"
+    ]
+   }
+  },
+  "30488793:0:action.dest_zone": {
+   "kind": "silent",
+   "value": null
+  },
+  "27354732:2:action.source_zone": {
+   "kind": "fill",
+   "value": [
+    "monster_zone"
+   ]
+  },
+  "27354732:2:action.dest_zone": {
+   "kind": "silent",
+   "value": null
+  },
+  "27354732:2:action.quantity": {
+   "kind": "fill",
+   "value": [
+    "2..2"
+   ]
+  },
+  "27354732:2:action.target_filter": {
+   "kind": "fill",
+   "value": {
+    "this_card": [
+     "is"
+    ]
+   }
+  },
+  "15771991:0:action.source_zone": {
+   "kind": "fill",
+   "value": [
+    "hand"
+   ]
+  },
+  "15771991:1:activation_zone": {
+   "kind": "fill",
+   "value": [
+    "monster_zone"
+   ]
+  },
+  "15771991:1:action.source_zone": {
+   "kind": "fill",
+   "value": [
+    "monster_zone"
+   ]
+  },
+  "15771991:1:action.dest_zone": {
+   "kind": "silent",
+   "value": null
+  },
+  "15771991:1:action.quantity": {
+   "kind": "fill",
+   "value": [
+    "1..1"
+   ]
+  },
+  "15771991:1:action.target_filter": {
+   "kind": "fill",
+   "value": {
+    "this_card": [
+     "is"
+    ]
+   }
+  },
+  "15771991:2:activation_zone": {
+   "kind": "fill",
+   "value": [
+    "graveyard"
+   ]
+  },
+  "73578229:3:activation_zone": {
+   "kind": "fill",
+   "value": [
+    "spell_trap_zone"
+   ]
+  },
+  "73578229:4:activation_zone": {
+   "kind": "fill",
+   "value": [
+    "spell_trap_zone"
+   ]
+  },
+  "73578229:4:action.quantity": {
+   "kind": "fill",
+   "value": [
+    "all"
+   ]
+  },
+  "77894049:0:action.quantity": {
+   "kind": "fill",
+   "value": [
+    "all"
+   ]
+  },
+  "77894049:1:action.quantity": {
+   "kind": "fill",
+   "value": [
+    "all"
+   ]
+  },
+  "12472242:0:activation_zone": {
+   "kind": "fill",
+   "value": [
+    "monster_zone"
+   ]
+  },
+  "26984177:1:action.quantity": {
+   "kind": "fill",
+   "value": [
+    "1..1"
+   ]
+  },
+  "26984177:1:action.target_filter": {
+   "kind": "fill",
+   "value": {
+    "this_card": [
+     "is"
+    ]
+   }
+  },
+  "26984177:3:action.quantity": {
+   "kind": "fill",
+   "value": [
+    "1..1"
+   ]
+  },
+  "26984177:3:action.target_filter": {
+   "kind": "silent",
+   "value": null
+  },
+  "55106249:1:activation_zone": {
+   "kind": "fill",
+   "value": [
+    "monster_zone"
+   ]
+  },
+  "55106249:1:action.dest_zone": {
+   "kind": "silent",
+   "value": null
+  },
+  "55106249:2:activation_zone": {
+   "kind": "fill",
+   "value": [
+    "monster_zone"
+   ]
+  },
+  "55106249:2:action.dest_zone": {
+   "kind": "silent",
+   "value": null
+  },
+  "55106249:3:action.quantity": {
+   "kind": "fill",
+   "value": [
+    "1..1"
+   ]
+  },
+  "55106249:3:action.target_filter": {
+   "kind": "fill",
+   "value": {
+    "this_card": [
+     "is"
+    ]
+   }
+  },
+  "55106249:4:activation_zone": {
+   "kind": "fill",
+   "value": [
+    "extra_deck",
+    "graveyard"
+   ]
+  },
+  "32086564:2:action.source_zone": {
+   "kind": "fill",
+   "value": [
+    "monster_zone"
+   ]
+  },
+  "32086564:2:action.quantity": {
+   "kind": "fill",
+   "value": [
+    "1..1"
+   ]
+  },
+  "32086564:2:action.target_filter": {
+   "kind": "fill",
+   "value": {
+    "card_types": [
+     "TYPE_MONSTER"
+    ],
+    "controller": [
+     "opponent"
+    ]
+   }
+  },
+  "45222299:0:activation_zone": {
+   "kind": "fill",
+   "value": [
+    "monster_zone"
+   ]
+  },
+  "64178868:0:action.target_filter": {
+   "kind": "fill",
+   "value": {
+    "controller": [
+     "you"
+    ],
+    "exclude": [
+     "names:Battle Survivor"
+    ]
+   }
+  },
+  "7934362:1:activation_zone": {
+   "kind": "fill",
+   "value": [
+    "monster_zone"
+   ]
+  },
+  "7934362:2:activation_zone": {
+   "kind": "fill",
+   "value": [
+    "monster_zone"
+   ]
+  },
+  "7934362:3:activation_zone": {
+   "kind": "fill",
+   "value": [
+    "extra_deck",
+    "graveyard"
+   ]
+  },
+  "7934362:3:action.dest_zone": {
+   "kind": "silent",
+   "value": null
+  },
+  "95084054:1:action.dest_zone": {
+   "kind": "silent",
+   "value": null
+  },
+  "95084054:2:action.dest_zone": {
+   "kind": "silent",
+   "value": null
+  },
+  "90790253:0:action.source_zone": {
+   "kind": "fill",
+   "value": [
+    "monster_zone"
+   ]
+  },
+  "90790253:0:action.dest_zone": {
+   "kind": "silent",
+   "value": null
+  },
+  "94253655:0:action.quantity": {
+   "kind": "fill",
+   "value": [
+    "all"
+   ]
+  },
+  "82270047:0:action.source_zone": {
+   "kind": "fill",
+   "value": [
+    "monster_zone"
+   ]
+  },
+  "82270047:0:action.quantity": {
+   "kind": "fill",
+   "value": [
+    "1..1"
+   ]
+  },
+  "82270047:0:action.target_filter": {
+   "kind": "fill",
+   "value": {
+    "card_types": [
+     "TYPE_MONSTER"
+    ],
+    "races": [
+     "RACE_PSYCHIC"
+    ],
+    "archetypes": [
+     "SET_KOZMO"
+    ]
+   }
+  },
+  "82270047:1:activation_zone": {
+   "kind": "fill",
+   "value": [
+    "spell_trap_zone"
+   ]
+  },
+  "82270047:1:action.quantity": {
+   "kind": "silent",
+   "value": null
+  },
+  "82270047:1:action.target_filter": {
+   "kind": "silent",
+   "value": null
+  },
+  "82270047:2:activation_zone": {
+   "kind": "fill",
+   "value": [
+    "spell_trap_zone"
+   ]
+  },
+  "82270047:2:action.quantity": {
+   "kind": "silent",
+   "value": null
+  },
+  "82270047:2:action.target_filter": {
+   "kind": "silent",
+   "value": null
+  },
+  "82270047:3:activation_zone": {
+   "kind": "fill",
+   "value": [
+    "spell_trap_zone"
+   ]
+  },
+  "82270047:4:activation_zone": {
+   "kind": "fill",
+   "value": [
+    "spell_trap_zone"
+   ]
+  },
+  "82270047:5:activation_zone": {
+   "kind": "fill",
+   "value": [
+    "graveyard"
+   ]
+  },
+  "82270047:5:action.source_zone": {
+   "kind": "fill",
+   "value": [
+    "graveyard"
+   ]
+  },
+  "61344030:1:activation_zone": {
+   "kind": "fill",
+   "value": [
+    "graveyard"
+   ]
+  },
+  "61344030:1:action.quantity": {
+   "kind": "fill",
+   "value": [
+    "1..1"
+   ]
+  },
+  "61344030:1:action.target_filter": {
+   "kind": "silent",
+   "value": null
+  },
+  "38199696:0:action.dest_zone": {
+   "kind": "silent",
+   "value": null
+  },
+  "15502037:0:activation_zone": {
+   "kind": "fill",
+   "value": [
+    "monster_zone"
+   ]
+  },
+  "15502037:1:activation_zone": {
+   "kind": "fill",
+   "value": [
+    "monster_zone"
+   ]
+  },
+  "6798031:3:action.dest_zone": {
+   "kind": "silent",
+   "value": null
+  },
+  "6798031:3:action.quantity": {
+   "kind": "silent",
+   "value": null
+  },
+  "73776643:0:action.quantity": {
+   "kind": "fill",
+   "value": [
+    "1..1"
+   ]
+  },
+  "73776643:0:action.target_filter": {
+   "kind": "fill",
+   "value": {
+    "this_card": [
+     "is"
+    ]
+   }
+  },
+  "52495649:0:activation_zone": {
+   "kind": "silent",
+   "value": null
+  },
+  "52495649:1:activation_zone": {
+   "kind": "fill",
+   "value": [
+    "monster_zone"
+   ]
+  },
+  "34559295:0:action.quantity": {
+   "kind": "fill",
+   "value": [
+    "2..2"
+   ]
+  },
+  "34559295:0:action.target_filter": {
+   "kind": "silent",
+   "value": null
+  },
+  "86643777:1:action.quantity": {
+   "kind": "fill",
+   "value": [
+    "all"
+   ]
+  },
+  "86643777:2:action.quantity": {
+   "kind": "fill",
+   "value": [
+    "all"
+   ]
+  },
+  "86643777:3:action.source_zone": {
+   "kind": "fill",
+   "value": [
+    "hand"
+   ]
+  },
+  "86643777:3:action.target_filter": {
+   "kind": "fill",
+   "value": {
+    "card_types": [
+     "TYPE_MONSTER"
+    ],
+    "races": [
+     "RACE_INSECT"
+    ],
+    "controller": [
+     "you"
+    ]
+   }
+  },
+  "61269611:0:action.source_zone": {
+   "kind": "fill",
+   "value": [
+    "hand"
+   ]
+  },
+  "44221928:0:action.source_zone": {
+   "kind": "fill",
+   "value": [
+    "hand"
+   ]
+  },
+  "44221928:0:action.quantity": {
+   "kind": "fill",
+   "value": [
+    "1..1"
+   ]
+  },
+  "44221928:0:action.target_filter": {
+   "kind": "fill",
+   "value": {
+    "card_types": [
+     "TYPE_RITUAL"
+    ],
+    "attributes": [
+     "ATTRIBUTE_WIND"
+    ]
+   }
+  },
+  "38625110:0:action.quantity": {
+   "kind": "fill",
+   "value": [
+    "7..7"
+   ]
+  },
+  "98173209:1:action.target_filter": {
+   "kind": "fill",
+   "value": {
+    "exclude": [
+     "names:Crimson Gaia"
+    ]
+   }
+  },
+  "46508640:0:action.quantity": {
+   "kind": "fill",
+   "value": [
+    "1..1"
+   ]
+  },
+  "46508640:0:action.target_filter": {
+   "kind": "fill",
+   "value": {
+    "this_card": [
+     "is"
+    ]
+   }
+  },
+  "62473983:1:activation_zone": {
+   "kind": "fill",
+   "value": [
+    "monster_zone"
+   ]
+  },
+  "50139096:0:action.quantity": {
+   "kind": "fill",
+   "value": [
+    "1..1"
+   ]
+  },
+  "50139096:0:action.target_filter": {
+   "kind": "fill",
+   "value": {
+    "this_card": [
+     "is"
+    ]
+   }
+  },
+  "50139096:1:activation_zone": {
+   "kind": "fill",
+   "value": [
+    "monster_zone"
+   ]
+  },
+  "50139096:2:activation_zone": {
+   "kind": "fill",
+   "value": [
+    "graveyard"
+   ]
+  },
+  "52497105:0:action.dest_zone": {
+   "kind": "silent",
+   "value": null
+  },
+  "14772491:1:activation_zone": {
+   "kind": "fill",
+   "value": [
+    "spell_trap_zone"
+   ]
+  },
+  "14772491:1:action.source_zone": {
+   "kind": "fill",
+   "value": [
+    "monster_zone"
+   ]
+  },
+  "14772491:1:action.quantity": {
+   "kind": "fill",
+   "value": [
+    "1..1"
+   ]
+  },
+  "14772491:1:action.target_filter": {
+   "kind": "fill",
+   "value": {
+    "card_types": [
+     "TYPE_MONSTER"
+    ]
+   }
+  },
+  "32354768:3:action.dest_zone": {
+   "kind": "silent",
+   "value": null
+  },
+  "61320914:1:action.source_zone": {
+   "kind": "fill",
+   "value": [
+    "spell_trap_zone"
+   ]
+  },
+  "61320914:2:activation_zone": {
+   "kind": "fill",
+   "value": [
+    "monster_zone"
+   ]
+  },
+  "89362180:0:action.quantity": {
+   "kind": "fill",
+   "value": [
+    "1..1"
+   ]
+  },
+  "89362180:0:action.target_filter": {
+   "kind": "fill",
+   "value": {
+    "this_card": [
+     "is"
+    ]
+   }
+  },
+  "89362180:1:action.quantity": {
+   "kind": "fill",
+   "value": [
+    "1..1"
+   ]
+  },
+  "89362180:1:action.target_filter": {
+   "kind": "fill",
+   "value": {
+    "this_card": [
+     "is"
+    ]
+   }
+  },
+  "89362180:2:activation_zone": {
+   "kind": "fill",
+   "value": [
+    "monster_zone"
+   ]
+  },
+  "68371799:1:activation_zone": {
+   "kind": "fill",
+   "value": [
+    "monster_zone"
+   ]
+  },
+  "68371799:2:activation_zone": {
+   "kind": "fill",
+   "value": [
+    "monster_zone"
+   ]
+  },
+  "53085623:0:action.dest_zone": {
+   "kind": "silent",
+   "value": null
+  },
+  "53085623:0:action.quantity": {
+   "kind": "fill",
+   "value": [
+    "all"
+   ]
+  },
+  "53085623:1:activation_zone": {
+   "kind": "fill",
+   "value": [
+    "graveyard"
+   ]
+  },
+  "3806388:0:activation_zone": {
+   "kind": "silent",
+   "value": null
+  },
+  "3806388:1:activation_zone": {
+   "kind": "fill",
+   "value": [
+    "monster_zone"
+   ]
+  },
+  "3806388:2:action.source_zone": {
+   "kind": "fill",
+   "value": [
+    "hand"
+   ]
+  },
+  "3806388:3:activation_zone": {
+   "kind": "fill",
+   "value": [
+    "monster_zone"
+   ]
+  },
+  "98558751:0:activation_zone": {
+   "kind": "fill",
+   "value": [
+    "monster_zone"
+   ]
+  },
+  "98558751:1:activation_zone": {
+   "kind": "fill",
+   "value": [
+    "banished",
+    "graveyard"
+   ]
+  },
+  "98558751:1:action.quantity": {
+   "kind": "fill",
+   "value": [
+    "1..1"
+   ]
+  },
+  "98558751:1:action.target_filter": {
+   "kind": "silent",
+   "value": null
+  },
+  "98558751:2:action.quantity": {
+   "kind": "fill",
+   "value": [
+    "1..1"
+   ]
+  },
+  "38910263:0:action.source_zone": {
+   "kind": "fill",
+   "value": [
+    "hand"
+   ]
+  },
+  "15327215:0:action.source_zone": {
+   "kind": "fill",
+   "value": [
+    "hand"
+   ]
+  },
+  "15327215:1:action.source_zone": {
+   "kind": "fill",
+   "value": [
+    "hand"
+   ]
+  },
+  "13857930:0:activation_zone": {
+   "kind": "silent",
+   "value": null
+  },
+  "13857930:2:activation_zone": {
+   "kind": "fill",
+   "value": [
+    "monster_zone"
+   ]
+  },
+  "13857930:2:action.quantity": {
+   "kind": "fill",
+   "value": [
+    "1..1"
+   ]
+  },
+  "13857930:2:action.target_filter": {
+   "kind": "fill",
+   "value": {
+    "this_card": [
+     "is"
+    ]
+   }
+  },
+  "16006416:2:action.source_zone": {
+   "kind": "silent",
+   "value": null
+  },
+  "16006416:2:action.dest_zone": {
+   "kind": "silent",
+   "value": null
+  },
+  "16006416:2:action.quantity": {
+   "kind": "fill",
+   "value": [
+    "1..1"
+   ]
+  },
+  "16006416:2:action.target_filter": {
+   "kind": "fill",
+   "value": {
+    "alternatives": [
+     "[\"card_types:TYPE_SPELL\"]",
+     "[\"card_types:TYPE_TRAP\"]"
+    ]
+   }
+  },
+  "55415564:0:action.source_zone": {
+   "kind": "fill",
+   "value": [
+    "monster_zone"
+   ]
+  },
+  "55415564:0:action.dest_zone": {
+   "kind": "silent",
+   "value": null
+  },
+  "55415564:0:action.quantity": {
+   "kind": "fill",
+   "value": [
+    "all"
+   ]
+  },
+  "55415564:0:action.target_filter": {
+   "kind": "fill",
+   "value": {
+    "card_types": [
+     "TYPE_MONSTER"
+    ],
+    "controller": [
+     "opponent"
+    ]
+   }
+  },
+  "55415564:1:activation_zone": {
+   "kind": "fill",
+   "value": [
+    "monster_zone"
+   ]
+  },
+  "55415564:2:action.dest_zone": {
+   "kind": "silent",
+   "value": null
+  },
+  "1525329:0:activation_zone": {
+   "kind": "fill",
+   "value": [
+    "monster_zone"
+   ]
+  },
+  "97036149:0:action.source_zone": {
+   "kind": "fill",
+   "value": [
+    "hand"
+   ]
+  },
+  "97036149:1:action.source_zone": {
+   "kind": "fill",
+   "value": [
+    "monster_zone"
+   ]
+  },
+  "97036149:1:action.dest_zone": {
+   "kind": "silent",
+   "value": null
+  },
+  "97036149:1:action.quantity": {
+   "kind": "fill",
+   "value": [
+    "1..1"
+   ]
+  },
+  "97036149:1:action.target_filter": {
+   "kind": "fill",
+   "value": {
+    "card_types": [
+     "TYPE_MONSTER"
+    ],
+    "controller": [
+     "opponent"
+    ],
+    "position": [
+     "face_up"
+    ]
+   }
+  },
+  "69811710:0:activation_zone": {
+   "kind": "fill",
+   "value": [
+    "monster_zone"
+   ]
+  },
+  "69811710:1:activation_zone": {
+   "kind": "fill",
+   "value": [
+    "monster_zone"
+   ]
+  },
+  "69811710:2:action.source_zone": {
+   "kind": "silent",
+   "value": null
+  },
+  "69811710:2:action.quantity": {
+   "kind": "fill",
+   "value": [
+    "2..2"
+   ]
+  },
+  "69811710:2:action.target_filter": {
+   "kind": "fill",
+   "value": {
+    "card_types": [
+     "TYPE_TOKEN"
+    ],
+    "races": [
+     "RACE_MACHINE"
+    ],
+    "attributes": [
+     "ATTRIBUTE_DARK"
+    ],
+    "level_min": [
+     "1"
+    ],
+    "level_max": [
+     "1"
+    ],
+    "atk_min": [
+     "0"
+    ],
+    "atk_max": [
+     "0"
+    ],
+    "def_min": [
+     "0"
+    ],
+    "def_max": [
+     "0"
+    ]
+   }
+  },
+  "1154611:1:action.source_zone": {
+   "kind": "fill",
+   "value": [
+    "graveyard"
+   ]
+  },
+  "33420078:0:action.source_zone": {
+   "kind": "fill",
+   "value": [
+    "graveyard"
+   ]
+  },
+  "60222213:4:action.quantity": {
+   "kind": "silent",
+   "value": null
+  },
+  "60222213:4:action.target_filter": {
+   "kind": "silent",
+   "value": null
+  },
+  "60222213:5:action.dest_zone": {
+   "kind": "silent",
+   "value": null
+  },
+  "60222213:6:action.source_zone": {
+   "kind": "fill",
+   "value": [
+    "monster_zone"
+   ]
+  },
+  "18236002:0:activation_zone": {
+   "kind": "fill",
+   "value": [
+    "graveyard"
+   ]
+  },
+  "79016563:0:action.dest_zone": {
+   "kind": "silent",
+   "value": null
+  },
+  "79016563:1:action.dest_zone": {
+   "kind": "silent",
+   "value": null
+  },
+  "35346968:1:action.dest_zone": {
+   "kind": "silent",
+   "value": null
+  },
+  "40933924:0:activation_zone": {
+   "kind": "fill",
+   "value": [
+    "monster_zone"
+   ]
+  },
+  "92821268:0:action.source_zone": {
+   "kind": "fill",
+   "value": [
+    "hand"
+   ]
+  },
+  "83604828:0:activation_zone": {
+   "kind": "silent",
+   "value": null
+  },
+  "83604828:1:activation_zone": {
+   "kind": "fill",
+   "value": [
+    "monster_zone"
+   ]
+  },
+  "83604828:1:action.quantity": {
+   "kind": "silent",
+   "value": null
+  },
+  "83604828:1:action.target_filter": {
+   "kind": "silent",
+   "value": null
+  },
+  "83604828:2:activation_zone": {
+   "kind": "fill",
+   "value": [
+    "monster_zone"
+   ]
+  },
+  "83604828:2:action.quantity": {
+   "kind": "silent",
+   "value": null
+  },
+  "83604828:2:action.target_filter": {
+   "kind": "silent",
+   "value": null
+  },
+  "83604828:3:activation_zone": {
+   "kind": "fill",
+   "value": [
+    "graveyard"
+   ]
+  },
+  "83604828:3:action.dest_zone": {
+   "kind": "silent",
+   "value": null
+  },
+  "83604828:3:action.quantity": {
+   "kind": "silent",
+   "value": null
+  },
+  "84550200:0:activation_zone": {
+   "kind": "fill",
+   "value": [
+    "monster_zone"
+   ]
+  },
+  "28654932:0:action.source_zone": {
+   "kind": "fill",
+   "value": [
+    "monster_zone"
+   ]
+  },
+  "28654932:0:action.quantity": {
+   "kind": "fill",
+   "value": [
+    "all"
+   ]
+  },
+  "28654932:0:action.target_filter": {
+   "kind": "fill",
+   "value": {
+    "card_types": [
+     "TYPE_EFFECT"
+    ],
+    "level_min": [
+     "5"
+    ]
+   }
+  },
+  "49144107:0:activation_zone": {
+   "kind": "fill",
+   "value": [
+    "monster_zone"
+   ]
+  },
+  "49144107:0:action.dest_zone": {
+   "kind": "silent",
+   "value": null
+  },
+  "2061963:1:action.target_filter": {
+   "kind": "fill",
+   "value": {
+    "controller": [
+     "opponent"
+    ]
+   }
+  },
+  "26082229:0:activation_zone": {
+   "kind": "fill",
+   "value": [
+    "monster_zone"
+   ]
+  },
+  "99877698:0:action.dest_zone": {
+   "kind": "silent",
+   "value": null
+  },
+  "23168060:0:action.source_zone": {
+   "kind": "fill",
+   "value": [
+    "monster_zone"
+   ]
+  },
+  "23168060:0:action.dest_zone": {
+   "kind": "silent",
+   "value": null
+  },
+  "23168060:0:action.quantity": {
+   "kind": "fill",
+   "value": [
+    "1..1"
+   ]
+  },
+  "23168060:0:action.target_filter": {
+   "kind": "fill",
+   "value": {
+    "this_card": [
+     "is"
+    ]
+   }
+  },
+  "32557233:0:action.target_filter": {
+   "kind": "fill",
+   "value": {
+    "card_types": [
+     "TYPE_MONSTER"
+    ],
+    "archetypes": [
+     "SET_RIKKA"
+    ],
+    "controller": [
+     "you"
+    ]
+   }
+  },
+  "51701885:0:activation_zone": {
+   "kind": "fill",
+   "value": [
+    "banished"
+   ]
+  },
+  "51701885:1:action.source_zone": {
+   "kind": "fill",
+   "value": [
+    "banished"
+   ]
+  },
+  "51701885:1:action.quantity": {
+   "kind": "fill",
+   "value": [
+    "1..1"
+   ]
+  },
+  "51701885:1:action.target_filter": {
+   "kind": "fill",
+   "value": {
+    "card_types": [
+     "TYPE_MONSTER"
+    ],
+    "races": [
+     "RACE_PSYCHIC"
+    ],
+    "controller": [
+     "you"
+    ],
+    "atk_max": [
+     "1500"
+    ]
+   }
+  },
+  "91188343:0:activation_zone": {
+   "kind": "fill",
+   "value": [
+    "monster_zone"
+   ]
+  },
+  "91188343:0:action.target_filter": {
+   "kind": "fill",
+   "value": {
+    "alternatives": [
+     "[\"archetypes:SET_THE_AGENT\", \"card_types:TYPE_MONSTER\", \"exclude:names:The Agent of Mystery - Earth\"]",
+     "[\"names:Master Hyperion\"]"
+    ]
+   }
+  },
+  "67045745:0:action.quantity": {
+   "kind": "silent",
+   "value": null
+  },
+  "67045745:0:action.target_filter": {
+   "kind": "fill",
+   "value": {
+    "this_card": [
+     "is"
+    ]
+   }
+  },
+  "67045745:1:activation_zone": {
+   "kind": "fill",
+   "value": [
+    "monster_zone"
+   ]
+  },
+  "67045745:2:action.source_zone": {
+   "kind": "fill",
+   "value": [
+    "monster_zone"
+   ]
+  },
+  "67045745:2:action.dest_zone": {
+   "kind": "silent",
+   "value": null
+  },
+  "67045745:2:action.quantity": {
+   "kind": "fill",
+   "value": [
+    "1..1"
+   ]
+  },
+  "67045745:2:action.target_filter": {
+   "kind": "fill",
+   "value": {
+    "this_card": [
+     "is"
+    ]
+   }
+  },
+  "22723778:0:activation_zone": {
+   "kind": "fill",
+   "value": [
+    "monster_zone"
+   ]
+  },
+  "22723778:0:action.source_zone": {
+   "kind": "fill",
+   "value": [
+    "monster_zone",
+    "spell_trap_zone"
+   ]
+  },
+  "22723778:0:action.target_filter": {
+   "kind": "fill",
+   "value": {
+    "controller": [
+     "opponent"
+    ]
+   }
+  },
+  "22723778:1:activation_zone": {
+   "kind": "fill",
+   "value": [
+    "monster_zone"
+   ]
+  },
+  "37042505:1:action.source_zone": {
+   "kind": "silent",
+   "value": null
+  },
+  "37042505:1:action.dest_zone": {
+   "kind": "silent",
+   "value": null
+  },
+  "37042505:1:action.quantity": {
+   "kind": "silent",
+   "value": null
+  },
+  "37042505:1:action.target_filter": {
+   "kind": "silent",
+   "value": null
+  }
+ }
+}
