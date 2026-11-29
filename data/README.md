@@ -1,5 +1,8 @@
 # The eval data
 
+The files are in the
+[GitHub repository](https://github.com/stannbl/yugioh-effect-search/tree/main/data).
+
 What the write-up's numbers were computed from. A card is its id (the
 passcode printed on the card); there is no card text. Card names appear as
 values (in a filter's `names` field, a label such as *a card named X*, and in

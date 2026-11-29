@@ -321,6 +321,9 @@ and in two notes, one in the labelling rules and one in a query's notes.
   answers, the labelling rules and the system prompt. The 8 worked examples
   are left out because they quote card text.
 
+The files are in the
+[GitHub repository](https://github.com/stannbl/yugioh-effect-search/tree/main/data).
+
 [`data/README.md`](data/README.md) gives the scoring rule and how each label
 was reached, and lists the figures these files cannot reproduce, such as the
 gate over the 591 served gaps, the first comparison and the compiler
@@ -357,4 +360,4 @@ script.
 
 Stanislas Boiton Ledenko,
 [LinkedIn](https://www.linkedin.com/in/stanislas-boiton-ledenko/). Written
-2026-11-26, last updated 2026-11-28.
+2026-11-26, last updated 2026-11-29.
